@@ -12,4 +12,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| `archive.md` | FS2_FILE.DAT directory, loaders, file kinds, free space | directory verified; free space is a candidate |
+| `dialogue.md` | message ids, pointer tables, picture and voice block | verified |
+| `strips.md` | names, labels, descriptions, day and stage titles; the save title | layouts verified, some uses guessed |
+| `graphics.md` | screen and sprite formats, list of all Japanese drawn as graphics | formats verified; survey from files, short tour |
