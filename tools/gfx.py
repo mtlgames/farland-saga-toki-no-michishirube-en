@@ -24,9 +24,13 @@ import screens
 
 TABLES = archive.ROOT / "gfx"
 INK, SHADOW = 2, 1
-# FUN_801b5bc0 draws a save's day as number, 日目. The English label goes first, both lined up with the TURN row below:
-# (address of the addiu, old column, new column).
-DAY = [(0x801B5E9C, 0x1A, 0x1E), (0x801B5EBC, 0x1D, 0x1A)]
+# Columns the game puts text in, moved: (address of the addiu, old column, new column).
+COLUMNS = [
+    (0x801B5E9C, 0x1A, 0x1E), (0x801B5EBC, 0x1D, 0x1A),  # FUN_801b5bc0, a save's day: number, 日目 -> Day, number
+    (0x801B2C80, 8, 10), (0x801B2CAC, 8, 10),  # FUN_801b2b10, shop: how many you own, cell cleared and drawn (file 1178)
+    (0x801B3BAC, 1, 6),  # FUN_801b3afc: the spell stands behind "learned" (file 1197)
+    (0x801B3D4C, 7, 10),  # FUN_801b3c98: the number stands behind "reached level" (file 1196)
+]
 
 
 def rows():
@@ -211,9 +215,9 @@ def redraw(fs):
 
 
 def patch(dat, exe):
-    """Write the redrawn files into the open copy dat, DAY into the bytearray exe. Returns [(file, offset, length)]."""
+    """Write the redrawn files into the open copy dat, COLUMNS into the bytearray exe. Returns [(file, offset, length)]."""
     fs, done = screens.files(), []
-    for at, old, new in DAY:
+    for at, old, new in COLUMNS:
         assert exe[at - archive.LOAD] == old, hex(at)
         exe[at - archive.LOAD] = new
         done.append(("exe", at - archive.LOAD, 1))

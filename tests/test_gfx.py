@@ -30,6 +30,21 @@ class Gfx(unittest.TestCase):
             self.assertEqual(gfx.leftovers(old, old, (20, 10, 40, 16), opt, cleared),
                              [(30, 9), *((61, y) for y in range(20, 24))])
 
+    def test_centred(self):
+        """A centred label stands where the Japanese stood, to 2 px: the boxes on the screen are the original's."""
+        import gfx
+        import screens
+        out, off = gfx.redraw(screens.files()), []
+        moved = {"Use Item", "{Use Item}", "Done"}  # off the middle in the original, right in ours (seen on the screen)
+        for where, i, (x, y, w, h), align, text, opt in gfx.rows():
+            if align != "c" or not text or text in moved:
+                continue
+            ink = gfx.SHADOW if text.startswith("{") and text.endswith("}") else int(opt.get("ink", gfx.INK))
+            old, new = (np.flatnonzero((px[y:y + h + 1, x:x + w + 1] == ink).any(0)) for px in out[i][:2])
+            if not len(old) or not len(new) or abs(old[0] + old[-1] - new[0] - new[-1]) > 4:
+                off.append(f"{where}: {text}")
+        self.assertEqual(off, [])
+
 
 if __name__ == "__main__":
     unittest.main()

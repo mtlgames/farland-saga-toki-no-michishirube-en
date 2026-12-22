@@ -15,8 +15,8 @@ How the build draws English and how wide each box is. Tool: `tools/insert.py`; f
 
 ## Strips
 Strips are laid over the window (ink and shadow only), so the limit is the next thing drawn on the row, not the frame.
-- `status`: 32 px, then LV. Whole words that fit in 31 px: Normal 31, Poison 30, Asleep 30, Charm 29, Frozen 31, Silent
-  25, Hidden 31, Haste 26, Float 22, Numb 25, Stone 27, Dazed 28. `python -X utf8 tools/insert.py check` tells.
+- `status`: 32 px, then LV. Whole words that fit in 30 px: Fine 18, Poison 30, Asleep 30, Charm 29, Iced 20, Silent
+  25, Veiled 27, Haste 26, Float 22, Numb 25, Stone 27, Dazed 28. `python -X utf8 tools/insert.py check` tells.
 - `stat`: `FUN_801ade54` puts a two-digit number 48 px behind the label and the next label right behind that. It draws
   only the first five strips; the elements are icons.
 - `name`: also the green nameplate of speakers without a portrait, cut off after 72 px.

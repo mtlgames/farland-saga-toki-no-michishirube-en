@@ -46,7 +46,12 @@ and the first scenes; battle, shop and ending screens are known from their files
   tests them, `tools/gfx.py preview OUT [N..]` shows original above English. `tools/build.py` draws them; the marker disc
   does not.
 - 1201: `FUN_801b5bc0` draws the day of a save as number (column 0x1a), then 日目 (column 0x1d, tile rect 0x2a). The build
-  puts the label first, "Day 13" (`DAY` in `tools/gfx.py`). **Verified** in `menu_load`.
+  puts the label first, "Day 13" (`COLUMNS` in `tools/gfx.py`). **Verified** in `menu_load`.
+- 1178 (buying goods): `FUN_801b2b10` clears and draws the number you own at column 8; `COLUMNS` moves it to 10, behind
+  "You own". **Verified** in `shop_goods_amount`.
+- 1196, 1197 (level up, new spell): the game draws the name on the first line, then a number (`FUN_801b3c98`, column 7) or
+  a spell (`FUN_801b3afc`, column 1). `COLUMNS` moves both behind "reached level" and "learned" on the second line.
+  **Verified** in `fight_level_up`, `fight_learn`.
 - 288 and 251 (title) keep 時の道標: D9. 1179, 1180 and 1202 are in the range above but hold no Japanese.
 - Staff roll: the voice actors use their known romanised names. These staff readings are **guesses** from the kanji:
   伊槻 康弘 Yasuhiro Itsuki, 花折 聡佳 Satoka Hanaori, 岳本 英誠 Eisei Takemoto, 上妻 英明 Hideaki Kozuma, 濱本 円人 Enjin

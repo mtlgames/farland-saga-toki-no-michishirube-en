@@ -853,7 +853,7 @@
  {
   "id": "8107",
   "jp": "ど、どういうことだ？あの時君\nは、必ず帰って来るから待って\nいてくれと・・・",
-  "en": "W-What do you mean? Back then, you said you'd come back for sure, so wait for you...",
+  "en": "W-What do you mean? Back then, you told me you'd come back for sure, and to wait for you...",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "8:43"
@@ -1104,7 +1104,7 @@
  {
   "id": "8138",
   "jp": "ボクは大歓迎だけど・・・みん\nなは？",
-  "en": "I'd love to have you! But... what about you guys?",
+  "en": "I'm all for it! But... what about the rest of you guys?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:7"

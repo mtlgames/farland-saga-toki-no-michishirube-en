@@ -51,13 +51,13 @@
 827	127	129	26	13	c	{Sell}
 827	14	169	62	13	c	Move/Attack
 827	14	185	62	13	c	Magic/Skills
-827	14	201	54	13	c	Use Item
+827	14	201	62	13	c	Use Item
 827	26	217	34	13	c	Info
 827	26	233	34	13	c	Equipment
 827	26	249	34	13	c	Cancel
 827	102	169	62	13	c	Move/Attack
 827	102	185	62	13	c	Magic/Skills
-827	102	201	54	13	c	Use Item
+827	102	201	62	13	c	Use Item
 827	114	217	34	13	c	Info
 827	114	233	34	13	c	Equipment
 827	114	249	34	13	c	Cancel
@@ -122,7 +122,7 @@
 827	195	312	48	14	c	{Save}	top=312
 827	201	329	38	12	c	{Load}
 827	190	345	62	13	c	{Magic/Skills}
-827	190	361	54	13	c	{Use Item}
+827	190	361	62	13	c	{Use Item}
 827	190	377	62	13	c	{Move/Attack}
 827	190	393	62	13	c	{Move/}Attack
 827	190	409	62	13	c	Move/{Attack}
@@ -140,7 +140,7 @@
 827	444	73	55	13	c	Leave Town
 827	447	104	48	14	c	McDougal's	top=104
 827	451	137	41	13	c	Weapons
-827	451	169	41	13	c	General Store
+827	451	169	43	13	c	General Store
 827	452	201	38	12	c	Cafe
 827	451	233	41	13	c	Graveyard
 827	451	265	41	13	c	Church
@@ -158,7 +158,8 @@
 828	205	89	166	13	c	Select a destination.
 828	19	121	152	13	c	Select who to use it on.
 828	211	121	152	13	c	Select a direction.
-828	66	161	196	13	l	experience points gained!
+828	66	161	196	13	l
+828	70	161	192	13	l	experience points gained!
 # 1170-1185: status, equipment and shop windows
 1170	160	73	26	13	l	HP
 1170	160	89	26	13	l	MP
@@ -200,9 +201,10 @@
 1177	7	73	36	13	l	Extra 1
 1177	7	97	37	13	l	Extra 2
 1177	7	121	36	13	l	Bag
-1178	33	64	27	13	l	You own
-1178	84	64	96	13	l	of these
-1178	217	78	41	13	l	Gold
+1178	33	64	42	13	l	You own	top=66
+1178	84	64	96	13	l
+1178	100	64	80	13	l	of these	top=66
+1178	217	78	41	13	c	Gold
 1178	33	137	120	13	l	Buy how many?
 1178	224	142	27	13	l	Total
 1178	74	161	13	13	c
@@ -242,7 +244,7 @@
 1187	41	114	53	13	l	Sound
 1187	41	129	39	13	l	Voices
 1187	41	145	81	13	l	Voice Volume
-1187	121	177	53	13	c	Done
+1187	121	177	63	13	c	Done
 1188	8	1	66	13	l	Movement Animations
 1188	8	17	66	13	l	Effect Animations
 1188	8	33	94	13	l	Ally Attack Animations
@@ -259,12 +261,12 @@
 1188	153	82	53	13	l	Sound
 1188	153	97	39	13	l	Voices
 1188	153	113	81	13	l	Voice Volume
-1188	89	145	53	13	c	Done
-1188	89	161	53	13	c	Done
+1188	89	145	63	13	c	Done
+1188	89	161	63	13	c	Done
 1188	4	177	90	0	c		ink=1 shadow=99
 1188	4	178	42	11	c	OK	ink=1 shadow=10
 1188	56	178	34	11	c	Cancel	ink=1 shadow=10
-# 1186-1213: messages and questions. 1196, 1197: the game puts the name (name_wa, right-aligned) before the first line
+# 1186-1213: messages and questions. 1196, 1197: the game puts the name (name_wa) before the first line
 1186	12	17	135	13	c	There is no free memory
 1186	39	42	82	13	c	to save to.
 1189	17	17	124	13	c	Your equipment is full.
@@ -280,12 +282,14 @@
 1195	31	17	121	13	c	Take the job?
 1195	55	42	25	11	c	Yes
 1195	106	42	35	11	c	No
-1196	27	41	24	12	r	level
+1196	27	41	24	12	r
 1196	83	41	68	13	l
-1196	76	41	3	13	l	!
-1196	99	17	60	13	l	reached
+1196	9	41	64	13	l	reached level	top=41
+1196	98	41	3	13	l	!	top=41
+1196	99	17	60	13	l
 1197	60	49	54	13	c
-1197	99	17	60	13	l	learned
+1197	99	17	60	13	l
+1197	9	33	36	13	l	learned	top=33
 1198	12	9	161	13	c	Cast the spell here?
 1198	55	34	25	11	c	Yes
 1198	106	34	35	11	c	No

@@ -21,7 +21,7 @@ import strips
 BOXES = archive.ROOT / "docs/boxes.tsv"
 # Where the first glyph starts: x, y, scale. Digits the game draws beside a strip stand on row 13, ours on 12.
 START = {"dialogue": (1, 2, 1), "itemdesc": (4, 2, 1), "spelldesc": (4, 2, 1), "unitdesc": (4, 2, 1), "day": (2, 2, 2),
-         "status": (0, 3, 1), "stat": (3, 3, 1)}
+         "stat": (3, 3, 1)}
 STRIP = (1, 3, 1)
 UNDRAWN = {"class"}  # no code reads these strips (docs/re/strips.md); the build leaves them alone
 INK, SHADOW = 2, 1
@@ -104,11 +104,13 @@ def double(ink):
 
 def picture(box, text, shape):
     x, y, scale = START.get(box, STRIP)
-    if box == "name_wa":  # right-aligned: "reached" or "learned" follows it in the window art (gfx/ui.tsv 1196, 1197)
-        x += boxes()[box][0] - font.width(text)
     if scale == 1:
         return font.draw(fit(box, text), shape, x, y)
-    small = font.draw(fit(box, text), (shape[0] // scale, shape[1] // scale), x // scale, y // scale)
+    rows, columns = shape[0] // scale, shape[1] // scale
+    day, *title = fit(box, text)
+    small = font.draw([day], (rows, columns), x // scale, y // scale)
+    for n, line in enumerate(title, 1):  # the title of a day card stands in the middle of the screen
+        small |= font.draw([""] * n + [line], (rows, columns), (columns - font.width(line)) // 2, y // scale)
     return double(small)
 
 

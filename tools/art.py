@@ -69,15 +69,16 @@ LABELS = "Sex", "Age", "Class", "Likes", "Dislikes"
 
 
 def card(ground, name, values, top=86, step=22):
-    """The upright card: name over five rows of label and value. A value of two lines takes two rows."""
+    """The upright card: name over five rows of label and value. A value of two lines takes two rows.
+    The screen shows only the columns 8 to 152 of some cards."""
     draw = ImageDraw.Draw(ground)
-    label(draw, 80, 54, name, 42, 150, "c")
+    label(draw, 80, 54, name, 42, 140, "c")
     y = top
     for title, value in zip(LABELS, values):
-        label(draw, 60, y, title, 14, 58, "r")
-        label(draw, 65, y, ":", 14, 8)
+        label(draw, 59, y, title, 13, 50, "r")
+        label(draw, 62, y, ":", 13, 8)
         for line in value.split("\n"):
-            label(draw, 73, y, line, 14, 85)
+            label(draw, 70, y, line, 13, 81)
             y += step if line == value.split("\n")[-1] else 16
     return ground
 
@@ -124,7 +125,7 @@ def both(old, palette):
 
 
 def glowing(*lines, size, pitch=21):
-    """White lines with the dark blue glow of the ending, from the left edge."""
+    """White lines with the dark blue glow of the ending: two from the left edge, one in the middle."""
     def draw(old, palette):
         h, w = old.shape
         ink = Image.new("L", (w, h))
@@ -132,7 +133,8 @@ def glowing(*lines, size, pitch=21):
         first = h // 2 - pitch * (len(lines) - 1) // 2 + size // 3
         for n, text in enumerate(lines):
             f = fitted("serif", size, text, w - 6)
-            d.text((3, first + n * pitch), text, 255, f, anchor="ls")
+            left = 3 if len(lines) > 1 else round((w - f.getlength(text)) / 2)
+            d.text((left, first + n * pitch), text, 255, f, anchor="ls")
         glow = ink.filter(ImageFilter.GaussianBlur(1.6)).point(lambda v: min(255, v * 2))
         out = Image.composite(Image.new("RGB", (w, h), (0, 0, 70)), Image.new("RGB", (w, h)), glow)
         out.paste(WHITE, (0, 0), ink)

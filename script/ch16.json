@@ -294,7 +294,7 @@
  {
   "id": "16037",
   "jp": "あと１年・・ううん、あと３ヶ\n月、過去に戻ることができれば、",
-  "en": "One more year... No, if I can go back just three more months...",
+  "en": "One more year back... No, if I can go back just three more months...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "16:0"
@@ -607,7 +607,7 @@
  {
   "id": "16076",
   "jp": "もう起きてもいいのかい？",
-  "en": "Hey there. Sure you should be up already?",
+  "en": "You sure you should be up already?",
   "box": "dialogue",
   "speaker": "マスター",
   "event": "17:0"
@@ -803,7 +803,7 @@
  {
   "id": "16100",
   "jp": "ソフィア・・・・・８年前に俺\nが君に言ったこと、覚えている\nかい？",
-  "en": "Sophia..... Do you remember what I said to you, eight years ago?",
+  "en": "Sophia... Do you remember what I said to you, eight years ago?",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "17:0"
@@ -835,7 +835,7 @@
  {
   "id": "16104",
   "jp": "あたしたち、もうおしまいなの\nかな・・・",
-  "en": "Is this the end for all of us...?",
+  "en": "Is it all over for us now...?",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "17:0"

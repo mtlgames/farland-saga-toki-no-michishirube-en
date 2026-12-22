@@ -7,7 +7,7 @@ name_wa	px	86	work/qa/shots/box_name_wa.png	1	subject of "reached level N" and "
 name	px	70	work/qa/shots/box_name.png	1	also the nameplate in the dialogue box, cut off after 72 px
 unit	px	110	work/qa/shots/box_unit.png	1	enemies: pop-up at the cursor, info page
 unitclass	px	78	work/qa/shots/box_unitclass.png	1	the party's classes: panel beside the menus, 80 px
-status	px	31	work/qa/shots/box_status.png	1	32 px strip with LV right behind it
+status	px	30	work/qa/shots/box_status.png	1	32 px strip with LV right behind it
 item	px	118	work/qa/shots/box_item.png	1	lists, shop, "got ITEM" box
 itemdesc	px	272	work/qa/shots/box_itemdesc.png	4	the page cursor covers line 4 from 276 px
 spelldesc	px	272	work/qa/shots/box_spelldesc.png	4

@@ -28,6 +28,12 @@ Standing non-bugs, `ok`:
 - text that was English in the original (LV, HP, MP, TURN, STAGE, Gold's digits, LANDING, MISS!) and its font;
 - in the string viewer (`msg_*`, `strip_*`) portraits, item icons, prices, levels and numbers don't belong to the text;
   a name may stand beside another unit's portrait, and the same unit twice;
+- in `strip_*`, a name or description that starts with `#` (#Lost Child): the original's own placeholder, it has the `#` too;
+- in `labels_*` and `card_*` each label is drawn alone at the top left, over the one before it: remains of the last one beside
+  it, a bar without text, and the greyed half of "Move/Attack" (the part that is not possible now) are right;
+- the light that runs through the red bar of a selected button;
+- dark lettering on the purple or teal tab "Save Game" / "Load Game", as in the original;
+- in `scene_ending_*`, a box whose text is about to appear, or a line whose box is just closing;
 - a map or picture still fading in; a scene caught a few frames earlier or later than the original's;
 - the hand cursor below the last line of a box; the green or blue placement markers on maps;
 - units in other places than in the original: the enemy moves at random;

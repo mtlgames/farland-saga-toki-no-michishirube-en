@@ -927,7 +927,7 @@
  {
   "id": "12116",
   "jp": "ゲ、ゲゲッ！・・そん、な・・\nバカ、な・・・",
-  "en": "G-Geh!? ...N-No... C-Cannot, be...",
+  "en": "G-Geh!? ...N-No... This c-can't... be...",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "12:143"
@@ -943,7 +943,7 @@
  {
   "id": "12118",
   "jp": "ゲ、ゲゲッ！・・しまっ、た・・・",
-  "en": "G-Geh!? ...B-Blast, it...",
+  "en": "G-Geh!? ...B-Blast... it...",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "12:144"
@@ -959,7 +959,7 @@
  {
   "id": "12120",
   "jp": "ゲッゲッ・・・で、でも・・・\n『鍵』・・見つけ、た・・・",
-  "en": "Geh heh... B-But... the \"Key\"... I f-found, it...",
+  "en": "Geh heh... B-But... the \"Key\"... I f-found... it...",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "12:145"
@@ -975,7 +975,7 @@
  {
   "id": "12122",
   "jp": "せせ、戦略的撤退・・・なんだ\nな",
-  "en": "S-S-Strategic, withdrawal... it is.",
+  "en": "S-S-Strategic withdrawal... it is.",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "12:145"

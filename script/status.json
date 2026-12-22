@@ -2,7 +2,7 @@
  {
   "id": "status:0",
   "jp": "正常",
-  "en": "Normal",
+  "en": "Fine",
   "box": "status"
  },
  {
@@ -32,7 +32,7 @@
  {
   "id": "status:5",
   "jp": "凍結",
-  "en": "Frozen",
+  "en": "Iced",
   "box": "status"
  },
  {
@@ -56,7 +56,7 @@
  {
   "id": "status:9",
   "jp": "透明",
-  "en": "Hidden",
+  "en": "Veiled",
   "box": "status"
  },
  {
