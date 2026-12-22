@@ -26,7 +26,7 @@
  {
   "id": "spelldesc:4",
   "jp": "爆発を起こし、その衝撃波で周りの敵に\n大ダメージを与える。",
-  "en": "Sets off an explosion whose shock wave deals heavy damage to the enemies around you.",
+  "en": "Sets off an explosion whose shock wave deals heavy damage to all enemies nearby.",
   "box": "spelldesc"
  },
  {

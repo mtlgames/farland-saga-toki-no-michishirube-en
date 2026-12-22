@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release, not started. Phases 0-8 done 2026-12-22.
+- **Phase:** 9. Release, done 2026-12-23. All phases passed. `release/FarlandSaga-TokiNoMichishirube_EN_v1.0.zip` is built
+  and verified, not published.
 - **Done:** recon in `docs/re/` with a decoder in `tools/` for each format; debug tool (`docs/debug.md`), 319 scenes; all
   3,424 texts translated, reviewed by batch and by chapter, fixes re-reviewed; 98 pictures redrawn
   (`docs/re/graphics.md`, Redraws). `tools/build.py` puts all of it on the disc. Phase 8: every scene toured in the
@@ -37,8 +38,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
     10 such rows, the check one more ("Leave"); all are fixed, `menu_load` and `menu_saved` reshot.
   - Status words must fit 30 px with one free on the left: 正常 is "Fine", 凍結 "Iced", 透明 "Veiled".
   - `tools/check.py` runs the lint and each test file side by side (about 25 s) and prints the output of what failed.
-- **Next:** phase 9: the agent playtest on the release candidate, then `tools/release.py` (not written yet) and the
-  verified release zip. Never `gh release create`. Minor, left over:
+  - **Playtest** (`docs/bugs.md`): agents played every chapter with the cheat on, from chapter starts or carried over. 15 lines
+    and the gap in "Al!" were fixed and toured again. The last rebuild came after the playtest; it changed text only.
+  - `tools/release.py --version 1.0 --force` runs every gate, then patch, re-apply, audit, zip (2 to 4 minutes). The zip's
+    README is `docs/zip/README.md`. A new version: change the number in `docs/status.json` only if the harness should check it.
+  - A savestate from an older build shows Japanese that is long gone (はい/いいえ, ターン). Make new ones before judging a shot.
+- **Next:** nothing is left to build. Publishing is the user's call: never `gh release create`. Minor, left over:
   - The glossary's Avoid spellings are not checked in `gfx/*.tsv`; `batches.py lint` reads only `script/`.
   - `test_events_decode` skips without `work/files/` (`tools/archive.py unpack`).
   - The story reviewer's minor wording ideas are in `work/qa/story/reports/` (not in git); none is an error.

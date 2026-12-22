@@ -1,0 +1,11 @@
+# jp_left.py --known for the EXE's sectors in the disc image: raw .bin offsets, the reason after each.
+# The EXE's one real Japanese text was the memory card title (docs/re/strips.md); the build writes it in English.
+# All other text is pictures, which no byte scan sees: tests/test_build.py checks each of those.
+# Every run below has the same bytes in the dump.
+03B1BD sector checksum bytes (offset 2205 of 2352), not data
+05185A sector checksum bytes (offset 2282)
+07A48C sector checksum bytes (offset 2252)
+0773BF table of Shift-JIS codes about 15 apart (8272 8282 8291 82A0 82AF ..), not a text
+0773D3 the same table
+07C3EF second copy of that table
+07C403 second copy of that table

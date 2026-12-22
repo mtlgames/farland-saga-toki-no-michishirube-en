@@ -959,7 +959,7 @@
  {
   "id": "17120",
   "jp": "我々！？・・・じゃあ、あなた\nも？",
-  "en": "We!? ...Then, you are, too?",
+  "en": "\"We\"!? ...Then you're from heaven, too?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:6"
@@ -1593,7 +1593,7 @@
  {
   "id": "17199",
   "jp": "これ以上、奴に協力する義理も\nなかったのでな",
-  "en": "I no longer owed him any further help. That is all.",
+  "en": "I was under no obligation to keep helping him. That is all.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:181"

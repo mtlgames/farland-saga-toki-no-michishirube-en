@@ -237,7 +237,7 @@
  {
   "id": "6030",
   "jp": "何か用か？",
-  "en": "You want something.",
+  "en": "Is there something you want?",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "6:63"
@@ -285,7 +285,7 @@
  {
   "id": "6036",
   "jp": "用はそれだけだな？",
-  "en": "That is all you came for.",
+  "en": "That is all you came for?",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "6:63"
@@ -558,7 +558,7 @@
  {
   "id": "6070",
   "jp": "ケチ！！",
-  "en": "CHEAPSKATE!!",
+  "en": "SPOILSPORT!!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:108"

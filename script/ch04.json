@@ -404,7 +404,7 @@
  {
   "id": "4051",
   "jp": "いらっしゃいませ。ご注文は何\nになさいますか？",
-  "en": "Welcome. And may I take your order?",
+  "en": "Welcome. May I take your order?",
   "box": "dialogue",
   "speaker": "ウェイトレス",
   "event": "4:55"
@@ -955,7 +955,7 @@
  {
   "id": "4119",
   "jp": "（きーんきーん）",
-  "en": "(Eeeeeng... Eeeeeng...)",
+  "en": "(Riiing... Riiing...)",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:71"

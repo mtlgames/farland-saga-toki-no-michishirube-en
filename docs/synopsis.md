@@ -288,3 +288,10 @@ on his "old friend" Thorn and the two fuse into a Seraph (17188-17189, 17195-171
 side (17200-17205: Viper, INFERRED); 17206 and 17220 are one farewell, spoken by Thorn to Al: never to meet again, because Al is now
 human. In the last lines everyone may wish for one time and place, "the place we return to" (17211-17219); where Karin goes is
 not said. An ending poem and staff roll follow as pictures, not in these files.
+
+## Tables
+scripts: name.json name_wa.json user.json unit.json unitdesc.json class.json item.json itemdesc.json spell.json spelldesc.json stat.json status.json stage.json day.json save.json
+
+No scene: the lists the menus draw from (names, enemies, items, spells and their descriptions, stage and day titles). Judge them as
+lists: one term for one thing across the tables, names as in the glossary, a description that says what the Japanese says.
+`class.json` is never drawn.

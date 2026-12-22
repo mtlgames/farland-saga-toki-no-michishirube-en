@@ -8,7 +8,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Check:    `python -X utf8 tools/check.py`  (text lint and every test, side by side; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/sk.py emu.py build/farland-saga_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Debug:    `bash tools/debug/try.sh 9000 "SCENE .."` boots cold into any scene; names, viewer and proof command: `docs/debug.md`. Never ask the user for saves.
-- Release:  `python -X utf8 tools/release.py --version X.Y` (written in phase 9; patch + verify; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version X.Y` -> release/*.zip (every gate, patch, re-apply; `--force` redoes a version; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Clone setup: `git config core.hooksPath tools/hooks`
 

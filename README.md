@@ -9,17 +9,27 @@ no game data you can play; you need your own dump of the Japanese game.
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/01-title.png" alt="Title screen" width="49%">
+  <img src="docs/screenshots/02-dialogue.png" alt="Dialogue" width="49%">
+  <img src="docs/screenshots/03-town.png" alt="Town map" width="49%">
+  <img src="docs/screenshots/04-shop.png" alt="Weapon shop" width="49%">
+</p>
+
 ## Translation status
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Dialogue / story (all chapters, town talk, ending) | Translated |
+| Menus, items, spells, enemies, battle and memory card messages | Translated |
+| Profile cards, goals, day cards, other pictures with text | Translated |
+| Credits | Translated; some staff names are guessed readings |
+| Title logo | 時の道標 kept, the rest is English in the original |
+| Voices and songs | Japanese (the text of the story's voiced lines is translated) |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Known issues: none known. See [Issues](../../issues).
 
 ## What's here
 

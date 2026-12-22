@@ -53,6 +53,12 @@ python -X utf8 tools/tour.py sheets       # work/qa/tour/*.png for the reviewers
 - The machine's emulator slots are shared with other projects: a full run takes 10 to 30 minutes. Start it detached.
 - `stress_*` scenes: the longest names and the largest numbers in every menu.
 
+## Playtest
+
+`docs/playtester-brief.md` is the brief. `play.py` sessions start from `ch<n>` or `battle_*` states **made on the build under
+test** (`scene_states.py regen` with only those rows, into `work/playtest/states/`): a state from an older build shows the
+Japanese that build still had. `tools/debug/cheat.lua` makes fights short; a call that starts with `select` leaves one enemy.
+
 ## Know this
 
 - Load is greyed out until the card holds a save; `menu_load` saves first.

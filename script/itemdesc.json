@@ -116,7 +116,7 @@
  {
   "id": "itemdesc:19",
   "jp": "腕に巻くバンド。\n気休め程度の威力しかない。",
-  "en": "A band you wrap around your arm. Its power is little more than a comfort.",
+  "en": "A band you wrap around your wrist. Its power is mostly for your peace of mind.",
   "box": "itemdesc"
  },
  {
@@ -386,7 +386,7 @@
  {
   "id": "itemdesc:64",
   "jp": "鉄でできた黒光りした杖。\nこれで殴られると、かなり痛い。",
-  "en": "A wand of gleaming black iron. Getting hit with this hurts quite a lot.",
+  "en": "A wand of gleaming black iron. Getting hit with this hurts a whole lot.",
   "box": "itemdesc"
  },
  {
@@ -446,7 +446,7 @@
  {
   "id": "itemdesc:74",
   "jp": "柄に魔力封じ込まれたが石があるため、\n飛行する事ができる上威力も絶大。",
-  "en": "The stone in its hilt has magic sealed inside, so it lets you fly, and its power is tremendous to boot.",
+  "en": "A knife that can fly, thanks to the magic sealed in the stone on its hilt. Its power is tremendous to boot.",
   "box": "itemdesc"
  },
  {

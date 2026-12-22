@@ -37,14 +37,19 @@ def normal(text):
     return text.translate(SAME)
 
 
+def gap(line, i):
+    """Empty columns behind glyph i: one, but two between l and !, or "Al!" reads as "All"."""
+    return 2 if line[i:i + 2] == "l!" else 1
+
+
 @lru_cache(None)
 def width(line):
-    """Pixels from the first column to the last inked one; every glyph is followed by one empty column."""
+    """Pixels from the first column to the last inked one."""
     line = normal(line)
     missing = sorted(set(line) - set(glyphs()))
     if missing:
         raise ValueError(f"no glyph for {''.join(missing)!r} in {line!r}")
-    return sum(glyphs()[c].shape[1] + 1 for c in line) - 1 if line else 0
+    return sum(glyphs()[c].shape[1] + gap(line, i) for i, c in enumerate(line)) - 1 if line else 0
 
 
 def wrap(text, limit):
@@ -69,10 +74,11 @@ def draw(lines, shape, x=1, y=2):
         at, top = x, y + n * LINE
         if at + width(line) > shape[1] or top + ROWS > shape[0] and line:
             raise ValueError(f"does not fit {shape[1]} x {shape[0]}: {line!r}")
-        for c in normal(line):
+        line = normal(line)
+        for i, c in enumerate(line):
             g = glyphs()[c]
             ink[top:top + ROWS, at:at + g.shape[1]] |= g
-            at += g.shape[1] + 1
+            at += g.shape[1] + gap(line, i)
     return ink
 
 
