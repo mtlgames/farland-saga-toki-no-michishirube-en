@@ -2,73 +2,73 @@
  {
   "id": "stat:0",
   "jp": "攻撃力",
-  "en": "",
+  "en": "Attack",
   "box": "stat"
  },
  {
   "id": "stat:1",
   "jp": "防御力",
-  "en": "",
+  "en": "Defense",
   "box": "stat"
  },
  {
   "id": "stat:2",
   "jp": "知力",
-  "en": "",
+  "en": "Intellect",
   "box": "stat"
  },
  {
   "id": "stat:3",
   "jp": "魔抗力",
-  "en": "",
+  "en": "Resist",
   "box": "stat"
  },
  {
   "id": "stat:4",
   "jp": "敏捷さ",
-  "en": "",
+  "en": "Agility",
   "box": "stat"
  },
  {
   "id": "stat:5",
   "jp": "火の属性",
-  "en": "",
+  "en": "Fire",
   "box": "stat"
  },
  {
   "id": "stat:6",
   "jp": "水の属性",
-  "en": "",
+  "en": "Water",
   "box": "stat"
  },
  {
   "id": "stat:7",
   "jp": "風の属性",
-  "en": "",
+  "en": "Wind",
   "box": "stat"
  },
  {
   "id": "stat:8",
   "jp": "土の属性",
-  "en": "",
+  "en": "Earth",
   "box": "stat"
  },
  {
   "id": "stat:9",
   "jp": "光の属性",
-  "en": "",
+  "en": "Light",
   "box": "stat"
  },
  {
   "id": "stat:10",
   "jp": "闇の属性",
-  "en": "",
+  "en": "Dark",
   "box": "stat"
  },
  {
   "id": "stat:11",
   "jp": "移動力",
-  "en": "",
+  "en": "Move",
   "box": "stat"
  }
 ]

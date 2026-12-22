@@ -40,3 +40,12 @@ and the first scenes; battle, shop and ending screens are known from their files
 - 1214-1217: Sega Saturn backup memory notices. **guess**: unreachable on PS1; look for them in the QA tour.
 - 791, 799, 807: 愛 on the back of a cloak, part of the character's costume. Redraw only if the user asks.
 - Already English: 300, 690 (Farland Saga Episode II), 304 (PRESS START BUTTON), 307, 4191-4201 (LANDING, HP UP!, MISS!).
+
+## Redraws
+- `gfx/*.tsv` (one row per label) and `tools/art.py` (cards, ending lines), `tools/gfx_over.py` (game over 2) hold the English; `tools/gfx.py check`
+  tests them, `tools/gfx.py preview OUT [N..]` shows original above English. `tools/build.py` draws them; the marker disc
+  does not.
+- 288 and 251 (title) keep 時の道標: D9. 1179, 1180 and 1202 are in the range above but hold no Japanese.
+- Staff roll: the voice actors use their known romanised names. These staff readings are **guesses** from the kanji:
+  伊槻 康弘 Yasuhiro Itsuki, 花折 聡佳 Satoka Hanaori, 岳本 英誠 Eisei Takemoto, 上妻 英明 Hideaki Kozuma, 濱本 円人 Enjin
+  Hamamoto, 寸村 真佐夫 Masao Sunmura, 藤原 聡祥 Toshiyoshi Fujiwara, 笠原 智緒 Tomoo Kasahara, 吉田 光孝 Mitsutaka Yoshida.

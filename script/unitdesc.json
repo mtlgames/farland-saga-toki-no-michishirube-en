@@ -2,205 +2,205 @@
  {
   "id": "unitdesc:0",
   "jp": "変態撲滅の旗印のもと、アルに怒りを\n燃やす（自称）正義の美少女。\nもはや誰も彼女を止められない。",
-  "en": "",
+  "en": "A (self-proclaimed) beautiful maiden of justice who burns with rage at Al under the banner of pervert extermination. Nobody can stop her now.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:1",
   "jp": "#剣士",
-  "en": "",
+  "en": "#Swordsman",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:2",
   "jp": "何だかよくわからないままオロオロしている\n世間知らずな少女。だが、下手に近づくと痛\nい目に会うぞ。",
-  "en": "",
+  "en": "A sheltered girl who's all in a fluster without really knowing what's going on. Get too close, though, and you'll be sorry.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:3",
   "jp": "道で冒険者らしい男を呼び止めては戦いを\n挑む、実にはた迷惑な少女。\nその拳の下に沈んだ男は数知れず。",
-  "en": "",
+  "en": "A real public nuisance who stops any man on the road who looks like an adventurer and picks a fight. Countless men have gone down under her fists.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:4",
   "jp": "#セイレーン",
-  "en": "",
+  "en": "#Siren",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:5",
   "jp": "#盗賊",
-  "en": "",
+  "en": "#Thief",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:6",
   "jp": "#精霊使い",
-  "en": "",
+  "en": "#Elementalist",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:7",
   "jp": "#ＮＰＣ",
-  "en": "",
+  "en": "#NPC",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:8",
   "jp": "#宝箱",
-  "en": "",
+  "en": "#Treasure Chest",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:9",
   "jp": "#金",
-  "en": "",
+  "en": "#Money",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:10",
   "jp": "ごく一般的なスライム。\n弱いので冒険の初心者に最適の教材。",
-  "en": "",
+  "en": "Your everyday, garden-variety slime. It's weak, so it's the ideal teaching aid for novice adventurers.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:11",
   "jp": "ちょっと強いスライム。\nでも所詮はザコ。",
-  "en": "",
+  "en": "A slightly stronger slime. Still small fry, though.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:12",
   "jp": "そんなに強くはないが、毒を持っているので\n備えのない人は要注意。",
-  "en": "",
+  "en": "It's not all that strong, but it is poisonous, so watch out if you didn't come prepared.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:13",
   "jp": "スライムの中ではかなり強い部類に入るが、\n特殊能力を持っているわけではないので怖く\nない。",
-  "en": "",
+  "en": "It's one of the stronger kinds of slime, but it has no special abilities, so it's nothing to be scared of.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:14",
   "jp": "スライムの分際で眠りの魔法を使う。\nそのあと、タコ殴りにされるのだ。",
-  "en": "",
+  "en": "A mere slime that has the nerve to use sleep magic. Then it beats you to a pulp.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:15",
   "jp": "白い毛並みの猫。金持ちの飼い猫らしく、\n優雅でタカビー。魅惑に注意。",
-  "en": "",
+  "en": "A cat with white fur. As you'd expect from a rich person's pet, it's elegant and stuck-up. Beware of its charms.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:16",
   "jp": "艶やかな黒い毛を持った猫。\n動きもしなやかで、猫の中では格段に強い。",
-  "en": "",
+  "en": "A cat with glossy black fur. Its movements are supple, and it's far stronger than other cats.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:17",
   "jp": "３色の毛を持つもっとも一般的な猫。\n野生なので結構強い。",
-  "en": "",
+  "en": "The most common kind of cat, with fur in three colors. It lives wild, so it's fairly strong.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:18",
   "jp": "民家に入り込んでは金目のものを盗み出す。\nその程度の悪党だから、所詮はザコ。",
-  "en": "",
+  "en": "Sneaks into people's houses and steals their valuables. That's about as bad as he gets, so he's just small fry.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:19",
   "jp": "裏道を闊歩しては、すれ違う者にガンを\n飛ばし、視線が合うと脅して金を奪い取る。",
-  "en": "",
+  "en": "Struts around the back alleys glaring at everyone he passes. Meet his eye and he'll threaten you and take your money.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:20",
   "jp": "虎縞模様の猫。虎に近いのかどうかは知ら\nないがちょっとだけ強い。",
-  "en": "",
+  "en": "A cat with tiger stripes. Don't ask me if it's anything like a real tiger, but it is a tiny bit stronger.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:21",
   "jp": "双頭の首を持つ水棲型の爬虫類。牙には毒\nがあるので要注意。飼い慣らすこともできる\nらしいが。",
-  "en": "",
+  "en": "A two-headed aquatic reptile. Watch out for its poisonous fangs. They say it can be tamed, but...",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:22",
   "jp": "頭部と胸は人間の女性、それ以外は猛禽類と\nいうモンスター。集団で襲いかかって獲物を\n狩る。",
-  "en": "",
+  "en": "A monster with the head and chest of a human woman and the rest of a bird of prey. They hunt by swooping down on their victims in packs.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:23",
   "jp": "地底に生息する巨大なモンスター。\n鉱山の神として崇めることもある。\n怒ると地震を起こす困ったちゃん。",
-  "en": "",
+  "en": "A gigantic monster that lives deep underground. Some worship it as the god of the mine. A real problem child that causes earthquakes when it's mad.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:24",
   "jp": "ハイテク合金と最先端の技術を結集して\n作られている、今、もっともイケてる\nゴーレム。",
-  "en": "",
+  "en": "Built from high-tech alloys and cutting-edge technology, this is the hottest golem around right now.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:25",
   "jp": "岩で作られた操り人形。\n魔法が非常に効きにくいので直接攻撃で\n倒そう。",
-  "en": "",
+  "en": "A puppet made of rock. Magic hardly works on it, so take it down with direct attacks.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:26",
   "jp": "石で作られた操り人形。\n魔法が非常に効きにくいので直接攻撃で\n倒そう。",
-  "en": "",
+  "en": "A puppet made of stone. Magic hardly works on it, so take it down with direct attacks.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:27",
   "jp": "普通の幽霊。幽霊だから斬っても効かない。\n幽霊だから魔法で倒そう。",
-  "en": "",
+  "en": "An ordinary ghost. It's a ghost, so cutting it does nothing. It's a ghost, so take it down with magic.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:28",
   "jp": "強い幽霊。こいつも魔法しか効かない上、\nこちらの体力を吸い取りに来るという極悪\n非道な魔物。",
-  "en": "",
+  "en": "A strong ghost. Only magic works on this one, too, and it even comes to suck out your HP. As wicked as monsters get.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:29",
   "jp": "羽を持った小さな妖精。\n攻撃力は大してないが、回復の魔法\nを使える。",
-  "en": "",
+  "en": "A tiny fairy with wings. Its attack power isn't much, but it can use healing magic.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:30",
   "jp": "いたずら好きの小妖精。\n眠りのしずくで旅行く人を夢の世界へ誘う。",
-  "en": "",
+  "en": "A tiny fairy who loves mischief. It lures travelers into the world of dreams with its drops of sleep.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:31",
   "jp": "全てのアンデッドを操る極悪非道な魔導師。\nその顔は見る者全てに恐怖を抱かせずに\nいられない。",
-  "en": "",
+  "en": "A wicked, heartless mage who commands all the undead. That face can't help but strike fear into everyone who sees it.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:32",
   "jp": "骸骨兵士。防御力はさほどでもないが、\n攻撃力が高いので先手必勝。",
-  "en": "",
+  "en": "A skeleton soldier. Its defense isn't much, but its attack power is high, so strike first and win.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:33",
   "jp": "食屍鬼とも言う。死体を貪る、おぞましい\n魔物。攻撃されると、マヒしてしまう危険\nがある。",
-  "en": "",
+  "en": "Also known as a corpse-eater. A gruesome monster that feasts on dead bodies. Its attacks may leave you numb.",
   "box": "unitdesc"
  },
  {
@@ -218,19 +218,19 @@
  {
   "id": "unitdesc:36",
   "jp": "#迷子の子供",
-  "en": "",
+  "en": "#Lost Child",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:37",
   "jp": "ジャンのこと。",
-  "en": "",
+  "en": "That's Jean.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:38",
   "jp": "捕まったルル。",
-  "en": "",
+  "en": "Lulu, captured.",
   "box": "unitdesc"
  },
  {
@@ -260,67 +260,67 @@
  {
   "id": "unitdesc:43",
   "jp": "翼を持った邪悪な魔物。\n落ち着いて相手をすればさほど手強く\nはない。",
-  "en": "",
+  "en": "An evil monster with wings. Keep a cool head, and it's not all that tough.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:44",
   "jp": "ちょっと見るとインプとよく似ているが、\n眠りの魔法を仕掛けてくるので要注意！",
-  "en": "",
+  "en": "At a glance it looks a lot like an imp, but this one will hit you with sleep magic, so watch out!",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:45",
   "jp": "捕らえられたかわいそうなアリス。",
-  "en": "",
+  "en": "Poor, captive Alice.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:46",
   "jp": "暗黒の世界から召還された、きわめて強力な\n力を持った魔物。\n人間の体力を吸い取る力を持つ。",
-  "en": "",
+  "en": "An extremely powerful monster summoned from the world of darkness. It has the power to suck out a human's HP.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:47",
   "jp": "頭部と胸は人間の女性、それ以外は猛禽類\nというモンスター。\n集団で襲いかかって獲物を狩る。",
-  "en": "",
+  "en": "A monster with the head and chest of a human woman and the rest of a bird of prey. They hunt by swooping down on their victims in packs.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:48",
   "jp": "深海に棲むごく一般的なカニ。\n産卵時には砂浜に上がってくるが、この時\nは極めて凶暴。",
-  "en": "",
+  "en": "A perfectly ordinary crab that lives in the deep sea. It comes up on the beach to lay its eggs, and it's extremely ferocious when it does.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:49",
   "jp": "８年前までアトラクタを支配していた、\nギルドの頭領。\n野生のモンスターを操る。",
-  "en": "",
+  "en": "The boss of the old Guild, which ruled Atracta until eight years ago. He controls wild monsters.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:50",
   "jp": "ニワトリとトカゲを合成したような魔獣。\n見た目は滑稽だが、石化ガスを使うという\n物騒な魔物。",
-  "en": "",
+  "en": "A magical beast that looks like a cross between a chicken and a lizard. It's funny to look at, but it's a menace that uses petrifying gas.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:51",
   "jp": "暗黒系の魔術を駆使する魔法使い。\n攻撃力の高い呪文を使ってくる。",
-  "en": "",
+  "en": "A mage who wields the sorcery of darkness. He'll use spells with high attack power.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:52",
   "jp": "主に化学などに詳しい。\n魔法使いと言うよりは、学者と言った感じ。\n回復系の魔法を使う。",
-  "en": "",
+  "en": "An expert in chemistry and the like. More of a scholar than a mage, really. He uses healing magic.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:53",
   "jp": "小さな邪妖精。陰険そうな顔つきに違わず、\n陰険な魔法を仕掛け、その影で笑っている\nのだ。",
-  "en": "",
+  "en": "A tiny evil fairy. It casts magic every bit as sneaky as its sneaky face suggests, then laughs about it behind your back.",
   "box": "unitdesc"
  },
  {
@@ -332,25 +332,25 @@
  {
   "id": "unitdesc:55",
   "jp": "下っ端。使いっ走り。\nとにかくあらゆる意味で悪党の最下層を指す\nが、攻撃力は結構侮れない。",
-  "en": "",
+  "en": "An underling. An errand boy. He's the lowest of the low among villains in every sense, but his attack power is not to be taken lightly.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:56",
   "jp": "火と土を操る魔法使い。\nつまり、水と風で攻めれば良い。",
-  "en": "",
+  "en": "A mage who commands fire and earth. In other words, hit him with water and wind.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:57",
   "jp": "深海に棲むカニ。滅多に陸には上がって\n来ないが毒を持っているので見かけたら\n逃げるべし。",
-  "en": "",
+  "en": "A crab that lives in the deep sea. It hardly ever comes ashore, but it's poisonous, so if you spot one, run.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:58",
   "jp": "水と風を操る魔法使い。\n燃やすか、あるいは土の魔法でやっつけ\nちゃえ。",
-  "en": "",
+  "en": "A mage who commands water and wind. Burn him, or just let him have it with earth magic.",
   "box": "unitdesc"
  },
  {
@@ -362,19 +362,19 @@
  {
   "id": "unitdesc:60",
   "jp": "アトラクタで、２番目にお金持ちの\nエリザベスさんの猫。体重１０Ｋｇ。\nとってもかわいい。",
-  "en": "",
+  "en": "The cat of Elizabeth-san, the second richest person in Atracta. Weighs 10 kg. Absolutely adorable.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:61",
   "jp": "コウモリの翼を持った、妖艶な女性の魔物。\n敵をその妖しい魅力を使って誘惑し、\n味方にする。",
-  "en": "",
+  "en": "A bewitching female monster with the wings of a bat. She uses her unearthly charms to seduce enemies and win them over to her side.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:62",
   "jp": "はるか西方からやって来た、永遠の旅人。\n戦闘力は極めて高いのだが、とある墓を\n守って一歩も動かない。",
-  "en": "",
+  "en": "An eternal traveler who came from the far west. His fighting ability is extremely high, but he guards a certain grave and won't move a single step.",
   "box": "unitdesc"
  },
  {
@@ -386,61 +386,61 @@
  {
   "id": "unitdesc:64",
   "jp": "最初は不定形のスライムのような生物だが、\n一度攻撃されると相手の姿、能力をコピー\nする。",
-  "en": "",
+  "en": "It starts out as a shapeless creature like a slime, but once it's attacked, it copies its opponent's looks and abilities.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:65",
   "jp": "デーモンを束ねるさらに強大な魔物。\n爆炎の魔法は灰すらも残さない。",
-  "en": "",
+  "en": "An even mightier monster that leads the demons. Its blast magic doesn't even leave ashes behind.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:66",
   "jp": "天上界において、神々に仕える最下級の\n兵士。\n魔法を駆使して攻撃して来る。",
-  "en": "",
+  "en": "The lowest-ranking soldiers who serve the gods in heaven. They attack with every kind of magic.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:67",
   "jp": "エンジェルよりもさらに上位の天使。\nもちろん、攻撃力なども高くなっている。",
-  "en": "",
+  "en": "An angel of higher rank than an ordinary Angel. Its attack power and the like are higher too, of course.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:68",
   "jp": "かつては、天上界において絶大なる力を\n持っていたが、その力故に地に墜とされた。\n攻撃力絶大。",
-  "en": "",
+  "en": "Once wielded tremendous power in heaven, but was cast down to earth for that very power. His attack power is immense.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:69",
   "jp": "天使の中でも、中級の位にいた者が魔界に\n墜ちるとこれになる。魔力も高く、すべての\nデーモンを統べる。",
-  "en": "",
+  "en": "What becomes of an angel of the middle ranks who falls to the demon realm. Its magic is strong, and it rules over all demons.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:70",
   "jp": "普通の海賊。海で商船を見つけては\n襲いかかり、金品を奪う。",
-  "en": "",
+  "en": "An ordinary pirate. He attacks merchant ships whenever he finds them at sea and robs them of their valuables.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:71",
   "jp": "かつては、北の海で猛威を振るった海賊の\n一族。落ちぶれた今でも、その力は驚異。\n腐っても鯛。",
-  "en": "",
+  "en": "One of a clan of pirates who once ravaged the northern seas. Even now, in their decline, their strength is a menace. You can't keep a good fish down.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:72",
   "jp": "天上界における天使の階級の中でも最高位に\n位置する者の称号。使命を帯びて地上に降り\nる者もいる。",
-  "en": "",
+  "en": "The title of those who hold the very highest rank among the angels of heaven. Some come down to earth on a mission.",
   "box": "unitdesc"
  },
  {
   "id": "unitdesc:73",
   "jp": "強大な力を持つ天使同士が合体して生まれ\n変わった。だが、合体した者同士が協力的で\nなければ怖くない。",
-  "en": "",
+  "en": "Reborn from the union of two angels of great power. But if the ones who merged don't cooperate, it's nothing to be afraid of.",
   "box": "unitdesc"
  }
 ]

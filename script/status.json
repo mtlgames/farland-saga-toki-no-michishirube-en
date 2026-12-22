@@ -2,73 +2,73 @@
  {
   "id": "status:0",
   "jp": "正常",
-  "en": "",
+  "en": "Normal",
   "box": "status"
  },
  {
   "id": "status:1",
   "jp": "気絶",
-  "en": "",
+  "en": "KO'd",
   "box": "status"
  },
  {
   "id": "status:2",
   "jp": "毒化",
-  "en": "",
+  "en": "Poison",
   "box": "status"
  },
  {
   "id": "status:3",
   "jp": "眠り",
-  "en": "",
+  "en": "Asleep",
   "box": "status"
  },
  {
   "id": "status:4",
   "jp": "石化",
-  "en": "",
+  "en": "Stone",
   "box": "status"
  },
  {
   "id": "status:5",
   "jp": "凍結",
-  "en": "",
+  "en": "Frozen",
   "box": "status"
  },
  {
   "id": "status:6",
   "jp": "沈黙",
-  "en": "",
+  "en": "Silent",
   "box": "status"
  },
  {
   "id": "status:7",
   "jp": "魅了",
-  "en": "",
+  "en": "Charm",
   "box": "status"
  },
  {
   "id": "status:8",
   "jp": "マヒ",
-  "en": "",
+  "en": "Numb",
   "box": "status"
  },
  {
   "id": "status:9",
   "jp": "透明",
-  "en": "",
+  "en": "Hidden",
   "box": "status"
  },
  {
   "id": "status:10",
   "jp": "俊敏",
-  "en": "",
+  "en": "Haste",
   "box": "status"
  },
  {
   "id": "status:11",
   "jp": "浮遊",
-  "en": "",
+  "en": "Float",
   "box": "status"
  }
 ]

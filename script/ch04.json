@@ -2,7 +2,7 @@
  {
   "id": "4001",
   "jp": "あ、あの・・・",
-  "en": "",
+  "en": "U-Um...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "4:0"
@@ -10,7 +10,7 @@
  {
   "id": "4002",
   "jp": "うふふふふふふ",
-  "en": "",
+  "en": "Mmm-hm-hm-hm-hm...",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:0"
@@ -18,7 +18,7 @@
  {
   "id": "4003",
   "jp": "（イライライライライラ）",
-  "en": "",
+  "en": "(Grrr, grrr, grrr, grrr!)",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:0"
@@ -26,7 +26,7 @@
  {
   "id": "4004",
   "jp": "アルぅ、\n食べさせてあげよっか？",
-  "en": "",
+  "en": "Aaal... Want me to feed ya?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:0"
@@ -34,7 +34,7 @@
  {
   "id": "4005",
   "jp": "い、いえ、自分で食べられます\n・・",
-  "en": "",
+  "en": "N-No, thank you. I think I can feed myself...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "4:0"
@@ -42,7 +42,7 @@
  {
   "id": "4006",
   "jp": "クスクスクス",
-  "en": "",
+  "en": "Tee hee hee...",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:0"
@@ -50,7 +50,7 @@
  {
   "id": "4007",
   "jp": "ちょっと！アルが困ってるじゃ\nない！",
-  "en": "",
+  "en": "Hey! Can't you see you're bothering Al!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:0"
@@ -67,7 +67,7 @@
  {
   "id": "4009",
   "jp": "もしかして、妬いてる？",
-  "en": "",
+  "en": "Ohh? Don't tell me you're jealous.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:0"
@@ -75,7 +75,7 @@
  {
   "id": "4010",
   "jp": "だっ！誰が！！",
-  "en": "",
+  "en": "Wh-Who's jealous!? Not ME!!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:0"
@@ -83,7 +83,7 @@
  {
   "id": "4011",
   "jp": "アハハハハ、冗談だよ。でさ、\nこれからどうするんだい？",
-  "en": "",
+  "en": "Ahahaha! Just kidding, buddy. So, what're we gonna do now?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:0"
@@ -91,7 +91,7 @@
  {
   "id": "4012",
   "jp": "まったくもう・・実は、さっき\nちょっとギルドに寄って来たん\nだけどね。",
-  "en": "",
+  "en": "Oh, for crying out loud... Well, anyway, I dropped by the Guild a little while ago.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:0"
@@ -99,7 +99,7 @@
  {
   "id": "4013",
   "jp": "今日はまだお仕事の依頼は来て\nないらしいの",
-  "en": "",
+  "en": "And it looks like no jobs have come in yet today.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:0"
@@ -107,7 +107,7 @@
  {
   "id": "4014",
   "jp": "フーン・・じゃあさ、この街を\n案内してくれよ。あたい、ここ\nは初めて来たばかりだからさ",
-  "en": "",
+  "en": "Hmm... Then show me around town, would ya? I only just got here. Never been before.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:0"
@@ -115,7 +115,7 @@
  {
   "id": "4015",
   "jp": "実は、ボクもまだよく知らない\nの",
-  "en": "",
+  "en": "Actually, I don't really know my way around yet, either.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:0"
@@ -123,7 +123,7 @@
  {
   "id": "4016",
   "jp": "アリスなら詳しいんじゃない？",
-  "en": "",
+  "en": "Maybe Alice knows it better?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "4:0"
@@ -131,7 +131,7 @@
  {
   "id": "4017",
   "jp": "私、あまり屋敷から外に出たこ\nとがなくて・・それほど詳しい\nわけじゃないの",
-  "en": "",
+  "en": "I seldom left the house, I'm afraid... so I do not know the town all that well.",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "4:0"
@@ -139,7 +139,7 @@
  {
   "id": "4018",
   "jp": "んじゃさ、今日は街を見て廻ろ\nうぜ",
-  "en": "",
+  "en": "Then let's go have a look around town today. All of us.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:0"
@@ -147,7 +147,7 @@
  {
   "id": "4019",
   "jp": "そーね。装備も整えたいし",
-  "en": "",
+  "en": "Yeah, let's! I've been meaning to get us some better gear, too.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:0"
@@ -155,7 +155,7 @@
  {
   "id": "4020",
   "jp": "暇そうね",
-  "en": "",
+  "en": "You look bored.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:91"
@@ -163,7 +163,7 @@
  {
   "id": "4021",
   "jp": "んー？あぁ、お前さんか・・・",
-  "en": "",
+  "en": "Hm? Oh, it's you...",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:91"
@@ -171,7 +171,7 @@
  {
   "id": "4022",
   "jp": "仕事ないの？",
-  "en": "",
+  "en": "Got no work?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:91"
@@ -179,7 +179,7 @@
  {
   "id": "4023",
   "jp": "仕事ないの",
-  "en": "",
+  "en": "Got no work.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:91"
@@ -187,7 +187,7 @@
  {
   "id": "4024",
   "jp": "はっ！？アリスちゃん、また家\n出したんですの？",
-  "en": "",
+  "en": "Oh!? Alice-chan, did you run away from home again? You did, didn't you!?",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "4:20"
@@ -195,7 +195,7 @@
  {
   "id": "4025",
   "jp": "あのー、ボクもいるんだけど",
-  "en": "",
+  "en": "Uh, hello? I'm here, too, you know.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:20"
@@ -203,7 +203,7 @@
  {
   "id": "4026",
   "jp": "えええぇっ！？まさか、皆さん\nご一緒に家出ですかぁ！？",
-  "en": "",
+  "en": "Whaaat!? Don't tell me you ALL ran away from home together, did you, did youuu!?",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "4:20"
@@ -211,7 +211,7 @@
  {
   "id": "4027",
   "jp": "そんなわけないでしょーが！",
-  "en": "",
+  "en": "No way! Of course we didn't!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:20"
@@ -219,7 +219,7 @@
  {
   "id": "4028",
   "jp": "今度家出する時は、あたしもま\nぜてください",
-  "en": "",
+  "en": "Next time you run away from home, please take me along, please do!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "4:98"
@@ -227,7 +227,7 @@
  {
   "id": "4029",
   "jp": "あのねぇ・・・",
-  "en": "",
+  "en": "Oh, c'mon...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:98"
@@ -235,7 +235,7 @@
  {
   "id": "4030",
   "jp": "ここでアルを拾ったの",
-  "en": "",
+  "en": "This is where I picked up Al.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:53"
@@ -243,7 +243,7 @@
  {
   "id": "4031",
   "jp": "拾ったって・・・",
-  "en": "",
+  "en": "\"Picked up\"...?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "4:53"
@@ -251,7 +251,7 @@
  {
   "id": "4032",
   "jp": "もう一人くらい落ちていないの\nか？",
-  "en": "",
+  "en": "Ain't there another one lying around here somewhere?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:53"
@@ -268,7 +268,7 @@
  {
   "id": "4034",
   "jp": "いくら探してもアルは落ちてな\nいわよ",
-  "en": "",
+  "en": "Look all you want, you're not gonna find any more Als lying around.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:97"
@@ -276,7 +276,7 @@
  {
   "id": "4035",
   "jp": "・・・むー",
-  "en": "",
+  "en": "...Aww.",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "4:97"
@@ -284,7 +284,7 @@
  {
   "id": "4036",
   "jp": "おおっ、いらっしゃい！",
-  "en": "",
+  "en": "Ohhh, WELCOME!",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "4:93"
@@ -292,7 +292,7 @@
  {
   "id": "4037",
   "jp": "こりゃまた景気のいい親父だな",
-  "en": "",
+  "en": "Well, ain't you a lively old man!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:93"
@@ -300,7 +300,7 @@
  {
   "id": "4038",
   "jp": "ほう、嬢ちゃんは何か武道を\nやっとるな？",
-  "en": "",
+  "en": "Oho! You practice some martial art, don't you, young lady?",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "4:93"
@@ -308,7 +308,7 @@
  {
   "id": "4039",
   "jp": "まぁね。おじさんもいい身体し\nてるじゃないか",
-  "en": "",
+  "en": "Sure do. Ya got a pretty fine body yourself, pops.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:93"
@@ -316,7 +316,7 @@
  {
   "id": "4040",
   "jp": "うむっ！極限まで鍛えぬかれた\n肉体に、巨大な鋼の武器！そし\nてほとばしる汗！",
-  "en": "",
+  "en": "INDEED! Flesh forged to its utmost limits! Colossal weapons of steel! And gushing, glistening sweat!",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "4:93"
@@ -324,7 +324,7 @@
  {
   "id": "4041",
   "jp": "これこそ美の極致！",
-  "en": "",
+  "en": "THIS is the very pinnacle of beauty!",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "4:93"
@@ -332,7 +332,7 @@
  {
   "id": "4042",
   "jp": "その頭も？",
-  "en": "",
+  "en": "That head, too?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:93"
@@ -340,7 +340,7 @@
  {
   "id": "4043",
   "jp": "究極の美に毛は不要！",
-  "en": "",
+  "en": "Ultimate beauty has no need of HAIR!",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "4:93"
@@ -348,7 +348,7 @@
  {
   "id": "4044",
   "jp": "イカしてるぜ、おっさん",
-  "en": "",
+  "en": "Ya look damn cool, old man.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:93"
@@ -356,7 +356,7 @@
  {
   "id": "4045",
   "jp": "ありがとおっ！さあっ、好きな\nだけ見ていってくれ！",
-  "en": "",
+  "en": "Thank yooou! Now, feast your eyes on anything you like, for as long as you like!",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "4:93"
@@ -364,7 +364,7 @@
  {
   "id": "4046",
   "jp": "むううぅ、いらっしゃいぃ！",
-  "en": "",
+  "en": "Hnnnngh, WELCOOOME!",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "4:94"
@@ -372,7 +372,7 @@
  {
   "id": "4047",
   "jp": "どうして、お客が来るたびに\nポージングするの？",
-  "en": "",
+  "en": "How come you strike a pose every time a customer walks in, mister?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:94"
@@ -380,7 +380,7 @@
  {
   "id": "4048",
   "jp": "いらっしゃいませぇ！あら、新\nしいお友達？",
-  "en": "",
+  "en": "Welcooome! Oh my, a new friend, hon?",
   "box": "dialogue",
   "speaker": "ショップ姉ちゃん",
   "event": "4:95"
@@ -388,7 +388,7 @@
  {
   "id": "4049",
   "jp": "フゥ・・・そろそろ、休みませ\nんか？",
-  "en": "",
+  "en": "Phew... Might we stop for a little rest soon?",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "4:99"
@@ -396,7 +396,7 @@
  {
   "id": "4050",
   "jp": "そーね。お茶でもしよっか",
-  "en": "",
+  "en": "Yeah, let's. How about some tea, you guys?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:99"
@@ -404,7 +404,7 @@
  {
   "id": "4051",
   "jp": "いらっしゃいませ。ご注文は何\nになさいますか？",
-  "en": "",
+  "en": "Welcome. And may I take your order?",
   "box": "dialogue",
   "speaker": "ウェイトレス",
   "event": "4:55"
@@ -412,7 +412,7 @@
  {
   "id": "4052",
   "jp": "ボク、ロイヤルミルクティー",
-  "en": "",
+  "en": "Royal milk tea for me!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:55"
@@ -420,7 +420,7 @@
  {
   "id": "4053",
   "jp": "ん〜・・プリン・ア・ラ・モー\nド！",
-  "en": "",
+  "en": "Hmmm... The pudding a la mode, please!",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "4:55"
@@ -428,7 +428,7 @@
  {
   "id": "4054",
   "jp": "ホット",
-  "en": "",
+  "en": "Coffee. Hot.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:55"
@@ -436,7 +436,7 @@
  {
   "id": "4055",
   "jp": "えーと、ミルクください",
-  "en": "",
+  "en": "Um, milk, please.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "4:55"
@@ -444,7 +444,7 @@
  {
   "id": "4056",
   "jp": "かしこまりました。少々お待ち\n下さい",
-  "en": "",
+  "en": "Certainly. It will be just a moment.",
   "box": "dialogue",
   "speaker": "ウェイトレス",
   "event": "4:55"
@@ -452,7 +452,7 @@
  {
   "id": "4057",
   "jp": "おい、気が付いてるか？",
-  "en": "",
+  "en": "Hey, ya noticed?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:55"
@@ -460,7 +460,7 @@
  {
   "id": "4058",
   "jp": "・・・まあね",
-  "en": "",
+  "en": "...You bet.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:55"
@@ -468,7 +468,7 @@
  {
   "id": "4059",
   "jp": "どうします？",
-  "en": "",
+  "en": "What should we do?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "4:55"
@@ -485,7 +485,7 @@
  {
   "id": "4061",
   "jp": "ボクたち、朝からずっとつけら\nれてる",
-  "en": "",
+  "en": "Somebody's been tailing us all morning.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:55"
@@ -502,7 +502,7 @@
  {
   "id": "4063",
   "jp": "ほら、向こうの街灯のところに\nいるだろ？ムチャクチャ怪しい\n奴が",
-  "en": "",
+  "en": "Look, over by that streetlight. See him? Guy looks damn fishy.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:55"
@@ -510,7 +510,7 @@
  {
   "id": "4064",
   "jp": "あ・・・・",
-  "en": "",
+  "en": "Ah...",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "4:55"
@@ -518,7 +518,7 @@
  {
   "id": "4065",
   "jp": "あれは絶対に変態ね",
-  "en": "",
+  "en": "He's a pervert. No way he's not.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:55"
@@ -535,7 +535,7 @@
  {
   "id": "4067",
   "jp": "決まってるじゃねぇか。裏通り\nに連れ込んで半殺しにしてやる",
-  "en": "",
+  "en": "Ain't it obvious? Drag him into a back alley and beat him half to death.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:55"
@@ -543,7 +543,7 @@
  {
   "id": "4068",
   "jp": "えーと・・・",
-  "en": "",
+  "en": "Um, well...",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "4:55"
@@ -551,7 +551,7 @@
  {
   "id": "4069",
   "jp": "そ、そんな乱暴な",
-  "en": "",
+  "en": "I-Isn't that, um, a little violent?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "4:55"
@@ -559,7 +559,7 @@
  {
   "id": "4070",
   "jp": "あの・・・",
-  "en": "",
+  "en": "Um...",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "4:55"
@@ -567,7 +567,7 @@
  {
   "id": "4071",
   "jp": "一体何が目的なんだろ？",
-  "en": "",
+  "en": "What the heck is he after, anyway?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:55"
@@ -584,7 +584,7 @@
  {
   "id": "4073",
   "jp": "何だよ！？さっきから。言いた\nいことがあるならはっきり言え\nよ！",
-  "en": "",
+  "en": "What IS it!? You've been at it a while now. If ya got something to say, spit it out!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:55"
@@ -592,7 +592,7 @@
  {
   "id": "4074",
   "jp": "あれ・・・私のパパです",
-  "en": "",
+  "en": "That man... is my papa.",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "4:55"
@@ -600,7 +600,7 @@
  {
   "id": "4075",
   "jp": "パパ、何してるの？",
-  "en": "",
+  "en": "Papa, what are you doing?",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "4:55"
@@ -608,7 +608,7 @@
  {
   "id": "4076",
   "jp": "なっ、何か用かね？",
-  "en": "",
+  "en": "Y-Yes? May I help you?",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "4:55"
@@ -625,7 +625,7 @@
  {
   "id": "4078",
   "jp": "わっ、わわわ私はただの通りす\nがりの、いいい一般市民だよ",
-  "en": "",
+  "en": "I-I-I am merely an o-o-ordinary citizen who happens to be passing by.",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "4:55"
@@ -642,7 +642,7 @@
  {
   "id": "4080",
   "jp": "だだだだから私はアリスのパパ\nではないと言うのに",
-  "en": "",
+  "en": "Th-Th-That is what I am telling you! I am NOT Alice's papa!",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "4:55"
@@ -650,7 +650,7 @@
  {
   "id": "4081",
   "jp": "ぱーぱ！？",
-  "en": "",
+  "en": "Paaapa!?",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "4:55"
@@ -667,7 +667,7 @@
  {
   "id": "4083",
   "jp": "どうして私をつけまわすの？",
-  "en": "",
+  "en": "Why are you following me around?",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "4:55"
@@ -675,7 +675,7 @@
  {
   "id": "4084",
   "jp": "い、いや、つけまわすだなんて\n人聞きの悪い。ただ私はお前の\nことが心配だから",
-  "en": "",
+  "en": "N-No, \"following you around\" is a dreadful way to put it. I am merely worried about you.",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "4:55"
@@ -683,7 +683,7 @@
  {
   "id": "4085",
   "jp": "迷惑だからやめて",
-  "en": "",
+  "en": "You are being a nuisance. Stop it.",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "4:55"
@@ -691,7 +691,7 @@
  {
   "id": "4086",
   "jp": "し、しかし・・お前の身に何か\nあったら私は・・・",
-  "en": "",
+  "en": "B-But... if anything were to happen to you, I would... Ohhh...",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "4:55"
@@ -699,7 +699,7 @@
  {
   "id": "4087",
   "jp": "ぱぱ！！",
-  "en": "",
+  "en": "PAPA!!",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "4:55"
@@ -707,7 +707,7 @@
  {
   "id": "4088",
   "jp": "はい",
-  "en": "",
+  "en": "Yes, ma'am.",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "4:55"
@@ -715,7 +715,7 @@
  {
   "id": "4089",
   "jp": "嫌いになるわよ",
-  "en": "",
+  "en": "Keep this up, and I will hate you.",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "4:55"
@@ -723,7 +723,7 @@
  {
   "id": "4090",
   "jp": "ちょっと可哀相かも",
-  "en": "",
+  "en": "I feel a little sorry for him, maybe.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "4:55"
@@ -731,7 +731,7 @@
  {
   "id": "4091",
   "jp": "そーね・・・",
-  "en": "",
+  "en": "Yeah, kinda...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:55"
@@ -739,7 +739,7 @@
  {
   "id": "4092",
   "jp": "はーい！まだ暇してる？",
-  "en": "",
+  "en": "Hiii! Still bored?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:71"
@@ -747,7 +747,7 @@
  {
   "id": "4093",
   "jp": "よ、よお",
-  "en": "",
+  "en": "H-Hey there.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:71"
@@ -755,7 +755,7 @@
  {
   "id": "4094",
   "jp": "どうしたの？何か依頼は来た？",
-  "en": "",
+  "en": "What's up? Did any jobs come in?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:71"
@@ -763,7 +763,7 @@
  {
   "id": "4095",
   "jp": "ん、ああ。来たことは来たんだ\nが・・・",
-  "en": "",
+  "en": "Hm? Oh, yeah. One came in, all right, but...",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:71"
@@ -771,7 +771,7 @@
  {
   "id": "4096",
   "jp": "難しい仕事なの？",
-  "en": "",
+  "en": "Is it a tough one?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:71"
@@ -779,7 +779,7 @@
  {
   "id": "4097",
   "jp": "・・・ちょっとな",
-  "en": "",
+  "en": "...Kinda.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:71"
@@ -787,7 +787,7 @@
  {
   "id": "4098",
   "jp": "聞かせてよ。こっちもメンバー\nが増えたから、ちょっとくらい\n難しくても何とかなるかもよ",
-  "en": "",
+  "en": "C'mon, let's hear it! There's more of us now, so even if it's a little tough, I bet we can handle it.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:71"
@@ -795,7 +795,7 @@
  {
   "id": "4099",
   "jp": "あ、ああ・・・",
-  "en": "",
+  "en": "Y-Yeah, well...",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:71"
@@ -803,7 +803,7 @@
  {
   "id": "4100",
   "jp": "この街で２番目に大金持ちの婦\n人、エリザベスさんが可愛がっ\nてた猫が行方不明になった。",
-  "en": "",
+  "en": "There's this lady, Elizabeth-san, second-richest person in town. Her pet cat's gone missing.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:71"
@@ -811,7 +811,7 @@
  {
   "id": "4101",
   "jp": "探し出して、保護して欲しい。\n・・・受けるか？",
-  "en": "",
+  "en": "She wants ya to find it and keep it safe. ...Well? You taking it?",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:71"
@@ -819,7 +819,7 @@
  {
   "id": "4102",
   "jp": "何で、こんな依頼ばっかり\nなのぉ！？",
-  "en": "",
+  "en": "Why is it ALWAYS jobs like this!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:71"
@@ -827,7 +827,7 @@
  {
   "id": "4103",
   "jp": "しょうがねぇだろ？受けちまっ\nたものは",
-  "en": "",
+  "en": "What was I supposed to do? I already took the thing.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:71"
@@ -835,7 +835,7 @@
  {
   "id": "4104",
   "jp": "どんどん、低レベルになってき\nてるじゃないのぉ！だいたい、\nフツー受ける！？こんな依頼！",
-  "en": "",
+  "en": "They're getting lousier and lousier! I mean, who in their right mind takes a job like this!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:71"
@@ -843,7 +843,7 @@
  {
   "id": "4105",
   "jp": "そ、それはだな・・・",
-  "en": "",
+  "en": "L-Look, that's 'cause...",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:71"
@@ -851,7 +851,7 @@
  {
   "id": "4106",
   "jp": "ちょっと、あたくしの可愛いカ\nトリーヌちゃんは見つかりまし\nたの！？",
-  "en": "",
+  "en": "I say, have you found my darling Catherine-chan yet!?",
   "box": "dialogue",
   "speaker": "エリザベス",
   "event": "4:71"
@@ -859,7 +859,7 @@
  {
   "id": "4107",
   "jp": "へっ、へいっ！今から探しに行\nくところでして",
-  "en": "",
+  "en": "Y-Yes, ma'am! We were just about to go and look for her, ma'am!",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:71"
@@ -867,7 +867,7 @@
  {
   "id": "4108",
   "jp": "まさか、この人が・・？",
-  "en": "",
+  "en": "Don't tell me this lady's the...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:71"
@@ -875,7 +875,7 @@
  {
   "id": "4109",
   "jp": "依頼人だ",
-  "en": "",
+  "en": "The client.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:71"
@@ -883,7 +883,7 @@
  {
   "id": "4110",
   "jp": "あーたが、あたくしの可愛いカ\nトリーヌちゃんを探し出して下\nさるのね？",
-  "en": "",
+  "en": "So you are the one who will ever so kindly find my darling Catherine-chan?",
   "box": "dialogue",
   "speaker": "エリザベス",
   "event": "4:71"
@@ -891,7 +891,7 @@
  {
   "id": "4111",
   "jp": "え？ボクは別に・・・",
-  "en": "",
+  "en": "Huh? No, I'm not really...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:71"
@@ -899,7 +899,7 @@
  {
   "id": "4112",
   "jp": "まーっ！？あたくしの可愛いカ\nトリーヌちゃんが、",
-  "en": "",
+  "en": "Goodness gracious!? When my darling Catherine-chan...",
   "box": "dialogue",
   "speaker": "エリザベス",
   "event": "4:71"
@@ -907,7 +907,7 @@
  {
   "id": "4113",
   "jp": "どぉんな恐い目にあっているか\nも知れないと言うのに、何て無\n慈悲なこと言うんザマしょ、",
-  "en": "",
+  "en": "...may be suffering simply DREADFUL horrors this very minute, how can you say something ever so heartless...",
   "box": "dialogue",
   "speaker": "エリザベス",
   "event": "4:71"
@@ -915,7 +915,7 @@
  {
   "id": "4114",
   "jp": "この娘は！",
-  "en": "",
+  "en": "...you wretched girl!",
   "box": "dialogue",
   "speaker": "エリザベス",
   "event": "4:71"
@@ -923,7 +923,7 @@
  {
   "id": "4115",
   "jp": "いえ、そーゆーわけでは・・・",
-  "en": "",
+  "en": "No, hey, that's not what I...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:71"
@@ -931,7 +931,7 @@
  {
   "id": "4116",
   "jp": "んまっ、それじゃ引き受けて下\nさるのね！",
-  "en": "",
+  "en": "Oh my, then you simply WILL take the job, won't you!",
   "box": "dialogue",
   "speaker": "エリザベス",
   "event": "4:71"
@@ -939,7 +939,7 @@
  {
   "id": "4117",
   "jp": "あの子ったら、小さい頃から病\n弱だったから心配ザマス。",
-  "en": "",
+  "en": "She has been ever so sickly since she was tiny. I am simply sick with worry!",
   "box": "dialogue",
   "speaker": "エリザベス",
   "event": "4:71"
@@ -947,7 +947,7 @@
  {
   "id": "4118",
   "jp": "ああっ、今ごろきっとどこかで\n寒さに震えているに違いないザ\nマス！",
-  "en": "",
+  "en": "Ahh, she must be out there somewhere this very moment, simply shivering with cold!",
   "box": "dialogue",
   "speaker": "エリザベス",
   "event": "4:71"
@@ -955,7 +955,7 @@
  {
   "id": "4119",
   "jp": "（きーんきーん）",
-  "en": "",
+  "en": "(Eeeeeng... Eeeeeng...)",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:71"
@@ -963,7 +963,7 @@
  {
   "id": "4120",
   "jp": "・・・ザマしょ？、カトリーヌ\nちゃんは、そんじょそこらの猫\nとはレベルが違うんザマス。",
-  "en": "",
+  "en": "...wouldn't you say? Why, Catherine-chan is simply on another level from your everyday, run-of-the-mill cat.",
   "box": "dialogue",
   "speaker": "エリザベス",
   "event": "4:71"
@@ -971,7 +971,7 @@
  {
   "id": "4121",
   "jp": "血統書付きの、由緒ある血筋の\n猫なんザマス。",
-  "en": "",
+  "en": "She is a cat of ever so noble lineage, I dare say, with a pedigree to prove it.",
   "box": "dialogue",
   "speaker": "エリザベス",
   "event": "4:71"
@@ -979,7 +979,7 @@
  {
   "id": "4122",
   "jp": "コンテストで優勝したこともあ\nるザマスのよオホホホホホホホ\nホ",
-  "en": "",
+  "en": "Why, she has even taken first prize in a contest! Oh ho ho ho ho ho!",
   "box": "dialogue",
   "speaker": "エリザベス",
   "event": "4:71"
@@ -987,7 +987,7 @@
  {
   "id": "4123",
   "jp": "（くわーんくわーん）",
-  "en": "",
+  "en": "(Gwooong... Gwooong...)",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:71"
@@ -995,7 +995,7 @@
  {
   "id": "4124",
   "jp": "とにかく！一刻も早く見つけて\n来るザマスのよ！わかったザマ\nス！？",
-  "en": "",
+  "en": "In any case! You simply MUST find her without a moment's delay! Is that understood!?",
   "box": "dialogue",
   "speaker": "エリザベス",
   "event": "4:71"
@@ -1003,7 +1003,7 @@
  {
   "id": "4125",
   "jp": "はひ・・・",
-  "en": "",
+  "en": "Yesh, ma'am...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:71"
@@ -1011,7 +1011,7 @@
  {
   "id": "4126",
   "jp": "じゃ、あとはよろしく頼むザマ\nス",
-  "en": "",
+  "en": "Well then, I dare say I may leave the rest to you!",
   "box": "dialogue",
   "speaker": "エリザベス",
   "event": "4:71"
@@ -1028,7 +1028,7 @@
  {
   "id": "4128",
   "jp": "と言うわけだ。\nおい、大丈夫か？",
-  "en": "",
+  "en": "So that's the story. Hey, you all right?",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:71"
@@ -1036,7 +1036,7 @@
  {
   "id": "4129",
   "jp": "はっ",
-  "en": "",
+  "en": "Huh!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:71"
@@ -1044,7 +1044,7 @@
  {
   "id": "4130",
   "jp": "気が付いたか",
-  "en": "",
+  "en": "Back with us, are ya?",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:71"
@@ -1052,7 +1052,7 @@
  {
   "id": "4131",
   "jp": "ボク、どうしたの？",
-  "en": "",
+  "en": "What happened to me?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:71"
@@ -1060,7 +1060,7 @@
  {
   "id": "4132",
   "jp": "猫を探す仕事を引き受けたんだ\nよ",
-  "en": "",
+  "en": "You took the job. The one with the cat.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:71"
@@ -1077,7 +1077,7 @@
  {
   "id": "4134",
   "jp": "早く行かねぇと、またエリザベ\nスさんが来るぞ",
-  "en": "",
+  "en": "Better get moving, or Elizabeth-san's gonna be back here.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:71"
@@ -1085,7 +1085,7 @@
  {
   "id": "4135",
   "jp": "でも、猫なんてどうやって探す\nんですか？",
-  "en": "",
+  "en": "But how does one go about looking for a cat, if I may ask?",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "4:71"
@@ -1093,7 +1093,7 @@
  {
   "id": "4136",
   "jp": "居場所はわかってんだ",
-  "en": "",
+  "en": "We already know where she is.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:71"
@@ -1101,7 +1101,7 @@
  {
   "id": "4137",
   "jp": "どこにいるんだ？",
-  "en": "",
+  "en": "So where is she?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:71"
@@ -1109,7 +1109,7 @@
  {
   "id": "4138",
   "jp": "屋根の上でひなたぼっこしてる\nよ。飼い主に似てるからすぐわ\nかる",
-  "en": "",
+  "en": "Up on the roof, sunning herself. Looks just like her owner. Ya can't miss her.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:71"
@@ -1117,7 +1117,7 @@
  {
   "id": "4139",
   "jp": "そこまでわかってるのに、\nどうして捕まえに行かないんで\nすか？",
-  "en": "",
+  "en": "Um, if you know that much, why don't you go and catch her?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "4:71"
@@ -1125,7 +1125,7 @@
  {
   "id": "4140",
   "jp": "・・・これは飼い主のエリザベ\nスさんも知らないことなんだが\nな。",
-  "en": "",
+  "en": "...Look, this is something even her owner, Elizabeth-san, don't know.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:71"
@@ -1133,7 +1133,7 @@
  {
   "id": "4141",
   "jp": "カトリーヌは、この街のすべて\nの野良猫を仕切っているボスな\nんだ",
-  "en": "",
+  "en": "Catherine's the boss. She runs every last stray cat in this town.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:71"
@@ -1150,7 +1150,7 @@
  {
   "id": "4143",
   "jp": "あいつら組織立ってやがるから、\nなめてかかると痛い目にあうぜ",
-  "en": "",
+  "en": "They're organized, that bunch. Take 'em lightly and you'll get hurt.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:71"
@@ -1158,7 +1158,7 @@
  {
   "id": "4144",
   "jp": "ま、とにかく捕まえてくりゃい\nいんだろ？さっさと行こうぜ",
-  "en": "",
+  "en": "Well, we just gotta catch her and bring her in, right? C'mon, let's get going.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:71"
@@ -1166,7 +1166,7 @@
  {
   "id": "4145",
   "jp": "裏に廻ってくれ。ここの２階か\nら屋根の上に行ける。くれぐれ\nも油断するなよ",
-  "en": "",
+  "en": "Go around back. The second floor here gets ya onto the roof. And don't you dare let your guard down.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:71"
@@ -1174,7 +1174,7 @@
  {
   "id": "4146",
   "jp": "大丈夫かね？",
-  "en": "",
+  "en": "They gonna be all right, I wonder?",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:71"
@@ -1182,7 +1182,7 @@
  {
   "id": "4147",
   "jp": "あいつだな？よーし・・・",
-  "en": "",
+  "en": "That's the one, huh? Okaaay...",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:100"
@@ -1190,7 +1190,7 @@
  {
   "id": "4148",
   "jp": "ちっ",
-  "en": "",
+  "en": "Damn.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:100"
@@ -1198,7 +1198,7 @@
  {
   "id": "4149",
   "jp": "あっ！待ちやがれ！",
-  "en": "",
+  "en": "Hey! Get back here, ya little...!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:100"
@@ -1206,7 +1206,7 @@
  {
   "id": "4150",
   "jp": "へっへっへ。もう逃がさないぜ",
-  "en": "",
+  "en": "Heh heh heh. Ya ain't getting away this time.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:100"
@@ -1214,7 +1214,7 @@
  {
   "id": "4151",
   "jp": "かっ、囲まれたよ！？",
-  "en": "",
+  "en": "W-We're surrounded!?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "4:100"
@@ -1222,7 +1222,7 @@
  {
   "id": "4152",
   "jp": "へへっ・・・面白い真似してく\nれるじゃねぇか",
-  "en": "",
+  "en": "Heh heh... Now ain't that a cute little trick.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:100"
@@ -1230,7 +1230,7 @@
  {
   "id": "4153",
   "jp": "よっしゃあ！",
-  "en": "",
+  "en": "Awright, let's GO!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "4:101"
@@ -1238,7 +1238,7 @@
  {
   "id": "4154",
   "jp": "ご苦労だったな",
-  "en": "",
+  "en": "Nice work.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:43"
@@ -1246,7 +1246,7 @@
  {
   "id": "4155",
   "jp": "あの〜・・カトリーヌのことな\nんだけど",
-  "en": "",
+  "en": "Ummm... So, about Catherine...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:43"
@@ -1254,7 +1254,7 @@
  {
   "id": "4156",
   "jp": "わかってるよ。世間の波にもま\nれたってことにしといてやるか\nら",
-  "en": "",
+  "en": "Yeah, I know. I'll just say she got knocked around some by the cold, cruel world.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:43"
@@ -1262,7 +1262,7 @@
  {
   "id": "4157",
   "jp": "ゴメンね",
-  "en": "",
+  "en": "Sorry about this!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:43"
@@ -1270,7 +1270,7 @@
  {
   "id": "4158",
   "jp": "いいさ。それより早く帰った方\nがいいぜ！連絡をやったからも\nうすぐやって来るぞ",
-  "en": "",
+  "en": "Forget it. Listen up, though, you better clear out quick! I sent word, so she'll be here any minute.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:43"
@@ -1278,7 +1278,7 @@
  {
   "id": "4159",
   "jp": "連絡って・・・",
-  "en": "",
+  "en": "Sent word? You mean...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:43"
@@ -1286,7 +1286,7 @@
  {
   "id": "4160",
   "jp": "カトリーヌちゃああああん！！",
-  "en": "",
+  "en": "Catherine-chaaaaaan!!",
   "box": "dialogue",
   "speaker": "エリザベス",
   "event": "4:43"
@@ -1294,7 +1294,7 @@
  {
   "id": "4161",
   "jp": "かっ、帰るね！",
-  "en": "",
+  "en": "W-We're going home! Bye!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "4:43"
@@ -1302,7 +1302,7 @@
  {
   "id": "4162",
   "jp": "はいはい、早く行きな",
-  "en": "",
+  "en": "Yeah, yeah, get outta here.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "4:43"
@@ -1310,7 +1310,7 @@
  {
   "id": "4163",
   "jp": "母さん・・・私はどうすればい\nいんだ・・・",
-  "en": "",
+  "en": "My dear... what am I to do...?",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "4:33"
@@ -1318,7 +1318,7 @@
  {
   "id": "4164",
   "jp": "しかたない・・・この手だけは\n使いたくなかったが",
-  "en": "",
+  "en": "There is no other way... This is the one measure I had hoped never to take, but...",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "4:33"
@@ -1326,7 +1326,7 @@
  {
   "id": "4165",
   "jp": "母さん・・わかってくれるね。\nすべては、あの子を守るためな\nんだ。",
-  "en": "",
+  "en": "My dear... you will understand, won't you? It is all to protect our little girl.",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "4:33"
@@ -1334,7 +1334,7 @@
  {
   "id": "4166",
   "jp": "だから、どうか空の上から\n見守っていておくれ・・・",
-  "en": "",
+  "en": "So please, I beg you, watch over us from up there in the sky...",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "4:33"

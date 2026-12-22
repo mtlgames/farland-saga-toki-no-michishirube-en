@@ -2,7 +2,7 @@
  {
   "id": "6001",
   "jp": "どお？アリス。身体の調子は",
-  "en": "",
+  "en": "So, Alice? How're you feeling?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:0"
@@ -10,7 +10,7 @@
  {
   "id": "6002",
   "jp": "うん、もう大丈夫",
-  "en": "",
+  "en": "Yes, I am quite all right now.",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "6:0"
@@ -18,7 +18,7 @@
  {
   "id": "6003",
   "jp": "昨日は大変だったよなぁ",
-  "en": "",
+  "en": "Yesterday sure was rough, huh?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "6:0"
@@ -35,7 +35,7 @@
  {
   "id": "6005",
   "jp": "あの親父もよくやるよなぁ",
-  "en": "",
+  "en": "That old man sure goes all out, don't he?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "6:0"
@@ -43,7 +43,7 @@
  {
   "id": "6006",
   "jp": "男って父親になるとみんなああ\nなるの？",
-  "en": "",
+  "en": "Do ALL guys end up like that once they're fathers?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:0"
@@ -51,7 +51,7 @@
  {
   "id": "6007",
   "jp": "さ、さあ・・・",
-  "en": "",
+  "en": "Um, I-I wouldn't know...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "6:0"
@@ -59,7 +59,7 @@
  {
   "id": "6008",
   "jp": "こんにちわー",
-  "en": "",
+  "en": "Hellooo!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "6:0"
@@ -67,7 +67,7 @@
  {
   "id": "6009",
   "jp": "あ、おはようございます",
-  "en": "",
+  "en": "Oh, um, good morning.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "6:0"
@@ -75,7 +75,7 @@
  {
   "id": "6010",
   "jp": "アリスちゃんはいないんです\nか？",
-  "en": "",
+  "en": "Is Alice-chan here? Is she, is she?",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "6:0"
@@ -83,7 +83,7 @@
  {
   "id": "6011",
   "jp": "あれ？外で会わなかった？",
-  "en": "",
+  "en": "Huh? You didn't run into her outside?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:0"
@@ -91,7 +91,7 @@
  {
   "id": "6012",
   "jp": "ラディッシュ！",
-  "en": "",
+  "en": "Radish!",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "6:0"
@@ -99,7 +99,7 @@
  {
   "id": "6013",
   "jp": "アリスちゃん！身体は大丈夫で\nすの？",
-  "en": "",
+  "en": "Alice-chan! Are you all better? Are you, are you?",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "6:0"
@@ -107,7 +107,7 @@
  {
   "id": "6014",
   "jp": "うんっ。ラディッシュのおかげ\nよ",
-  "en": "",
+  "en": "Yes! It is all thanks to you, Radish.",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "6:0"
@@ -115,7 +115,7 @@
  {
   "id": "6015",
   "jp": "そんなぁ、あたしなんて・・・",
-  "en": "",
+  "en": "Oh, nooo, I hardly did a thing, I didn't...",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "6:0"
@@ -123,7 +123,7 @@
  {
   "id": "6016",
   "jp": "アリスが心配で来てくれたの？",
-  "en": "",
+  "en": "Did you come 'cause you were worried about Alice?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:0"
@@ -131,7 +131,7 @@
  {
   "id": "6017",
   "jp": "はい・・もちろんそれもあるん\nですけど",
-  "en": "",
+  "en": "I did... That's one reason, of course it is, but...",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "6:0"
@@ -148,7 +148,7 @@
  {
   "id": "6019",
   "jp": "カリンさん。この前あたしにし\nてくれた話、憶えてます？",
-  "en": "",
+  "en": "Karin-san, do you remember what you talked to me about the other day? Do you?",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "6:0"
@@ -156,7 +156,7 @@
  {
   "id": "6020",
   "jp": "パーティに入って欲しいって\n話？・・あ！もしかして！",
-  "en": "",
+  "en": "About how we want you in the party? ...Ah! You don't mean...!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:0"
@@ -164,7 +164,7 @@
  {
   "id": "6021",
   "jp": "ええ",
-  "en": "",
+  "en": "I do!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "6:0"
@@ -172,7 +172,7 @@
  {
   "id": "6022",
   "jp": "本当！？ラディッシュ！",
-  "en": "",
+  "en": "Really!? Oh, Radish!",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "6:0"
@@ -180,7 +180,7 @@
  {
   "id": "6023",
   "jp": "あたしが歌えるようになったの\nは皆さんのおかげですから・・\n少しでも恩返しがしたいんです",
-  "en": "",
+  "en": "It's thanks to all of you that I can sing now, it is... so I want to repay you, even just a little, I do!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "6:0"
@@ -188,7 +188,7 @@
  {
   "id": "6024",
   "jp": "そんな、恩返しだなんて！\nラディッシュさんが入ってくれ\nれば、大助かりよ",
-  "en": "",
+  "en": "Aw, c'mon, you don't have to repay us! Having you with us is gonna be a HUGE help, Radish-san!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:0"
@@ -196,7 +196,7 @@
  {
   "id": "6025",
   "jp": "回復役が２人いると心強いもん\nな",
-  "en": "",
+  "en": "Sure feels good having two healers around, huh?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "6:0"
@@ -204,7 +204,7 @@
  {
   "id": "6026",
   "jp": "これからよろしく。\nラディッシュさん",
-  "en": "",
+  "en": "Um, I look forward to working with you, Radish-san.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "6:0"
@@ -212,7 +212,7 @@
  {
   "id": "6027",
   "jp": "よろしくお願いしますです",
-  "en": "",
+  "en": "I look forward to it too, I do!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "6:0"
@@ -220,7 +220,7 @@
  {
   "id": "6028",
   "jp": "あっ！あの人は・・・",
-  "en": "",
+  "en": "Ah! That's the guy who...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:63"
@@ -237,7 +237,7 @@
  {
   "id": "6030",
   "jp": "何か用か？",
-  "en": "",
+  "en": "You want something.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "6:63"
@@ -245,7 +245,7 @@
  {
   "id": "6031",
   "jp": "この前、ボクたちを助けてくれ\nたでしょ？そのお礼が言いたく\nて",
-  "en": "",
+  "en": "You saved us the other day, right? I just wanted to say thanks.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:63"
@@ -253,7 +253,7 @@
  {
   "id": "6032",
   "jp": "・・・あの時の娘か",
-  "en": "",
+  "en": "...The girl from that day.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "6:63"
@@ -261,7 +261,7 @@
  {
   "id": "6033",
   "jp": "ギルドが報酬を支払いたいって",
-  "en": "",
+  "en": "The Guild says they want to pay you your reward.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:63"
@@ -269,7 +269,7 @@
  {
   "id": "6034",
   "jp": "お前たちで分けろ",
-  "en": "",
+  "en": "Split it among yourselves.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "6:63"
@@ -277,7 +277,7 @@
  {
   "id": "6035",
   "jp": "えぇっ！？で、でも・・・",
-  "en": "",
+  "en": "Whaaat!? B-But...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:63"
@@ -285,7 +285,7 @@
  {
   "id": "6036",
   "jp": "用はそれだけだな？",
-  "en": "",
+  "en": "That is all you came for.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "6:63"
@@ -302,7 +302,7 @@
  {
   "id": "6038",
   "jp": "ボク、カリンって言うんだ！",
-  "en": "",
+  "en": "Name's Karin, by the way!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:63"
@@ -310,7 +310,7 @@
  {
   "id": "6039",
   "jp": "ソーンだ。それから、女の子が\n『ボク』なんて言うもんじゃな\nい",
-  "en": "",
+  "en": "Thorn. And a girl should not go around talking like a boy.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "6:63"
@@ -318,7 +318,7 @@
  {
   "id": "6040",
   "jp": "ソーン・・・",
-  "en": "",
+  "en": "Thorn...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:63"
@@ -326,7 +326,7 @@
  {
   "id": "6041",
   "jp": "ぬおおっ、いらっしゃい！",
-  "en": "",
+  "en": "Hnnngh, WELCOOOME!",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "6:8"
@@ -334,7 +334,7 @@
  {
   "id": "6042",
   "jp": "おじさん、若いですねぇ",
-  "en": "",
+  "en": "You're so young, mister, you are!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "6:8"
@@ -342,7 +342,7 @@
  {
   "id": "6043",
   "jp": "はっはっは！わたしはまだ３３\n歳だ！さあっ！美しい鋼の槍は\nいかがかな？",
-  "en": "",
+  "en": "Bwa ha ha! I'm only 33! Now then! How about a BEAUTIFUL spear of steel?",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "6:8"
@@ -350,7 +350,7 @@
  {
   "id": "6044",
   "jp": "はっはっは！\nわたしは３３歳だ！",
-  "en": "",
+  "en": "Bwa ha ha! I'm only 33!",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "6:94"
@@ -358,7 +358,7 @@
  {
   "id": "6045",
   "jp": "すごいすごいですぅ",
-  "en": "",
+  "en": "Amazing, amazing! It is, it is!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "6:94"
@@ -366,7 +366,7 @@
  {
   "id": "6046",
   "jp": "ガストン？ガーストーン！",
-  "en": "",
+  "en": "Gaston? Gaaaston! Here, Gaaaston!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:108"
@@ -374,7 +374,7 @@
  {
   "id": "6047",
   "jp": "だあ！人を犬みたいに\n呼ぶんじゃねえ！",
-  "en": "",
+  "en": "Gah! Don't call me like I'm some kinda dog!",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "6:108"
@@ -382,7 +382,7 @@
  {
   "id": "6048",
   "jp": "何やってんのよ？それよか、お\n仕事ない？お仕事",
-  "en": "",
+  "en": "What're you up to? Anyway, got any jobs? Jobs, jobs?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:108"
@@ -390,7 +390,7 @@
  {
   "id": "6049",
   "jp": "今は忙しくて、それどころじゃ\nないんだ。浜開きが３日後に\n迫っているんだからな",
-  "en": "",
+  "en": "I'm swamped right now, I ain't got time for that. The beach opening's only three days off.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "6:108"
@@ -398,7 +398,7 @@
  {
   "id": "6050",
   "jp": "浜開きとギルドと、どう言う関\n係があるの？",
-  "en": "",
+  "en": "What's the beach opening got to do with the Guild?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:108"
@@ -406,7 +406,7 @@
  {
   "id": "6051",
   "jp": "この街の恒例でな。浜開きの日\nはギルド主催のミス・アトラク\nタ美人コンテストが開かれる。",
-  "en": "",
+  "en": "It's a tradition in this town. Day of the beach opening, the Guild puts on the Miss Atracta beauty contest.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "6:108"
@@ -414,7 +414,7 @@
  {
   "id": "6052",
   "jp": "で、その準備でおおわらわと言\nうわけだ",
-  "en": "",
+  "en": "So we're running around like crazy getting it all ready. That's the deal.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "6:108"
@@ -422,7 +422,7 @@
  {
   "id": "6053",
   "jp": "美人コンテストぉ！？",
-  "en": "",
+  "en": "A BEAUTY contest!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:108"
@@ -430,7 +430,7 @@
  {
   "id": "6054",
   "jp": "ああ、ミス・アトラクタには、\n賞金と、『アトラクタ小町』の\n称号が贈られる",
-  "en": "",
+  "en": "Yeah. Miss Atracta gets prize money, plus the title \"Belle of Atracta.\"",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "6:108"
@@ -438,7 +438,7 @@
  {
   "id": "6055",
   "jp": "誰が始めたのか、何となく想像\nがつくわね",
-  "en": "",
+  "en": "I've got a pretty good idea who came up with THAT.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:108"
@@ -446,7 +446,7 @@
  {
   "id": "6056",
   "jp": "警備のアルバイトでもするか？",
-  "en": "",
+  "en": "Look, ya want some part-time work doing security?",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "6:108"
@@ -454,7 +454,7 @@
  {
   "id": "6057",
   "jp": "折角だけど、遠慮する",
-  "en": "",
+  "en": "Thanks for asking, but no thanks.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:108"
@@ -462,7 +462,7 @@
  {
   "id": "6058",
   "jp": "気にいらんか？",
-  "en": "",
+  "en": "What, ain't good enough for ya?",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "6:108"
@@ -470,7 +470,7 @@
  {
   "id": "6059",
   "jp": "だって、引き受けたらコンテス\nトに出場できないモン",
-  "en": "",
+  "en": "'Cause if I took it, I couldn't enter the contest!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:108"
@@ -478,7 +478,7 @@
  {
   "id": "6060",
   "jp": "お前がか！？",
-  "en": "",
+  "en": "YOU!?",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "6:108"
@@ -486,7 +486,7 @@
  {
   "id": "6061",
   "jp": "うん！",
-  "en": "",
+  "en": "You bet!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:108"
@@ -494,7 +494,7 @@
  {
   "id": "6062",
   "jp": "どお？",
-  "en": "",
+  "en": "Well? What do you think?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:108"
@@ -502,7 +502,7 @@
  {
   "id": "6063",
   "jp": "何よぉ！失礼ね！",
-  "en": "",
+  "en": "What!? That's so RUDE!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:108"
@@ -510,7 +510,7 @@
  {
   "id": "6064",
   "jp": "気品と色気と胸が足りねぇ",
-  "en": "",
+  "en": "Ya ain't got enough class, ya ain't got enough sex appeal, and ya ain't got enough chest.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "6:108"
@@ -518,7 +518,7 @@
  {
   "id": "6065",
   "jp": "お子様で悪かったわね！",
-  "en": "",
+  "en": "Well, excuuuse me for being a kid!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:108"
@@ -526,7 +526,7 @@
  {
   "id": "6066",
   "jp": "あのなぁ。３日後に開かれるコ\nンテストなんだぞ？",
-  "en": "",
+  "en": "Look. This contest's in three days, ya know?",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "6:108"
@@ -534,7 +534,7 @@
  {
   "id": "6067",
   "jp": "募集なんざ、とっくに締め切ら\nれているんだよ",
-  "en": "",
+  "en": "They stopped taking entries ages ago.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "6:108"
@@ -542,7 +542,7 @@
  {
   "id": "6068",
   "jp": "飛び入り",
-  "en": "",
+  "en": "I'll be a walk-in.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:108"
@@ -550,7 +550,7 @@
  {
   "id": "6069",
   "jp": "ダメ",
-  "en": "",
+  "en": "Nope.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "6:108"
@@ -558,7 +558,7 @@
  {
   "id": "6070",
   "jp": "ケチ！！",
-  "en": "",
+  "en": "CHEAPSKATE!!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:108"
@@ -566,7 +566,7 @@
  {
   "id": "6071",
   "jp": "だいたいお前、水着持ってんの\nかよ",
-  "en": "",
+  "en": "Do ya even own a swimsuit in the first place?",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "6:108"
@@ -574,7 +574,7 @@
  {
   "id": "6072",
   "jp": "水着なの？",
-  "en": "",
+  "en": "It's a swimsuit thing?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:108"
@@ -582,7 +582,7 @@
  {
   "id": "6073",
   "jp": "ビーチでコンテストっつったら\n水着に決まってんだろーが",
-  "en": "",
+  "en": "It's a contest on the beach. Of course it's swimsuits, what else would it be?",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "6:108"
@@ -599,7 +599,7 @@
  {
   "id": "6075",
   "jp": "そういうわけだ。とにかく、今\n日明日は開店休業だから、来て\nも何にもないぜ",
-  "en": "",
+  "en": "So that's how it is. Anyway, we're open in name only today and tomorrow. Even if ya come by, there ain't any jobs.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "6:108"
@@ -607,7 +607,7 @@
  {
   "id": "6076",
   "jp": "・・・と、言うわけ",
-  "en": "",
+  "en": "...So that's the story.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:108"
@@ -615,7 +615,7 @@
  {
   "id": "6077",
   "jp": "水着コンテスト？面白そうじゃ\nん",
-  "en": "",
+  "en": "A swimsuit contest? Sounds fun.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "6:108"
@@ -623,7 +623,7 @@
  {
   "id": "6078",
   "jp": "サーラさんも出るんですか？",
-  "en": "",
+  "en": "Are you going to enter too, Sarah-san? Are you?",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "6:108"
@@ -631,7 +631,7 @@
  {
   "id": "6079",
   "jp": "ああ。あたいなら、上着を取れ\nば水着と変わんないしな",
-  "en": "",
+  "en": "Sure. Me, I just take off my jacket and it's as good as a swimsuit.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "6:108"
@@ -639,7 +639,7 @@
  {
   "id": "6080",
   "jp": "去年、パパに買ってもらったの\nが何着かありますけど",
-  "en": "",
+  "en": "I do have several that Papa bought for me last year...",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "6:108"
@@ -647,7 +647,7 @@
  {
   "id": "6081",
   "jp": "貸して！",
-  "en": "",
+  "en": "Lend me one!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:108"
@@ -655,7 +655,7 @@
  {
   "id": "6082",
   "jp": "いいですけど・・・そんなに出\nたいんですか？",
-  "en": "",
+  "en": "I don't mind, but... do you want to enter as much as all that?",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "6:108"
@@ -663,7 +663,7 @@
  {
   "id": "6083",
   "jp": "出る出ないは別として、ガスト\nンの奴を見返してやりたい！",
-  "en": "",
+  "en": "Forget whether I enter or not, I just want to make that Gaston eat his words!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:108"
@@ -671,7 +671,7 @@
  {
   "id": "6084",
   "jp": "それだけですか？",
-  "en": "",
+  "en": "Is that the only reason? Is it?",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "6:108"
@@ -679,7 +679,7 @@
  {
   "id": "6085",
   "jp": "賞金も出るし",
-  "en": "",
+  "en": "Well, there's prize money, too.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:108"
@@ -687,7 +687,7 @@
  {
   "id": "6086",
   "jp": "やっぱり・・・",
-  "en": "",
+  "en": "I knew it...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "6:108"
@@ -695,7 +695,7 @@
  {
   "id": "6087",
   "jp": "いっそのことさ、みんなで\n出るってのはどうだい？",
-  "en": "",
+  "en": "Hey, why don't we go all the way and ALL enter?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "6:108"
@@ -703,7 +703,7 @@
  {
   "id": "6088",
   "jp": "ええっ！？ぼっ、僕も！？",
-  "en": "",
+  "en": "What!? M-Me, too!?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "6:108"
@@ -711,7 +711,7 @@
  {
   "id": "6089",
   "jp": "バーカ。そんなわけないでしょ",
-  "en": "",
+  "en": "Dummy! Of course not.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:108"
@@ -719,7 +719,7 @@
  {
   "id": "6090",
   "jp": "ホッ・・・",
-  "en": "",
+  "en": "Phew...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "6:108"
@@ -727,7 +727,7 @@
  {
   "id": "6091",
   "jp": "じゃあ、水着見に来ます？",
-  "en": "",
+  "en": "Then would you like to come and see my swimsuits?",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "6:108"
@@ -744,7 +744,7 @@
  {
   "id": "6093",
   "jp": "水着？そうか、そういえば浜開\nきだったな",
-  "en": "",
+  "en": "Swimsuits? Ah, indeed. Now that you mention it, it is time for the beach opening.",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "6:48"
@@ -752,7 +752,7 @@
  {
   "id": "6094",
   "jp": "それで、みんなで一緒に美人コ\nンテストに出ようって・・・",
-  "en": "",
+  "en": "And so we thought we would all enter the beauty contest together...",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "6:48"
@@ -760,7 +760,7 @@
  {
   "id": "6095",
   "jp": "何いいいいぃ！？",
-  "en": "",
+  "en": "WHAAAAAAAT!?",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "6:48"
@@ -777,7 +777,7 @@
  {
   "id": "6097",
   "jp": "びっ、びび美人コンテストに出\nるだと⁉いかんいかんいかん！\n断じていかーん！！",
-  "en": "",
+  "en": "E-E-Enter a b-beauty contest!? No, no, no! Absolutely NOOOT!!",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "6:48"
@@ -785,7 +785,7 @@
  {
   "id": "6098",
   "jp": "で、でも・・・みんなで出るか\nら・・・",
-  "en": "",
+  "en": "B-But... all of us are entering together, so...",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "6:48"
@@ -793,7 +793,7 @@
  {
   "id": "6099",
   "jp": "お前の水着姿を、舞台の上で一\n般大衆の好奇の目に晒すなど、\n絶対に許さーん！",
-  "en": "",
+  "en": "You, in a swimsuit, up on a stage, before the prying eyes of the common masses!? I shall NEVER permit it!",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "6:48"
@@ -810,7 +810,7 @@
  {
   "id": "6101",
   "jp": "駄目だといったら、\n駄目だーっ‼",
-  "en": "",
+  "en": "When I say no, I mean NOOOOO!!",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "6:48"
@@ -818,7 +818,7 @@
  {
   "id": "6102",
   "jp": "・・・と言うわけなの",
-  "en": "",
+  "en": "...So that's the story.",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "6:48"
@@ -826,7 +826,7 @@
  {
   "id": "6103",
   "jp": "素直に買いに行こうよ",
-  "en": "",
+  "en": "Um, why don't we just go and buy some?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "6:48"
@@ -834,7 +834,7 @@
  {
   "id": "6104",
   "jp": "そうする",
-  "en": "",
+  "en": "Yeah, let's.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:48"
@@ -842,7 +842,7 @@
  {
   "id": "6105",
   "jp": "ごめんなさいね。さっき変な人\nが来て、全部買い占めていっ\nちゃったんです",
-  "en": "",
+  "en": "So sorry, hon. Some weirdo came in just a little while ago and bought up every last one.",
   "box": "dialogue",
   "speaker": "ショップ姉ちゃん",
   "event": "6:95"
@@ -859,7 +859,7 @@
  {
   "id": "6107",
   "jp": "・・・パパだわ",
-  "en": "",
+  "en": "...That was Papa.",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "6:95"
@@ -867,7 +867,7 @@
  {
   "id": "6108",
   "jp": "そんなぁ・・・",
-  "en": "",
+  "en": "Aw, nooo...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:95"
@@ -875,7 +875,7 @@
  {
   "id": "6109",
   "jp": "まあまあ、コンテストにはあた\nいが出てやるから",
-  "en": "",
+  "en": "There, there. I'll go enter that contest for ya.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "6:95"
@@ -883,7 +883,7 @@
  {
   "id": "6110",
   "jp": "サーラ",
-  "en": "",
+  "en": "Sarah.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:95"
@@ -891,7 +891,7 @@
  {
   "id": "6111",
   "jp": "な、何だよ？",
-  "en": "",
+  "en": "Wh-What? What is it?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "6:95"
@@ -899,7 +899,7 @@
  {
   "id": "6112",
   "jp": "その服貸して！",
-  "en": "",
+  "en": "Lend me those clothes!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:95"
@@ -907,7 +907,7 @@
  {
   "id": "6113",
   "jp": "じょ、冗談じゃねえ！あたいに\nすっ裸でいろってのかい！？",
-  "en": "",
+  "en": "Y-You gotta be kidding me! Ya want me to go around stark naked!?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "6:95"
@@ -915,7 +915,7 @@
  {
   "id": "6114",
   "jp": "うー",
-  "en": "",
+  "en": "Urrrgh...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:95"
@@ -923,7 +923,7 @@
  {
   "id": "6115",
   "jp": "もう、あきらめようよ",
-  "en": "",
+  "en": "Um, let's just give up already.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "6:95"
@@ -931,7 +931,7 @@
  {
   "id": "6116",
   "jp": "・・・・・ぴーん",
-  "en": "",
+  "en": "..... *Ping!*",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:95"
@@ -948,7 +948,7 @@
  {
   "id": "6118",
   "jp": "こうなったら、あの人に頼るし\nかないわね",
-  "en": "",
+  "en": "Okay, you guys, that leaves only one person we can turn to.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:95"
@@ -956,7 +956,7 @@
  {
   "id": "6119",
   "jp": "あの人？",
-  "en": "",
+  "en": "Who's that?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "6:95"
@@ -964,7 +964,7 @@
  {
   "id": "6120",
   "jp": "ほ、本当に行くの？",
-  "en": "",
+  "en": "A-Are we really going?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "6:95"
@@ -972,7 +972,7 @@
  {
   "id": "6121",
   "jp": "ガストンに会わずにＴ．Ｔ．お\nじさんの所へ行くには、こうす\nるしかないのよ",
-  "en": "",
+  "en": "It's the only way to get to Uncle T.T.'s place without running into Gaston.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:95"
@@ -980,7 +980,7 @@
  {
   "id": "6122",
   "jp": "面白いじゃん",
-  "en": "",
+  "en": "Now this is fun.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "6:95"
@@ -988,7 +988,7 @@
  {
   "id": "6123",
   "jp": "高いところは恐い〜",
-  "en": "",
+  "en": "Oh my... High places are scaryyy...",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "6:95"
@@ -996,7 +996,7 @@
  {
   "id": "6124",
   "jp": "あ、猫さんです！",
-  "en": "",
+  "en": "Ah, it's a Cat-san, it is!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "6:95"
@@ -1004,7 +1004,7 @@
  {
   "id": "6125",
   "jp": "カトリーヌ！？",
-  "en": "",
+  "en": "Catherine!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:95"
@@ -1012,7 +1012,7 @@
  {
   "id": "6126",
   "jp": "かーっ、ブサイクな猫だな",
-  "en": "",
+  "en": "Yeesh, that's one ugly cat.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "6:95"
@@ -1020,7 +1020,7 @@
  {
   "id": "6127",
   "jp": "何だか、怒ってるみたいです・\n・・",
-  "en": "",
+  "en": "She looks kind of angry, she does...",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "6:95"
@@ -1028,7 +1028,7 @@
  {
   "id": "6128",
   "jp": "怨まれてる怨まれてる",
-  "en": "",
+  "en": "She's got a grudge against us. She's definitely got a grudge.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "6:95"
@@ -1036,7 +1036,7 @@
  {
   "id": "6129",
   "jp": "ふっ、ボクの邪魔をする奴は許\nさない！",
-  "en": "",
+  "en": "Heh... Nobody gets in my way and gets away with it!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:95"
@@ -1044,7 +1044,7 @@
  {
   "id": "6130",
   "jp": "うーん・・なんてこった・・・\nこれではイベントにならない\nじゃないか・・・",
-  "en": "",
+  "en": "Hmmm... What a calamity... At this rate, we won't have an event at all...",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "6:43"
@@ -1052,7 +1052,7 @@
  {
   "id": "6131",
   "jp": "Ｔ．Ｔ．おっじさんっ！",
-  "en": "",
+  "en": "Yoo-hoo, Uncle T.T.!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:43"
@@ -1060,7 +1060,7 @@
  {
   "id": "6132",
   "jp": "うわわわわわわっ！かっ、カリ\nンちゃん！いったい、どこから\n入って来るんだ！？",
-  "en": "",
+  "en": "Whoa-oa-oa-oaaah! K-Karin-chan! Where on earth did you come in from!?",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "6:43"
@@ -1068,7 +1068,7 @@
  {
   "id": "6133",
   "jp": "えへへへへ、ゴメンね",
-  "en": "",
+  "en": "Eheheheh, sorry about that!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:43"
@@ -1076,7 +1076,7 @@
  {
   "id": "6134",
   "jp": "おいおい・・・",
-  "en": "",
+  "en": "Good grief...",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "6:43"
@@ -1084,7 +1084,7 @@
  {
   "id": "6135",
   "jp": "実は、今日は折り入って頼みが\nあるの",
-  "en": "",
+  "en": "Actually, I came 'cause I've got a really big favor to ask you.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:43"
@@ -1092,7 +1092,7 @@
  {
   "id": "6136",
   "jp": "な、何だ？",
-  "en": "",
+  "en": "Wh-What is it?",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "6:43"
@@ -1100,7 +1100,7 @@
  {
   "id": "6137",
   "jp": "ボクたち、明日の美人コンテス\nトに出たいんだけど",
-  "en": "",
+  "en": "We want to enter the beauty contest, all of us.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:43"
@@ -1117,7 +1117,7 @@
  {
   "id": "6139",
   "jp": "・・・ダメ？",
-  "en": "",
+  "en": "...No good?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:43"
@@ -1125,7 +1125,7 @@
  {
   "id": "6140",
   "jp": "そいつぁ大助かりだ！",
-  "en": "",
+  "en": "My dear, you are an absolute lifesaver!",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "6:43"
@@ -1142,7 +1142,7 @@
  {
   "id": "6142",
   "jp": "実は、今回エントリーする女の\n子たちが、揃いも揃って出場で\nきなくなってるんだ",
-  "en": "",
+  "en": "You see, the girls who were entered this time have dropped out. Every single last one of them.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "6:43"
@@ -1159,7 +1159,7 @@
  {
   "id": "6144",
   "jp": "バカな話だよ。",
-  "en": "",
+  "en": "It's a ridiculous story.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "6:43"
@@ -1167,7 +1167,7 @@
  {
   "id": "6145",
   "jp": "ダイエットのやり過ぎで倒れた\nとか、グラマーになろうとして\n食い過ぎたとか",
-  "en": "",
+  "en": "One dieted till she collapsed, another tried to get curvier and ate till she was sick, and so on.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "6:43"
@@ -1175,7 +1175,7 @@
  {
   "id": "6146",
   "jp": "あらら・・・",
-  "en": "",
+  "en": "Oh, dear, oh, dear...",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "6:43"
@@ -1183,7 +1183,7 @@
  {
   "id": "6147",
   "jp": "君たちなら申し分ない。早速手\n配しよう",
-  "en": "",
+  "en": "You ladies leave nothing to be desired. I shall make the arrangements at once.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "6:43"
@@ -1191,7 +1191,7 @@
  {
   "id": "6148",
   "jp": "ありがとう！あ、でも・・・",
-  "en": "",
+  "en": "Thank you! Oh, but...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:43"
@@ -1199,7 +1199,7 @@
  {
   "id": "6149",
   "jp": "どうしたんだ？",
-  "en": "",
+  "en": "What's the matter?",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "6:43"
@@ -1207,7 +1207,7 @@
  {
   "id": "6150",
   "jp": "実は・・コンテストで着る水着\nが無いの",
-  "en": "",
+  "en": "The thing is... we don't have any swimsuits to wear in the contest.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:43"
@@ -1215,7 +1215,7 @@
  {
   "id": "6151",
   "jp": "何だ、そんなことか",
-  "en": "",
+  "en": "Oh, is that all?",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "6:43"
@@ -1223,7 +1223,7 @@
  {
   "id": "6152",
   "jp": "さあ、どれでも好きなものを\n持って行きなさい",
-  "en": "",
+  "en": "Come, take whichever ones you like.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "6:43"
@@ -1231,7 +1231,7 @@
  {
   "id": "6153",
   "jp": "（Ｔ．Ｔ．おじさんって…）",
-  "en": "",
+  "en": "(Uncle T.T., are you a...?)",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:43"
@@ -1239,7 +1239,7 @@
  {
   "id": "6154",
   "jp": "ボクの邪魔をする奴は、許さな\nい！",
-  "en": "",
+  "en": "Nobody gets in my way and gets away with it!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:95"
@@ -1247,7 +1247,7 @@
  {
   "id": "6155",
   "jp": "あ、でも・・・",
-  "en": "",
+  "en": "Oh, but...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:43"

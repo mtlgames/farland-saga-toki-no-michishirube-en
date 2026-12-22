@@ -20,7 +20,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.
-- Subagents: dispatch the plugin's `translate-retro-game:<type>` agents (translator, reviewer, visual-qa, playtester, graphics), or `.codex/agents/`, `.opencode/agents/`; never general-purpose. Independent reviews: `review_agent.py` with the agent in D7.
+- Subagents: dispatch the plugin's `translate-retro-game:<type>` agents (translator, reviewer, visual-qa, playtester, graphics), or `.codex/agents/`, `.opencode/agents/`; never general-purpose. Independent reviews: `review_agent.py` with the agent in D8 (`tools/review.py`).
 - The user's decisions, with the options and reasons: `docs/decisions.md`. Read it before asking the user anything; add each new ruling there the same session.
 - Player bug reports: GitHub issues (`gh issue list --label bug`). Copy the attached save into `work/states/`, reproduce in the emulator, fix, commit with `Fixes #N`, and update `docs/status.md`.
 - Input: start opens the title menu, circle confirms. The title menu's cursor starts on Continue: press down for New Game.

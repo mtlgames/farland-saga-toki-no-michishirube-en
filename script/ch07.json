@@ -2,7 +2,7 @@
  {
   "id": "7001",
   "jp": "誰もいない？・・・不用心ね",
-  "en": "",
+  "en": "Nobody here? ...Talk about careless.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "6:109"
@@ -10,7 +10,7 @@
  {
   "id": "7002",
   "jp": "またいない・・・",
-  "en": "",
+  "en": "Still nobody here...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:109"
@@ -18,7 +18,7 @@
  {
   "id": "7003",
   "jp": "今日はいない・・・",
-  "en": "",
+  "en": "He's not here today...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:63"
@@ -26,7 +26,7 @@
  {
   "id": "7004",
   "jp": "誰のお墓だろう？・・・『心優\nしき少女、ここに眠る』・・・",
-  "en": "",
+  "en": "Whose grave is this...? \"Here sleeps a kind-hearted girl\"...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:63"
@@ -34,7 +34,7 @@
  {
   "id": "7005",
   "jp": "・・・どういう関係なんだろう\n・・・？",
-  "en": "",
+  "en": "...What was she to him, I wonder...?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:63"
@@ -42,7 +42,7 @@
  {
   "id": "7006",
   "jp": "あ、いたいた",
-  "en": "",
+  "en": "Ah, there you are!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:112"
@@ -50,7 +50,7 @@
  {
   "id": "7007",
   "jp": "さっき来たら誰もいなかったよ。",
-  "en": "",
+  "en": "I came by a little while ago, and there was nobody here.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:112"
@@ -58,7 +58,7 @@
  {
   "id": "7008",
   "jp": "いくら浜開きで大変だからって\nもし泥棒でも入ったらどうする\nのさ？",
-  "en": "",
+  "en": "I know you're busy with the beach opening, but c'mon! What if a thief got in?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:112"
@@ -66,7 +66,7 @@
  {
   "id": "7009",
   "jp": "な、何？ボクの顔に何か付いて\nる？",
-  "en": "",
+  "en": "Wh-What? Have I got something on my face?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:112"
@@ -74,7 +74,7 @@
  {
   "id": "7010",
   "jp": "丁度いいところに来てくれた。\n仕事だ",
-  "en": "",
+  "en": "You came at just the right time. Got a job for ya.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "7:112"
@@ -82,7 +82,7 @@
  {
   "id": "7011",
   "jp": "待つんだガストン。この仕事は\n彼女には無理だ",
-  "en": "",
+  "en": "Wait, Gaston. This job is too much for her.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "7:112"
@@ -90,7 +90,7 @@
  {
   "id": "7012",
   "jp": "し、しかし・・・",
-  "en": "",
+  "en": "B-But...",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "7:112"
@@ -98,7 +98,7 @@
  {
   "id": "7013",
   "jp": "ちょっとぉ！！ボクに無理とは\n聞き捨てならないわね",
-  "en": "",
+  "en": "HEY!! Too much for me? I can't let that one slide!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:112"
@@ -106,7 +106,7 @@
  {
   "id": "7014",
   "jp": "い、いや、しかし・・・",
-  "en": "",
+  "en": "N-No, but...",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "7:112"
@@ -114,7 +114,7 @@
  {
   "id": "7015",
   "jp": "しかしもかかしもないの！無理\nかどうか、聞いてみなきゃわか\nんないじゃない！",
-  "en": "",
+  "en": "No buts about it! How do we know if it's too much for me till I've heard what it is!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:112"
@@ -122,7 +122,7 @@
  {
   "id": "7016",
   "jp": "確かにそうだな。すまない。ガ\nストン、説明してやってくれ",
-  "en": "",
+  "en": "True enough. I'm sorry. Gaston, explain it to her.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "7:112"
@@ -139,7 +139,7 @@
  {
   "id": "7018",
   "jp": "アトラクタの北にある鉱山で小\n規模の地震が続いている。",
-  "en": "",
+  "en": "There's a mine north of Atracta. It's been having one small quake after another.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "7:112"
@@ -147,7 +147,7 @@
  {
   "id": "7019",
   "jp": "それと同じくして、坑内にモン\nスターが現れるようになった。",
-  "en": "",
+  "en": "Right around when that started, monsters began showing up in the tunnels.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "7:112"
@@ -155,7 +155,7 @@
  {
   "id": "7020",
   "jp": "この鉱山で採取される鉱物資源\nはアトラクタの重要な輸出品の\n一つだ。",
-  "en": "",
+  "en": "The ore from that mine is one of Atracta's most important exports.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "7:112"
@@ -163,7 +163,7 @@
  {
   "id": "7021",
   "jp": "速やかに原因を調査し、取り除\nいて欲しい",
-  "en": "",
+  "en": "Find out what's causing it, quick as ya can, and get rid of it.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "7:112"
@@ -171,7 +171,7 @@
  {
   "id": "7022",
   "jp": "こ、鉱山！？",
-  "en": "",
+  "en": "A m-mine!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:112"
@@ -179,7 +179,7 @@
  {
   "id": "7023",
   "jp": "何だ？まさか、暗くて狭いとこ\nろは苦手だってんじゃないだろ\nうな？",
-  "en": "",
+  "en": "What? Don't go telling me you're no good with dark, cramped places.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "7:112"
@@ -187,7 +187,7 @@
  {
   "id": "7024",
   "jp": "ガストン！！",
-  "en": "",
+  "en": "Gaston!!",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "7:112"
@@ -195,7 +195,7 @@
  {
   "id": "7025",
   "jp": "（ビクッ）！！",
-  "en": "",
+  "en": "*Flinch!!*",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "7:112"
@@ -203,7 +203,7 @@
  {
   "id": "7026",
   "jp": "お前は知らないだろうがな・・・\nカリンちゃんは、小さい頃に両\n親を魔物に殺されているんだ",
-  "en": "",
+  "en": "You wouldn't know this... but when Karin-chan was little, her parents were killed by monsters.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "7:112"
@@ -211,7 +211,7 @@
  {
   "id": "7027",
   "jp": "Ｔ．Ｔ．おじさん・・・いいよ\n・・・",
-  "en": "",
+  "en": "Uncle T.T.... It's okay...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:112"
@@ -219,7 +219,7 @@
  {
   "id": "7028",
   "jp": "その時この子は、母親の機転で\n地下室に隠された。",
-  "en": "",
+  "en": "Her mother thought fast, and hid her in the cellar.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "7:112"
@@ -227,7 +227,7 @@
  {
   "id": "7029",
   "jp": "この子は、暗闇の中で両親が惨\n殺されるのを・・・",
-  "en": "",
+  "en": "There in the dark, while her parents were being slaughtered, this child...",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "7:112"
@@ -235,7 +235,7 @@
  {
   "id": "7030",
   "jp": "やめてよぉっ！！",
-  "en": "",
+  "en": "STOP IIIT!!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:112"
@@ -243,7 +243,7 @@
  {
   "id": "7031",
   "jp": "す、すまない・・・",
-  "en": "",
+  "en": "I-I'm sorry...",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "7:112"
@@ -251,7 +251,7 @@
  {
   "id": "7032",
   "jp": "大丈夫だよ。もう昔のことだし\n多少の暗闇なんかへっちゃらだ\nから、さ",
-  "en": "",
+  "en": "I'm fine. It was a long time ago, and a little dark is no big deal to me. So... yeah.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:112"
@@ -259,7 +259,7 @@
  {
   "id": "7033",
   "jp": "そうか・・・だが、無理はする\nなよ",
-  "en": "",
+  "en": "I see... But don't push yourself.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "7:112"
@@ -267,7 +267,7 @@
  {
   "id": "7034",
   "jp": "本当にだいじょーぶだって！鉱\n山の中はちゃんと灯りが点いて\nいるんでしょ？",
-  "en": "",
+  "en": "I'm telling you, I'm totally fine! They keep the lamps lit inside the mine, don't they?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:112"
@@ -275,7 +275,7 @@
  {
   "id": "7035",
   "jp": "そうだな・・・",
-  "en": "",
+  "en": "They do...",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "7:112"
@@ -283,7 +283,7 @@
  {
   "id": "7036",
   "jp": "それじゃあ、ちゃっちゃっと\n行って解決してくるね",
-  "en": "",
+  "en": "Okay, then! I'll just zip on over there and get it all sorted out!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:112"
@@ -291,7 +291,7 @@
  {
   "id": "7037",
   "jp": "あ・・・おい",
-  "en": "",
+  "en": "Uh... hey.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "7:112"
@@ -299,7 +299,7 @@
  {
   "id": "7038",
   "jp": "さっきはすまなかった。許して\nくれ",
-  "en": "",
+  "en": "Sorry about before. Forgive me, would ya?",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "7:112"
@@ -307,7 +307,7 @@
  {
   "id": "7039",
   "jp": "気にしないで。ありがと",
-  "en": "",
+  "en": "Don't worry about it. Thanks.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:112"
@@ -315,7 +315,7 @@
  {
   "id": "7040",
   "jp": "どうしたのカリン？顔色が悪い\nよ",
-  "en": "",
+  "en": "What's wrong, Karin? You look pale.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "7:112"
@@ -323,7 +323,7 @@
  {
   "id": "7041",
   "jp": "ん・・・何でもない。さ、お仕\n事よ",
-  "en": "",
+  "en": "Mm... It's nothing. C'mon, we've got work to do.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:112"
@@ -331,7 +331,7 @@
  {
   "id": "7042",
   "jp": "なあ、無理しなくたっていいん\nだぜ？",
-  "en": "",
+  "en": "Look, ya don't have to force yourself, all right?",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "7:111"
@@ -339,7 +339,7 @@
  {
   "id": "7043",
   "jp": "大丈夫だって言ってるでしょ！\nあんまりバカにすると、本気で\n怒るわよ！？",
-  "en": "",
+  "en": "I SAID I'm fine! Quit treating me like a baby, or I'm gonna get mad for real!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:111"
@@ -347,7 +347,7 @@
  {
   "id": "7044",
   "jp": "あ、ああ、すまん",
-  "en": "",
+  "en": "Y-Yeah. Sorry.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "7:111"
@@ -355,7 +355,7 @@
  {
   "id": "7045",
   "jp": "いっ、岩が動いてますぅ",
-  "en": "",
+  "en": "Th-The rocks are moving, they are, they aaare!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "7:6"
@@ -363,7 +363,7 @@
  {
   "id": "7046",
   "jp": "変だぜ？少なくとも、ゴーレム\nは自然に発生するようなモンス\nターじゃねえ！",
-  "en": "",
+  "en": "Something's off here. Golems ain't the kind of monster that just pops up naturally, that's for sure!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "7:6"
@@ -371,7 +371,7 @@
  {
   "id": "7047",
   "jp": "じゃあ、どこかにゴーレムを\n作った親玉がいるってこと？",
-  "en": "",
+  "en": "So you mean there's some big boss around here who MADE the golems?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:6"
@@ -379,7 +379,7 @@
  {
   "id": "7048",
   "jp": "そういうこと",
-  "en": "",
+  "en": "That's what I mean.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "7:6"
@@ -387,7 +387,7 @@
  {
   "id": "7049",
   "jp": "な、何ですか？今の？",
-  "en": "",
+  "en": "Wh-What was that? Just now, what was it?",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "7:114"
@@ -395,7 +395,7 @@
  {
   "id": "7050",
   "jp": "この奥に何かいる？",
-  "en": "",
+  "en": "Something further in there?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "7:114"
@@ -403,7 +403,7 @@
  {
   "id": "7051",
   "jp": "行ってみよう！",
-  "en": "",
+  "en": "Let's go see!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:114"
@@ -411,7 +411,7 @@
  {
   "id": "7052",
   "jp": "あれ？こっちから聞こえてきた\nと思ったのに",
-  "en": "",
+  "en": "Huh? I could've sworn it came from over here.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:114"
@@ -419,7 +419,7 @@
  {
   "id": "7053",
   "jp": "何もいませんね",
-  "en": "",
+  "en": "Um, I don't think there's anything here.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "7:114"
@@ -427,7 +427,7 @@
  {
   "id": "7054",
   "jp": "なっ、何！？",
-  "en": "",
+  "en": "Wh-What!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:114"
@@ -435,7 +435,7 @@
  {
   "id": "7055",
   "jp": "まさか、落盤！？",
-  "en": "",
+  "en": "It can't be... a cave-in!?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "7:114"
@@ -443,7 +443,7 @@
  {
   "id": "7056",
   "jp": "こいつだ！！こいつが地震を起\nこして、モンスターを作り出し\nたんだ！",
-  "en": "",
+  "en": "It's this thing!! This is what's been causing the quakes and making the monsters!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "7:114"
@@ -451,7 +451,7 @@
  {
   "id": "7057",
   "jp": "何とか倒したね",
-  "en": "",
+  "en": "We beat it... somehow.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:115"
@@ -459,7 +459,7 @@
  {
   "id": "7058",
   "jp": "少なくとも、これでもう地震は\n起きないんじゃないかな？",
-  "en": "",
+  "en": "Well, at least there ain't gonna be any more quakes now, right?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "7:115"
@@ -467,7 +467,7 @@
  {
   "id": "7059",
   "jp": "うわわわわっ！？",
-  "en": "",
+  "en": "Whoa-oa-oaaah!?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "7:115"
@@ -475,7 +475,7 @@
  {
   "id": "7060",
   "jp": "クソッ！あたいに恨みでもある\nのかよ！",
-  "en": "",
+  "en": "Dammit! What've ya got against me, huh!?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "7:115"
@@ -483,7 +483,7 @@
  {
   "id": "7061",
   "jp": "は、早く逃げるです！",
-  "en": "",
+  "en": "W-We have to run, we do! Quickly!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "7:115"
@@ -491,7 +491,7 @@
  {
   "id": "7062",
   "jp": "カリン！アル！早く！",
-  "en": "",
+  "en": "Karin! Al! Hurry!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "7:115"
@@ -499,7 +499,7 @@
  {
   "id": "7063",
   "jp": "きゃあっ！",
-  "en": "",
+  "en": "Aaaah!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:115"
@@ -516,7 +516,7 @@
  {
   "id": "7065",
   "jp": "うわっ！",
-  "en": "",
+  "en": "Whoa!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "7:115"
@@ -524,7 +524,7 @@
  {
   "id": "7066",
   "jp": "アルーっ！カリーンっ！！",
-  "en": "",
+  "en": "Aaal! Kariiin!!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "7:115"
@@ -541,7 +541,7 @@
  {
   "id": "7068",
   "jp": "誰？",
-  "en": "",
+  "en": "Who's there?",
   "box": "dialogue",
   "speaker": "",
   "event": "7:115"
@@ -549,7 +549,7 @@
  {
   "id": "7069",
   "jp": "カリン・・・起きて・・・",
-  "en": "",
+  "en": "Karin... Wake up...",
   "box": "dialogue",
   "speaker": "",
   "event": "7:115"
@@ -557,7 +557,7 @@
  {
   "id": "7070",
   "jp": "パパ・・・？",
-  "en": "",
+  "en": "Papa...?",
   "box": "dialogue",
   "speaker": "",
   "event": "7:115"
@@ -565,7 +565,7 @@
  {
   "id": "7071",
   "jp": "早く・・・！！",
-  "en": "",
+  "en": "Hurry...!!",
   "box": "dialogue",
   "speaker": "",
   "event": "7:115"
@@ -573,7 +573,7 @@
  {
   "id": "7072",
   "jp": "ダメだ！奴ら、完全に周りを取\nり囲んでいる",
-  "en": "",
+  "en": "It's no good! They've got us completely surrounded!",
   "box": "dialogue",
   "speaker": "カシム",
   "event": "7:115"
@@ -581,7 +581,7 @@
  {
   "id": "7073",
   "jp": "あなた・・・",
-  "en": "",
+  "en": "Kashim...",
   "box": "dialogue",
   "speaker": "ノーラ",
   "event": "7:115"
@@ -589,7 +589,7 @@
  {
   "id": "7074",
   "jp": "早く、カリンを地下室に！",
-  "en": "",
+  "en": "Quick, get Karin into the cellar!",
   "box": "dialogue",
   "speaker": "カシム",
   "event": "7:115"
@@ -597,7 +597,7 @@
  {
   "id": "7075",
   "jp": "カリン・・・これからママの言\nうことをよく聞いてね",
-  "en": "",
+  "en": "Karin... I need you to listen very carefully to what Mama says now.",
   "box": "dialogue",
   "speaker": "ノーラ",
   "event": "7:115"
@@ -605,7 +605,7 @@
  {
   "id": "7076",
   "jp": "ママ・・・？",
-  "en": "",
+  "en": "Mama...?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:115"
@@ -613,7 +613,7 @@
  {
   "id": "7077",
   "jp": "今から、この地下室の中に隠れ\nるの。何があっても出てきたり\n声を出してはダメ",
-  "en": "",
+  "en": "Now you're going to hide in this cellar. Whatever happens, don't come out, and don't make a sound.",
   "box": "dialogue",
   "speaker": "ノーラ",
   "event": "7:115"
@@ -621,7 +621,7 @@
  {
   "id": "7078",
   "jp": "パパとママは？",
-  "en": "",
+  "en": "What about you and Papa?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:115"
@@ -638,7 +638,7 @@
  {
   "id": "7080",
   "jp": "やだ！パパとママも一緒じゃな\nきゃやだ！",
-  "en": "",
+  "en": "No! I don't want to, not without you and Papa!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:115"
@@ -646,7 +646,7 @@
  {
   "id": "7081",
   "jp": "後からすぐに行くわ。だから・\n・・ね？",
-  "en": "",
+  "en": "We'll be right behind you. So please... all right?",
   "box": "dialogue",
   "speaker": "ノーラ",
   "event": "7:115"
@@ -663,7 +663,7 @@
  {
   "id": "7083",
   "jp": "いいか？閉めるぞ",
-  "en": "",
+  "en": "Ready? I'm closing it!",
   "box": "dialogue",
   "speaker": "カシム",
   "event": "7:115"
@@ -671,7 +671,7 @@
  {
   "id": "7084",
   "jp": "ノーラ！逃げろォッ！",
-  "en": "",
+  "en": "Nora! RUUUN!",
   "box": "dialogue",
   "speaker": "カシム",
   "event": "7:115"
@@ -679,7 +679,7 @@
  {
   "id": "7085",
   "jp": "！！",
-  "en": "",
+  "en": "!!",
   "box": "dialogue",
   "speaker": "",
   "event": "7:115"
@@ -687,7 +687,7 @@
  {
   "id": "7086",
   "jp": "だめっ！あなたも一緒に！",
-  "en": "",
+  "en": "No! You have to come too!",
   "box": "dialogue",
   "speaker": "ノーラ",
   "event": "7:115"
@@ -695,7 +695,7 @@
  {
   "id": "7087",
   "jp": "クッ！",
-  "en": "",
+  "en": "Ngh!",
   "box": "dialogue",
   "speaker": "カシム",
   "event": "7:115"
@@ -703,7 +703,7 @@
  {
   "id": "7088",
   "jp": "クッ！ここは俺が！はやく、逃\nげ・・・ッ！！",
-  "en": "",
+  "en": "Ngh! Leave this to me! Hurry, get awa... GAH!!",
   "box": "dialogue",
   "speaker": "カシム",
   "event": "7:115"
@@ -720,7 +720,7 @@
  {
   "id": "7090",
   "jp": "あなたーっ！！",
-  "en": "",
+  "en": "KASHIIIM!!",
   "box": "dialogue",
   "speaker": "ノーラ",
   "event": "7:115"
@@ -728,7 +728,7 @@
  {
   "id": "7091",
   "jp": "イヤ・・・・",
-  "en": "",
+  "en": "No...",
   "box": "dialogue",
   "speaker": "",
   "event": "7:115"
@@ -736,7 +736,7 @@
  {
   "id": "7092",
   "jp": "ああ・・・あなた・・・あなた\n・・・",
-  "en": "",
+  "en": "Ahh... Kashim... Kashim...",
   "box": "dialogue",
   "speaker": "ノーラ",
   "event": "7:115"
@@ -744,7 +744,7 @@
  {
   "id": "7093",
   "jp": "やめて・・殺さないで・・",
-  "en": "",
+  "en": "Stop it... Don't kill them...",
   "box": "dialogue",
   "speaker": "",
   "event": "7:115"
@@ -752,7 +752,7 @@
  {
   "id": "7094",
   "jp": "パパとママを殺さないでェッ！",
-  "en": "",
+  "en": "Don't kill my papa and mama!!",
   "box": "dialogue",
   "speaker": "",
   "event": "7:115"
@@ -760,7 +760,7 @@
  {
   "id": "7095",
   "jp": "カリン・・・カリン・・・",
-  "en": "",
+  "en": "Karin... Karin...",
   "box": "dialogue",
   "speaker": "",
   "event": "7:115"
@@ -768,7 +768,7 @@
  {
   "id": "7096",
   "jp": "もうやめて・・・・パパとママ\nを返して・・・・",
-  "en": "",
+  "en": "Stop it, please... Give me back my papa and mama...",
   "box": "dialogue",
   "speaker": "",
   "event": "7:115"
@@ -794,7 +794,7 @@
  {
   "id": "7099",
   "jp": "カリン！！",
-  "en": "",
+  "en": "Karin!!",
   "box": "dialogue",
   "speaker": "",
   "event": "7:115"
@@ -802,7 +802,7 @@
  {
   "id": "7100",
   "jp": "カリン！しっかりして！",
-  "en": "",
+  "en": "Karin! Stay with me!",
   "box": "dialogue",
   "speaker": "アル",
   "event": "7:115"
@@ -810,7 +810,7 @@
  {
   "id": "7101",
   "jp": "あ・・・アル・・・？",
-  "en": "",
+  "en": "Ah... Al...?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:115"
@@ -818,7 +818,7 @@
  {
   "id": "7102",
   "jp": "カリン・・・よかった、気が付\nいた",
-  "en": "",
+  "en": "Karin... Thank goodness, you're awake.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "7:115"
@@ -826,7 +826,7 @@
  {
   "id": "7103",
   "jp": "・・・・・ガチガチガチ",
-  "en": "",
+  "en": "..... *Chatter, chatter, chatter*",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:115"
@@ -834,7 +834,7 @@
  {
   "id": "7104",
   "jp": "寒いの？まさか、どこかケガし\nたの？",
-  "en": "",
+  "en": "Are you cold? You're not hurt somewhere, are you?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "7:115"
@@ -842,7 +842,7 @@
  {
   "id": "7105",
   "jp": "怖い・・イヤ・・\nここはイヤァッ！",
-  "en": "",
+  "en": "I'm scared... No... Not here... I don't want to be here!!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:115"
@@ -850,7 +850,7 @@
  {
   "id": "7106",
   "jp": "カリン！しっかり！僕がいるよ\nだから大丈夫だよ！",
-  "en": "",
+  "en": "Karin! Look at me! I'm here! You're going to be all right!",
   "box": "dialogue",
   "speaker": "アル",
   "event": "7:115"
@@ -858,7 +858,7 @@
  {
   "id": "7107",
   "jp": "・・・落ち着いた？",
-  "en": "",
+  "en": "...Feeling calmer?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "7:115"
@@ -875,7 +875,7 @@
  {
   "id": "7109",
   "jp": "ゴメンね・・・\n取り乱しちゃって",
-  "en": "",
+  "en": "I'm sorry... I kind of lost it.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:115"
@@ -883,7 +883,7 @@
  {
   "id": "7110",
   "jp": "ううん、気にしてないよ。でも\n本当に大丈夫？",
-  "en": "",
+  "en": "No, I don't mind at all. But are you really all right?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "7:115"
@@ -891,7 +891,7 @@
  {
   "id": "7111",
   "jp": "ボクのパパとママのことを話し\nたこと、あったっけ・・・？",
-  "en": "",
+  "en": "Did I ever tell you about my papa and mama...?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:115"
@@ -899,7 +899,7 @@
  {
   "id": "7112",
   "jp": "そうだったの・・・",
-  "en": "",
+  "en": "So that's what happened...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "7:115"
@@ -907,7 +907,7 @@
  {
   "id": "7113",
   "jp": "それ以来、暗闇に閉じ込められ\nると・・",
-  "en": "",
+  "en": "Ever since then, when I'm shut up in the dark...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:115"
@@ -915,7 +915,7 @@
  {
   "id": "7114",
   "jp": "今は平気・・・きっと、アルが\nいるからだと思う・・・",
-  "en": "",
+  "en": "I'm okay now... I think it's because you're here, Al...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:115"
@@ -932,7 +932,7 @@
  {
   "id": "7116",
   "jp": "ちょっと眠るね・・・",
-  "en": "",
+  "en": "I'm gonna sleep for a bit...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "7:115"

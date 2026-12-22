@@ -2,7 +2,7 @@
  {
   "id": "13001",
   "jp": "へー、アル君って昔の記憶が無\nいの？",
-  "en": "",
+  "en": "Oh? So you don't remember anything about your past, Al-kun?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "13:0"
@@ -10,7 +10,7 @@
  {
   "id": "13002",
   "jp": "ええ・・・",
-  "en": "",
+  "en": "Yes...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "13:0"
@@ -18,7 +18,7 @@
  {
   "id": "13003",
   "jp": "奇遇だなぁ。実は、あたいもな\nんだ",
-  "en": "",
+  "en": "Small world. Truth is, buddy, me neither.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "13:0"
@@ -35,7 +35,7 @@
  {
   "id": "13005",
   "jp": "二人は子供の頃に結婚を誓い\n合った仲。",
-  "en": "",
+  "en": "The two of us swore as kids that we'd get married.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "13:0"
@@ -43,7 +43,7 @@
  {
   "id": "13006",
   "jp": "でも、反対する両親によって魔\n法で記憶を消されてしまったの\nね",
-  "en": "",
+  "en": "But alas, our parents forbade it... and wiped away our memories with magic.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "13:0"
@@ -51,7 +51,7 @@
  {
   "id": "13007",
   "jp": "そ、そうだったんですか！？",
-  "en": "",
+  "en": "I-Is that right!?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "13:0"
@@ -59,7 +59,7 @@
  {
   "id": "13008",
   "jp": "なーんちゃってな！本気にする\nなよ",
-  "en": "",
+  "en": "Juuust kidding! Don't go taking it seriously.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "13:0"
@@ -76,7 +76,7 @@
  {
   "id": "13010",
   "jp": "ホッてのは何だよ！？そのホッ\nてのは。そんなにあたいが嫌な\nのかよ？",
-  "en": "",
+  "en": "What's with the \"phew\"!? Yeah, that \"phew\" right there. Ya hate the idea of me that much?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "13:0"
@@ -84,7 +84,7 @@
  {
   "id": "13011",
   "jp": "い、いえ、そういうわけじゃな\nくて・・",
-  "en": "",
+  "en": "N-No, um, that's not what I meant...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "13:0"
@@ -92,7 +92,7 @@
  {
   "id": "13012",
   "jp": "世の中、そんなに記憶喪失の人\nばかりだったら大変よね",
-  "en": "",
+  "en": "My, my. It would be quite a world, you know, with that many amnesiacs running around.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "13:0"
@@ -100,7 +100,7 @@
  {
   "id": "13013",
   "jp": "まったく・・・",
-  "en": "",
+  "en": "Oh, for crying out loud...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:0"
@@ -108,7 +108,7 @@
  {
   "id": "13014",
   "jp": "あ、でも記憶が無いってのは本\n当なんだ。ほんの一部だけなん\nだけどな",
-  "en": "",
+  "en": "Oh, but the memory thing's no lie. I really got a hole in mine. Just a little one, though.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "13:0"
@@ -116,7 +116,7 @@
  {
   "id": "13015",
   "jp": "ホント？",
-  "en": "",
+  "en": "For real?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:0"
@@ -124,7 +124,7 @@
  {
   "id": "13016",
   "jp": "あたいの家が呪術士の家系だっ\nて言ったことがあっただろ？",
-  "en": "",
+  "en": "Remember I told ya I come from a long line of shamans?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "13:0"
@@ -141,7 +141,7 @@
  {
   "id": "13018",
   "jp": "親父は呪術士というより考古学\n者だったけどな。",
-  "en": "",
+  "en": "Though my old man was more of an archaeologist than a shaman.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "13:0"
@@ -149,7 +149,7 @@
  {
   "id": "13019",
   "jp": "で、あたいが小さい頃、親父が\n実験か何かで失敗したんだ。\nで、その時の記憶がぽっかりと",
-  "en": "",
+  "en": "So, when I was little, he botched some experiment or something. And my memory of it's just one big hole.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "13:0"
@@ -157,7 +157,7 @@
  {
   "id": "13020",
   "jp": "そんなことがあったの？",
-  "en": "",
+  "en": "Something like that happened to you?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "13:0"
@@ -165,7 +165,7 @@
  {
   "id": "13021",
   "jp": "ああ・・・家は全壊。親父は、\nあの世に行っちまった",
-  "en": "",
+  "en": "Yeah... The house was flattened. And my old man went off to the next world.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "13:0"
@@ -182,7 +182,7 @@
  {
   "id": "13023",
   "jp": "あーー悪い悪い！朝っぱらから\n湿っぽい話しちまったな。\nさ、仕事に行こうぜ！",
-  "en": "",
+  "en": "Aah, my bad, my bad! Way too gloomy for this early in the morning. C'mon, let's get to work!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "13:0"
@@ -190,7 +190,7 @@
  {
   "id": "13024",
   "jp": "おっはよー、あれ？また深刻な\n相談？",
-  "en": "",
+  "en": "Mooorning! Huh? You guys having another serious talk?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:35"
@@ -198,7 +198,7 @@
  {
   "id": "13025",
   "jp": "あ・・・とってもイヤな予感",
-  "en": "",
+  "en": "Oh... I've got a REALLY bad feeling about this.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:35"
@@ -206,7 +206,7 @@
  {
   "id": "13026",
   "jp": "そう固くならなくても大丈夫だ\nよ。まあ、来てくれてちょうど\n良かったよ",
-  "en": "",
+  "en": "No need to tense up like that, my dear Karin-chan. In fact, your timing is perfect.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "13:35"
@@ -214,7 +214,7 @@
  {
   "id": "13027",
   "jp": "何？",
-  "en": "",
+  "en": "What's up?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:35"
@@ -222,7 +222,7 @@
  {
   "id": "13028",
   "jp": "うん。実は、近いうちに大規模\nな戦闘がある。それに、カリン\nちゃんも加わって欲しいんだ",
-  "en": "",
+  "en": "Well, there's going to be a large-scale battle very soon. And I'd like you to join in, Karin-chan.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "13:35"
@@ -230,7 +230,7 @@
  {
   "id": "13029",
   "jp": "大規模な戦闘？",
-  "en": "",
+  "en": "A large-scale battle?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:35"
@@ -238,7 +238,7 @@
  {
   "id": "13030",
   "jp": "そうだ。俺たちは、海賊王デュ\nマの本格的な討伐に乗り出す。",
-  "en": "",
+  "en": "That's right. We're going after Pirate King Duma, and this time we ain't messing around.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "13:35"
@@ -246,7 +246,7 @@
  {
   "id": "13031",
   "jp": "それで、腕利きのパーティであ\nる、お前さんたちにも協力して\n欲しいと言うわけだ",
-  "en": "",
+  "en": "And you lot are one crack party. So we want ya to lend us a hand. That's the long and short of it.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "13:35"
@@ -254,7 +254,7 @@
  {
   "id": "13032",
   "jp": "なるほどね・・うん、いいよ。",
-  "en": "",
+  "en": "So that's it... Yeah, okay. We're in.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:35"
@@ -262,7 +262,7 @@
  {
   "id": "13033",
   "jp": "ボクらも、デュマには色々とお\n返ししてやらなきゃいけないし。\nで、具体的な計画は？",
-  "en": "",
+  "en": "We've got plenty to pay Duma back for, too. So, what's the actual plan?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:35"
@@ -270,7 +270,7 @@
  {
   "id": "13034",
   "jp": "明朝、マクドガル氏の手配した\n貿易船がアトラクタに着く。",
-  "en": "",
+  "en": "Listen up. Tomorrow at dawn, a trading ship arranged by McDougal-san pulls into Atracta.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "13:35"
@@ -278,7 +278,7 @@
  {
   "id": "13035",
   "jp": "奴らは、間違いなく襲ってくる\nだろう。だが、そいつは囮だ",
-  "en": "",
+  "en": "Duma's bunch'll hit it, no doubt about it. But that ship's a decoy.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "13:35"
@@ -286,7 +286,7 @@
  {
   "id": "13036",
   "jp": "そこをボクらで叩きつぶそうっ\nてわけね",
-  "en": "",
+  "en": "And that's when we smash them flat, right?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:35"
@@ -294,7 +294,7 @@
  {
   "id": "13037",
   "jp": "囮とは言っても、乗ってる積み\n荷は本物だ。",
-  "en": "",
+  "en": "I say decoy, but the cargo on board is the real thing.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "13:35"
@@ -302,7 +302,7 @@
  {
   "id": "13038",
   "jp": "ウソの情報でごまかせるほど、\n甘い相手ではないんでね。",
-  "en": "",
+  "en": "He's not the sort of opponent you can fool with false information, you see.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "13:35"
@@ -310,7 +310,7 @@
  {
   "id": "13039",
   "jp": "マクドガルさんの協力なしでは、\nできない作戦だ",
-  "en": "",
+  "en": "Without McDougal-san's cooperation, this operation would be impossible.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "13:35"
@@ -318,7 +318,7 @@
  {
   "id": "13040",
   "jp": "で、ボクらは何をすればいいの？",
-  "en": "",
+  "en": "So, what do you want us to do?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:35"
@@ -326,7 +326,7 @@
  {
   "id": "13041",
   "jp": "決行は明日の朝。今日の所は、\nゆっくりと休んで鋭気を養って\nおいてくれ。",
-  "en": "",
+  "en": "We move tomorrow morning. For today, take a good rest and build up your strength.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "13:35"
@@ -334,7 +334,7 @@
  {
   "id": "13042",
   "jp": "実は、この前の浜開きの時のお\n礼に、今日だけビーチを君たち\nの貸し切りにしてるんだ",
-  "en": "",
+  "en": "As thanks for your help at the beach opening, I've reserved the whole beach for you. Today only.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "13:35"
@@ -351,7 +351,7 @@
  {
   "id": "13044",
   "jp": "ま、ゆっくり楽しんできな",
-  "en": "",
+  "en": "So go on, take it easy and have yourselves some fun.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "13:35"
@@ -359,7 +359,7 @@
  {
   "id": "13045",
   "jp": "ええっ？本当ですか！？",
-  "en": "",
+  "en": "Oh my! Do you really mean it!?",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "13:35"
@@ -367,7 +367,7 @@
  {
   "id": "13046",
   "jp": "早速ビーチに繰り出すわよっ！",
-  "en": "",
+  "en": "Okay, you guys, we're hitting the beach right NOW!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:35"
@@ -375,7 +375,7 @@
  {
   "id": "13047",
   "jp": "あー、楽しかった",
-  "en": "",
+  "en": "Ahh, that was a blast.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "13:6"
@@ -383,7 +383,7 @@
  {
   "id": "13048",
   "jp": "あれ？",
-  "en": "",
+  "en": "Huh?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:6"
@@ -400,7 +400,7 @@
  {
   "id": "13050",
   "jp": "・・ううん。何でもない",
-  "en": "",
+  "en": "...Nah. It's nothing.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:6"
@@ -408,7 +408,7 @@
  {
   "id": "13051",
   "jp": "明日はいよいよ決戦か・・・\nソフィア、死ぬなよ",
-  "en": "",
+  "en": "So tomorrow is the decisive battle... Sophia, don't you die on me.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "13:112"
@@ -416,7 +416,7 @@
  {
   "id": "13052",
   "jp": "変だな・・・\n何だ？この違和感は",
-  "en": "",
+  "en": "That's strange... What is this? Something feels off.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "13:112"
@@ -433,7 +433,7 @@
  {
   "id": "13054",
   "jp": "あれは・・・まさか？",
-  "en": "",
+  "en": "Is that...? It can't be...",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "13:112"
@@ -450,7 +450,7 @@
  {
   "id": "13056",
   "jp": "さあ？それより、明日は早いか\nら、もう休んだらどうだ？",
-  "en": "",
+  "en": "Beats me. More to the point, ya got an early start tomorrow. How about ya turn in already?",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "13:112"
@@ -458,7 +458,7 @@
  {
   "id": "13057",
   "jp": "何も打ち合わせしなくていいの？",
-  "en": "",
+  "en": "Don't we have to go over the plan or anything?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:112"
@@ -466,7 +466,7 @@
  {
   "id": "13058",
   "jp": "一応、全て秘密裏に動いている\nんでな。",
-  "en": "",
+  "en": "Look, this whole thing's being run on the quiet, see.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "13:112"
@@ -474,7 +474,7 @@
  {
   "id": "13059",
   "jp": "明朝、船に乗り込んでから具体\n的な作戦を話す。寝過ごすなよ",
-  "en": "",
+  "en": "I'll give ya the details once we're on the ship tomorrow morning. Don't ya go oversleeping.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "13:112"
@@ -491,7 +491,7 @@
  {
   "id": "13061",
   "jp": "ん〜〜〜",
-  "en": "",
+  "en": "Hmmmmm...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:112"
@@ -499,7 +499,7 @@
  {
   "id": "13062",
   "jp": "カリン・・・さっきからどうし\nたの？",
-  "en": "",
+  "en": "Karin... you've been like that for a while now. What's the matter?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "13:112"
@@ -507,7 +507,7 @@
  {
   "id": "13063",
   "jp": "どうもさっきから、妙な違和感\nが・・・",
-  "en": "",
+  "en": "I dunno, I just can't shake this weird feeling, like something's off...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:112"
@@ -515,7 +515,7 @@
  {
   "id": "13064",
   "jp": "そう言えば、私も何となく・・・",
-  "en": "",
+  "en": "Now that you mention it, I have rather felt it, too...",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "13:112"
@@ -523,7 +523,7 @@
  {
   "id": "13065",
   "jp": "あっ！？灯台が消えてる！？",
-  "en": "",
+  "en": "Ah!? The lighthouse is dark!?",
   "box": "dialogue",
   "speaker": "全員",
   "event": "13:112"
@@ -531,7 +531,7 @@
  {
   "id": "13066",
   "jp": "灯台の明かりがないと、船が\n帰ってこれないんじゃないの\nか？",
-  "en": "",
+  "en": "Without the light from the lighthouse, ain't the ships gonna have trouble getting back?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "13:112"
@@ -557,7 +557,7 @@
  {
   "id": "13069",
   "jp": "どうして魔物が！？",
-  "en": "",
+  "en": "What are monsters doing here!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:151"
@@ -565,7 +565,7 @@
  {
   "id": "13070",
   "jp": "どうして灯台に魔物がいるの？",
-  "en": "",
+  "en": "Why are there monsters in the lighthouse?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:152"
@@ -573,7 +573,7 @@
  {
   "id": "13071",
   "jp": "もしかして、これもデュマの仕\n業かな？",
-  "en": "",
+  "en": "Um, do you think maybe this is Duma's doing, too?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "13:152"
@@ -581,7 +581,7 @@
  {
   "id": "13072",
   "jp": "ハッ・・・まさか、Ｔ．Ｔ．お\nじさんもここへ？",
-  "en": "",
+  "en": "Oh! ...Wait, don't tell me Uncle T.T. came here, too?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:152"
@@ -589,7 +589,7 @@
  {
   "id": "13073",
   "jp": "上へ行くわよ！",
-  "en": "",
+  "en": "We're going up!",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "13:152"
@@ -606,7 +606,7 @@
  {
   "id": "13075",
   "jp": "Ｔ．Ｔ．！！",
-  "en": "",
+  "en": "T.T.!!",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "13:152"
@@ -614,7 +614,7 @@
  {
   "id": "13076",
   "jp": "う、うぅ・・・",
-  "en": "",
+  "en": "Ngh... Uhh...",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "13:152"
@@ -622,7 +622,7 @@
  {
   "id": "13077",
   "jp": "ソフィアさん。ここは、ボクた\nちが引き受けますから、",
-  "en": "",
+  "en": "Sophia-san, leave this place to us.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:152"
@@ -630,7 +630,7 @@
  {
   "id": "13078",
   "jp": "ソフィアさんはＴ．Ｔ．おじさ\nんとルルちゃんを安全なところ\nへ",
-  "en": "",
+  "en": "Sophia-san, you get Uncle T.T. and Lulu-chan somewhere safe!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:152"
@@ -638,7 +638,7 @@
  {
   "id": "13079",
   "jp": "わかったわ。でも、すぐ戻って\nくるから無理しないでね",
-  "en": "",
+  "en": "All right. But I'll be right back, so don't you do anything reckless.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "13:152"
@@ -646,7 +646,7 @@
  {
   "id": "13080",
   "jp": "先手を打たれたか…",
-  "en": "",
+  "en": "So they beat us to the punch...",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "13:153"
@@ -654,7 +654,7 @@
  {
   "id": "13081",
   "jp": "灯台を消して、商船が方角を見\n失ったところを、襲うつもりな\nのか？・・・",
-  "en": "",
+  "en": "Douse the lighthouse, wait till the trading ship loses its bearings, then hit it. That their game...?",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "13:153"
@@ -662,7 +662,7 @@
  {
   "id": "13082",
   "jp": "Ｔ．Ｔ．おじさんの具合は？",
-  "en": "",
+  "en": "How's Uncle T.T. doing?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:153"
@@ -670,7 +670,7 @@
  {
   "id": "13083",
   "jp": "命に別状はないわ。だいたい、\nあのバカがそう簡単にくたばる\nもんですか",
-  "en": "",
+  "en": "His life isn't in danger. Really now, as if that idiot would drop dead so easily.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "13:153"
@@ -678,7 +678,7 @@
  {
   "id": "13084",
   "jp": "そうだね。Ｔ．Ｔ．おじさんだ\nもんね。よしっ！一気に片づけ\nるわよっ！",
-  "en": "",
+  "en": "Yeah, you're right. This is Uncle T.T. we're talking about. Okay! Let's clean them up in one go!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:153"
@@ -686,7 +686,7 @@
  {
   "id": "13085",
   "jp": "退却信号か・・ひとまずの危機\nは去った、と言うわけだな。\nしかし・・・",
-  "en": "",
+  "en": "That's their signal to retreat... So we're out of the woods for now, eh? But still...",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "13:43"
@@ -694,7 +694,7 @@
  {
   "id": "13086",
   "jp": "Ｔ．Ｔ．おじさん！もう動いて\nも大丈夫なの？",
-  "en": "",
+  "en": "Uncle T.T.! Are you okay to be up and around already?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:131"
@@ -702,7 +702,7 @@
  {
   "id": "13087",
   "jp": "ああ、助けてもらうのが早かっ\nたおかげでね。カリンちゃんは\n命の恩人だよ",
-  "en": "",
+  "en": "Ah, yes, thanks to a very speedy rescue. Karin-chan, you saved my life.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "13:131"
@@ -710,7 +710,7 @@
  {
   "id": "13088",
   "jp": "ボクじゃないよ。お礼なら運ん\nでくれたソフィアさんに・・・",
-  "en": "",
+  "en": "It wasn't me. If you want to thank somebody, thank Sophia-san. She's the one who carried you...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:131"
@@ -718,7 +718,7 @@
  {
   "id": "13089",
   "jp": "ソフィアが？・・・そうだった\nのか・・",
-  "en": "",
+  "en": "Sophia did? ...I see. So that's how it was...",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "13:131"
@@ -726,7 +726,7 @@
  {
   "id": "13090",
   "jp": "変な受け取りかたをしないでよ\nね。",
-  "en": "",
+  "en": "Don't you go getting any funny ideas.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "13:131"
@@ -734,7 +734,7 @@
  {
   "id": "13091",
   "jp": "私は、あんたなんかに触るのは\nまっぴらだったから、",
-  "en": "",
+  "en": "I wasn't about to put my hands on the likes of you,",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "13:131"
@@ -742,7 +742,7 @@
  {
   "id": "13092",
   "jp": "ルルに魔法で浮かべてもらって、\nここまで蹴飛ばして来ただけよ",
-  "en": "",
+  "en": "so I had Lulu float you with her magic, and I kicked you all the way here. That's all.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "13:131"
@@ -750,7 +750,7 @@
  {
   "id": "13093",
   "jp": "そ、そうか。いや、いずれにし\nても感謝しているよ。ありがと\nう",
-  "en": "",
+  "en": "I-I see. No, well, be that as it may, I'm grateful. I am. Thank you.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "13:131"
@@ -758,7 +758,7 @@
  {
   "id": "13094",
   "jp": "さて、お疲れの所すまないが、\n出航する時間が来たようだ。\n急いで装備を整えてきてくれ",
-  "en": "",
+  "en": "Look, I know you're all beat, and I'm sorry, but it's about time to sail. Hurry up and get your gear together.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "13:131"
@@ -766,7 +766,7 @@
  {
   "id": "13095",
   "jp": "武器屋と道具屋には、無理を\n言って店を開けてもらってい\nる。",
-  "en": "",
+  "en": "I leaned on the weapon shop and the general store, so they're both open for ya.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "13:131"
@@ -774,7 +774,7 @@
  {
   "id": "13096",
   "jp": "準備ができたら、またここに\n戻ってきてくれ",
-  "en": "",
+  "en": "Once you're all set, come on back here.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "13:131"
@@ -800,7 +800,7 @@
  {
   "id": "13099",
   "jp": "準備はできたのか？",
-  "en": "",
+  "en": "Ya all set?",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "13:148"
@@ -808,7 +808,7 @@
  {
   "id": "13100",
   "jp": "みんな、大丈夫？",
-  "en": "",
+  "en": "You guys all good?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:148"
@@ -816,7 +816,7 @@
  {
   "id": "13101",
   "jp": "ゴメン。もうちょっと待って",
-  "en": "",
+  "en": "Sorry. Give us a little longer.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:148"
@@ -824,7 +824,7 @@
  {
   "id": "13102",
   "jp": "・・・早くしてくれ",
-  "en": "",
+  "en": "...Make it quick, would ya?",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "13:148"
@@ -832,7 +832,7 @@
  {
   "id": "13103",
   "jp": "いつでもオーケーよ！",
-  "en": "",
+  "en": "Ready when you are!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "13:38"
@@ -840,7 +840,7 @@
  {
   "id": "13104",
   "jp": "よし。じゃあ、早速船に乗り込\nんでくれ。出航する！",
-  "en": "",
+  "en": "Good. Then get yourselves on board. We're setting sail!",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "13:38"

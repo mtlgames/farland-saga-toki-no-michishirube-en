@@ -2,7 +2,7 @@
  {
   "id": "12001",
   "jp": "あれ？ラディッシュはまだ寝て\nるの？",
-  "en": "",
+  "en": "Huh? Is Radish still asleep?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:0"
@@ -10,7 +10,7 @@
  {
   "id": "12002",
   "jp": "それが・・・急に宿直を頼まれ\nたとかで、今朝は教会の方に泊\nまってるみたいです",
-  "en": "",
+  "en": "Well... I'm afraid she was suddenly asked to take the night watch, so she stayed over at the church.",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "12:0"
@@ -18,7 +18,7 @@
  {
   "id": "12003",
   "jp": "そっか。大変だね",
-  "en": "",
+  "en": "Oh, okay. That's rough.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:0"
@@ -26,7 +26,7 @@
  {
   "id": "12004",
   "jp": "もうそろそろ、戻ってくる頃だ\nと思うんですけれど・・・",
-  "en": "",
+  "en": "I believe she ought to be coming back any time now...",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "12:0"
@@ -34,7 +34,7 @@
  {
   "id": "12005",
   "jp": "あ。ラディッシュ、おはよう",
-  "en": "",
+  "en": "Oh. Good morning, Radish.",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "12:0"
@@ -42,7 +42,7 @@
  {
   "id": "12006",
   "jp": "でっ、ででででででででで",
-  "en": "",
+  "en": "A g-g-g-g-g-g-g-g-g...",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "12:0"
@@ -50,7 +50,7 @@
  {
   "id": "12007",
   "jp": "どうしたの？そんなに慌てて",
-  "en": "",
+  "en": "What's wrong? What's the big hurry?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:0"
@@ -58,7 +58,7 @@
  {
   "id": "12008",
   "jp": "出たんですうぅ！！",
-  "en": "",
+  "en": "A ghooost! There was, there was!!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "12:0"
@@ -66,7 +66,7 @@
  {
   "id": "12009",
   "jp": "つまり・・話を要約すると、",
-  "en": "",
+  "en": "So... to sum up what you're telling us,",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:0"
@@ -74,7 +74,7 @@
  {
   "id": "12010",
   "jp": "教会で宿直してて、夜中に見回\nりに出たら、幽霊が現れた・・\nと",
-  "en": "",
+  "en": "you were on night watch at the church, you went on your rounds in the dead of night, and a ghost showed up...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:0"
@@ -82,7 +82,7 @@
  {
   "id": "12011",
   "jp": "そうなんですぅ・・・",
-  "en": "",
+  "en": "It did, it diiid...",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "12:0"
@@ -90,7 +90,7 @@
  {
   "id": "12012",
   "jp": "面白そうじゃん。\n見に行こーぜ！",
-  "en": "",
+  "en": "Sounds fun. Let's go have a look!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "12:0"
@@ -98,7 +98,7 @@
  {
   "id": "12013",
   "jp": "幽霊さんって、昼間でも出るん\nですか？",
-  "en": "",
+  "en": "Does Ghost-san come out in the daytime as well?",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "12:0"
@@ -106,7 +106,7 @@
  {
   "id": "12014",
   "jp": "出ないと思いますよ",
-  "en": "",
+  "en": "Um, I don't think so.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "12:0"
@@ -114,7 +114,7 @@
  {
   "id": "12015",
   "jp": "お願いですぅ。皆さん一緒に、\n調べて下さいぃ",
-  "en": "",
+  "en": "Pleeease, everyone, come and look into it with me, pleeease!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "12:0"
@@ -122,7 +122,7 @@
  {
   "id": "12016",
   "jp": "大丈夫よ。昼間っから出る幽霊\nなんて、いないから",
-  "en": "",
+  "en": "It's okay. No ghost ever comes out in broad daylight.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:0"
@@ -130,7 +130,7 @@
  {
   "id": "12017",
   "jp": "怖かったんですっ！とっても怖\nかったんですううぅぅ！",
-  "en": "",
+  "en": "I was scared, I was! I was so very scared, I waaas!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "12:0"
@@ -138,7 +138,7 @@
  {
   "id": "12018",
   "jp": "はいはい、わかりました",
-  "en": "",
+  "en": "Okay, okay, we get it.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:0"
@@ -146,7 +146,7 @@
  {
   "id": "12019",
   "jp": "私も行きましょうか？",
-  "en": "",
+  "en": "Shall I come along, too?",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "12:0"
@@ -154,7 +154,7 @@
  {
   "id": "12020",
   "jp": "あたいも行くぜ。そんな面白い\nモンを、見逃してたまるかって\nんだ",
-  "en": "",
+  "en": "I'm in, too. Ya think I'd miss out on something that fun?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "12:0"
@@ -162,7 +162,7 @@
  {
   "id": "12021",
   "jp": "あ、じゃあ僕も",
-  "en": "",
+  "en": "Oh, um, then I'll go, too.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "12:0"
@@ -170,7 +170,7 @@
  {
   "id": "12022",
   "jp": "それじゃ、私とルルはここで\n待ってるわ",
-  "en": "",
+  "en": "Then Lulu and I will wait here for you.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "12:0"
@@ -178,7 +178,7 @@
  {
   "id": "12023",
   "jp": "皆さんが来て下されば、一安心\nです",
-  "en": "",
+  "en": "If everyone comes along, I'll feel much better, I will!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "12:0"
@@ -186,7 +186,7 @@
  {
   "id": "12024",
   "jp": "早く行こーぜ！",
-  "en": "",
+  "en": "C'mon, let's get going already!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "12:0"
@@ -194,7 +194,7 @@
  {
   "id": "12025",
   "jp": "おはよー！",
-  "en": "",
+  "en": "Mooorning!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:135"
@@ -202,7 +202,7 @@
  {
   "id": "12026",
   "jp": "よお、早いな",
-  "en": "",
+  "en": "Hey, you're early.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "12:135"
@@ -210,7 +210,7 @@
  {
   "id": "12027",
   "jp": "何か仕事ある？",
-  "en": "",
+  "en": "Got any work for us?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:135"
@@ -218,7 +218,7 @@
  {
   "id": "12028",
   "jp": "今日は特に入ってないな",
-  "en": "",
+  "en": "Ain't got anything in particular today.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "12:135"
@@ -226,7 +226,7 @@
  {
   "id": "12029",
   "jp": "そっか。じゃ、また来るね",
-  "en": "",
+  "en": "Oh, okay. See you later, then!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:135"
@@ -234,7 +234,7 @@
  {
   "id": "12030",
   "jp": "やっぱり何もいませんね。本当\nにここに出たんですか？",
-  "en": "",
+  "en": "Um, there's nothing here after all. Are you sure this is where it appeared?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "12:137"
@@ -242,7 +242,7 @@
  {
   "id": "12031",
   "jp": "ホントですっ！本当に出たんで\nすうぅ",
-  "en": "",
+  "en": "It's true, it is! It really did appear, it diiid!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "12:137"
@@ -250,7 +250,7 @@
  {
   "id": "12032",
   "jp": "サーラさん、何してるんです\nか？",
-  "en": "",
+  "en": "Oh my, Sarah-san, what are you doing?",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "12:137"
@@ -258,7 +258,7 @@
  {
   "id": "12033",
   "jp": "いや・・なんか、ここに立って\nると偉くなったような気がして",
-  "en": "",
+  "en": "Nah, it's just... Standing up here kinda makes me feel like I'm somebody important.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "12:137"
@@ -284,7 +284,7 @@
  {
   "id": "12036",
   "jp": "ゴメン、すぐ戻ってくるから",
-  "en": "",
+  "en": "Sorry, I'll be right back!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:137"
@@ -301,7 +301,7 @@
  {
   "id": "12038",
   "jp": "え〜と・・（うう、姿を見つけ\nて来たはいいけど、何も考えて\nなかった・・）",
-  "en": "",
+  "en": "Umm... (Ugh, I spotted him and came over, but I never thought about what to SAY...)",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:137"
@@ -309,7 +309,7 @@
  {
   "id": "12039",
   "jp": "一つ、聞いても良いか？",
-  "en": "",
+  "en": "May I ask you one thing?",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:137"
@@ -317,7 +317,7 @@
  {
   "id": "12040",
   "jp": "えっ・・ええ、何？",
-  "en": "",
+  "en": "Huh... S-Sure, what?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:137"
@@ -325,7 +325,7 @@
  {
   "id": "12041",
   "jp": "一緒にいた少年はどこから来た\nのだ？",
-  "en": "",
+  "en": "The boy who was with you. Where did he come from?",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:137"
@@ -333,7 +333,7 @@
  {
   "id": "12042",
   "jp": "あ、アルと会ったんですか？",
-  "en": "",
+  "en": "Oh, you met Al?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:137"
@@ -341,7 +341,7 @@
  {
   "id": "12043",
   "jp": "さあ・・・本人曰く、記憶喪失\nらしくて昔のことは何も覚えて\nないそうなんです",
-  "en": "",
+  "en": "Who knows... The way he tells it, he's lost his memory, and he can't remember a thing about his past.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:137"
@@ -349,7 +349,7 @@
  {
   "id": "12044",
   "jp": "記憶喪失？・・・",
-  "en": "",
+  "en": "Lost his memory...?",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:137"
@@ -357,7 +357,7 @@
  {
   "id": "12045",
   "jp": "あの・・・ボクがいると、迷惑？",
-  "en": "",
+  "en": "Um... Am I bothering you, being here?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:137"
@@ -365,7 +365,7 @@
  {
   "id": "12046",
   "jp": "・・・昔、私を兄のように慕っ\nてくれる娘がいたよ。",
-  "en": "",
+  "en": "...Long ago, there was a girl who looked up to me like a brother.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:137"
@@ -373,7 +373,7 @@
  {
   "id": "12047",
   "jp": "君のように、自分のことを『ボ\nク』と呼び、元気で明るかった",
-  "en": "",
+  "en": "Like you, she talked like a boy. She was lively, and bright...",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:137"
@@ -381,7 +381,7 @@
  {
   "id": "12048",
   "jp": "その・・お墓に眠っている人？",
-  "en": "",
+  "en": "Is she... the one sleeping in that grave?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:137"
@@ -389,7 +389,7 @@
  {
   "id": "12049",
   "jp": "君と話していると、あの娘を思\nいだしてしまうのだ・・・",
-  "en": "",
+  "en": "When I talk with you, I am reminded of her...",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:137"
@@ -406,7 +406,7 @@
  {
   "id": "12051",
   "jp": "・・・俺は、忘れたいのか？だ\nが、それなら、なぜ俺は女々し\nくここにいる？",
-  "en": "",
+  "en": "...Do I want to forget? Then why am I still here, clinging to the past like a weakling?",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:137"
@@ -414,7 +414,7 @@
  {
   "id": "12052",
   "jp": "ソーン！ボク、ソーンを守って\nあげるよ！",
-  "en": "",
+  "en": "Thorn! I'm gonna protect you, Thorn!",
   "box": "dialogue",
   "speaker": "ソーンの思い出の少女",
   "event": "12:137"
@@ -422,7 +422,7 @@
  {
   "id": "12053",
   "jp": "だから・・ソーンが探している\nところへ、ボクも一緒に連れて\nいって！",
-  "en": "",
+  "en": "So... that place you're looking for, Thorn? C'mon, take me there with you!",
   "box": "dialogue",
   "speaker": "ソーンの思い出の少女",
   "event": "12:137"
@@ -430,7 +430,7 @@
  {
   "id": "12054",
   "jp": "彼女は約束を守った・・・自分\nの命を代償に・・・",
-  "en": "",
+  "en": "She kept her promise... at the cost of her own life...",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:137"
@@ -438,7 +438,7 @@
  {
   "id": "12055",
   "jp": "俺は、まだ約束を果たしていな\nい・・・",
-  "en": "",
+  "en": "I have yet to keep mine...",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:137"
@@ -446,7 +446,7 @@
  {
   "id": "12056",
   "jp": "あ、帰ってきた",
-  "en": "",
+  "en": "Oh, she's back.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "12:137"
@@ -454,7 +454,7 @@
  {
   "id": "12057",
   "jp": "どうしたの？元気ないけど",
-  "en": "",
+  "en": "What's wrong? You seem kind of down.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "12:137"
@@ -462,7 +462,7 @@
  {
   "id": "12058",
   "jp": "ううん、何でもない。で、これ\nからどうするの？",
-  "en": "",
+  "en": "Nah, it's nothing. So, what do we do now?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:137"
@@ -470,7 +470,7 @@
  {
   "id": "12059",
   "jp": "みんなで相談したんですけど、\nやっぱり夜になってからもう一\n度来ようって・・",
-  "en": "",
+  "en": "We all talked it over, and we decided it would be best to come back again once it is night...",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "12:137"
@@ -478,7 +478,7 @@
  {
   "id": "12060",
   "jp": "そっか・・それじゃ、一応ギル\nドに報告しておいた方がいいわ\nね",
-  "en": "",
+  "en": "Oh, okay... Then we'd better go let the Guild know, just in case.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:137"
@@ -486,7 +486,7 @@
  {
   "id": "12061",
   "jp": "うむ、それが良いぞよ",
-  "en": "",
+  "en": "Hmm, yea, verily! Let it be done!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "12:137"
@@ -494,7 +494,7 @@
  {
   "id": "12062",
   "jp": "誰？あの人",
-  "en": "",
+  "en": "Who IS that?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:137"
@@ -502,7 +502,7 @@
  {
   "id": "12063",
   "jp": "本当に偉そうになっちゃいまし\nた",
-  "en": "",
+  "en": "She really did get all high and mighty...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "12:137"
@@ -510,7 +510,7 @@
  {
   "id": "12064",
   "jp": "天罰が落ちますよ？",
-  "en": "",
+  "en": "Heaven will punish you, I'm afraid.",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "12:137"
@@ -518,7 +518,7 @@
  {
   "id": "12065",
   "jp": "・・そうか、わかった。まあ、\n笑い話ですむことを祈ってるよ",
-  "en": "",
+  "en": "...I see. Got it. Well, here's hoping it ends up as something we can laugh about.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "12:136"
@@ -526,7 +526,7 @@
  {
   "id": "12066",
   "jp": "何よ、変に深刻そうに",
-  "en": "",
+  "en": "What? Why're you getting all serious on me?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:136"
@@ -534,7 +534,7 @@
  {
   "id": "12067",
   "jp": "深刻にもなるさ。俺は、すでに\nその件に奴が・・",
-  "en": "",
+  "en": "'Course I'm serious. Look, I'm already thinking he's got a hand in this...",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "12:136"
@@ -542,7 +542,7 @@
  {
   "id": "12068",
   "jp": "デュマが絡んでいるんじゃない\nかと心配しているんだぜ？",
-  "en": "",
+  "en": "I'm worried Duma's mixed up in it, ya know?",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "12:136"
@@ -550,7 +550,7 @@
  {
   "id": "12069",
   "jp": "まあ、そうだったとしても大丈\n夫よ",
-  "en": "",
+  "en": "Well, even if he is, we'll be fine.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:136"
@@ -558,7 +558,7 @@
  {
   "id": "12070",
   "jp": "お前さんたちのことだから確か\nに大丈夫とは思うがな・・・ま\nあ、とにかく気をつけろよ",
-  "en": "",
+  "en": "Knowing you lot, yeah, ya probably will be... Well, anyway, watch yourselves out there.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "12:136"
@@ -566,7 +566,7 @@
  {
   "id": "12071",
   "jp": "ありがと",
-  "en": "",
+  "en": "Thanks.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:136"
@@ -574,7 +574,7 @@
  {
   "id": "12072",
   "jp": "日が暮れた・・・",
-  "en": "",
+  "en": "The sun's gone down...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "12:136"
@@ -582,7 +582,7 @@
  {
   "id": "12073",
   "jp": "ユーレイの顔を拝みに行こう\nぜ！",
-  "en": "",
+  "en": "C'mon, let's go get a good look at this ghost's face!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "12:136"
@@ -590,7 +590,7 @@
  {
   "id": "12074",
   "jp": "こっ、ここで出たんですぅ",
-  "en": "",
+  "en": "Th-This is where I saw it, it is!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "12:138"
@@ -598,7 +598,7 @@
  {
   "id": "12075",
   "jp": "ホント、不気味ねぇ・・・確か\nに、何が出てもおかしくなさそ\nう",
-  "en": "",
+  "en": "My, my, it really is creepy... I wouldn't be surprised if just about anything popped out.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "12:138"
@@ -606,7 +606,7 @@
  {
   "id": "12076",
   "jp": "サーラさん、またそんなところ\nに・・・",
-  "en": "",
+  "en": "Sarah-san, please, not up there again...",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "12:138"
@@ -614,7 +614,7 @@
  {
   "id": "12077",
   "jp": "へへっ、\n気にしない気にしない。",
-  "en": "",
+  "en": "Heheh. Don't sweat it, don't sweat it.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "12:138"
@@ -622,7 +622,7 @@
  {
   "id": "12078",
   "jp": "まっ、ユーレイが現れたら、あ\nたいが退治してやっからさ",
-  "en": "",
+  "en": "Hey, if a ghost shows up, I'm gonna whup it for ya.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "12:138"
@@ -630,7 +630,7 @@
  {
   "id": "12079",
   "jp": "でっ！",
-  "en": "",
+  "en": "Th-There!",
   "box": "dialogue",
   "speaker": "アル",
   "event": "12:138"
@@ -638,7 +638,7 @@
  {
   "id": "12080",
   "jp": "アル！いきなり、大きな声出さ\nないでよ！びっくりするじゃな\nい！？",
-  "en": "",
+  "en": "Al! Don't go yelling all of a sudden! You scared me half to death!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:138"
@@ -646,7 +646,7 @@
  {
   "id": "12081",
   "jp": "出た・・・",
-  "en": "",
+  "en": "There it is...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "12:138"
@@ -654,7 +654,7 @@
  {
   "id": "12082",
   "jp": "違いますぅ！",
-  "en": "",
+  "en": "No, it isn't, it isn't!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "12:138"
@@ -662,7 +662,7 @@
  {
   "id": "12083",
   "jp": "あたしが見たのは、アリスちゃ\nんくらいの可愛い女の子のユー\nレイさんです。",
-  "en": "",
+  "en": "The Ghost-san I saw was a cute girl about Alice-chan's age, she was!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "12:138"
@@ -670,7 +670,7 @@
  {
   "id": "12084",
   "jp": "こんなオバケみたいなのじゃあ\nりませぇん！",
-  "en": "",
+  "en": "She wasn't a spooky thing like this, she wasn't!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "12:138"
@@ -678,7 +678,7 @@
  {
   "id": "12085",
   "jp": "いや、そういう問題じゃなくて\n・・・",
-  "en": "",
+  "en": "Uh, I don't think that's the problem here...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:138"
@@ -686,7 +686,7 @@
  {
   "id": "12086",
   "jp": "サーラさんっ！出番です！",
-  "en": "",
+  "en": "Sarah-san! It is your turn!",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "12:138"
@@ -694,7 +694,7 @@
  {
   "id": "12087",
   "jp": "おうっ！まかしときな！",
-  "en": "",
+  "en": "You got it! Leave it to me!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "12:138"
@@ -711,7 +711,7 @@
  {
   "id": "12089",
   "jp": "え？え？",
-  "en": "",
+  "en": "Huh? Huh?",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "12:138"
@@ -719,7 +719,7 @@
  {
   "id": "12090",
   "jp": "え？え？え？",
-  "en": "",
+  "en": "Huh? Huh? Huh?",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "12:138"
@@ -727,7 +727,7 @@
  {
   "id": "12091",
   "jp": "何だよ？",
-  "en": "",
+  "en": "What's eating ya?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "12:138"
@@ -735,7 +735,7 @@
  {
   "id": "12092",
   "jp": "それじゃ、今壇上にいる人は誰\nなんですか？",
-  "en": "",
+  "en": "But then... who is that standing in the pulpit now?",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "12:138"
@@ -743,7 +743,7 @@
  {
   "id": "12093",
   "jp": "今の音は何！？",
-  "en": "",
+  "en": "What was that noise!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:43"
@@ -751,7 +751,7 @@
  {
   "id": "12094",
   "jp": "お墓の方からです！",
-  "en": "",
+  "en": "It came from the graveyard, it did!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "12:43"
@@ -759,7 +759,7 @@
  {
   "id": "12095",
   "jp": "ゲゲ・・まさか、こんなところ\nで同族に、会える、とは、な・\n・・",
-  "en": "",
+  "en": "Geh heh... N-Never thought, I meet, one of my own kind, in place like this...",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "12:43"
@@ -767,7 +767,7 @@
  {
   "id": "12096",
   "jp": "貴様のような、下っ端と一緒に\nするな",
-  "en": "",
+  "en": "Do not count me with an underling like you.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:43"
@@ -775,7 +775,7 @@
  {
   "id": "12097",
   "jp": "ゲッゲッゲッ・・た、確かに、\n天界では、あんたの、側にすら\n立て、なかったろな。",
-  "en": "",
+  "en": "Geh heh heh... T-True. In heaven, I could not, even stand, b-beside you, yes.",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "12:43"
@@ -783,7 +783,7 @@
  {
   "id": "12098",
   "jp": "だ、だけど、ここじゃ、力がす\nべて、だ。あ、あんたも『鍵』\nを探してる、だろ？",
-  "en": "",
+  "en": "B-But here, power is, everything. Y-You, too... you look for the \"Key,\" yes?",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "12:43"
@@ -791,7 +791,7 @@
  {
   "id": "12099",
   "jp": "俺の知ったことではない。かつ\nては同じ側で戦った者のよしみ\nで見逃してやる。",
-  "en": "",
+  "en": "That is no concern of mine. We once fought on the same side. For that, I will let you go.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:43"
@@ -799,7 +799,7 @@
  {
   "id": "12100",
   "jp": "直ちにこの場から去れ",
-  "en": "",
+  "en": "Leave this place at once.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:43"
@@ -807,7 +807,7 @@
  {
   "id": "12101",
   "jp": "な、何を後ろに守って、いる？\nあんた、だって、天界へ還る機\n会を、ねね狙っている、はずだ",
-  "en": "",
+  "en": "W-What you, guarding, behind you? Even you, must be w-w-waiting, for chance, to go back to heaven.",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "12:43"
@@ -815,7 +815,7 @@
  {
   "id": "12102",
   "jp": "・・そ、そこに『鍵』が、あ、\nあるんだ、ろ？",
-  "en": "",
+  "en": "...Th-There. The \"Key,\" i-it is there, yes?",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "12:43"
@@ -823,7 +823,7 @@
  {
   "id": "12103",
   "jp": "貴様が探しているような物など\nない。だが、これ以上ここを汚\nすなら・・",
-  "en": "",
+  "en": "Nothing you seek is here. But if you defile this place any further...",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:43"
@@ -831,7 +831,7 @@
  {
   "id": "12104",
   "jp": "ゲッゲッ！奴は、動け、ねぇ・\n・・ふ、袋叩きにして、やる・\n・やれ・・",
-  "en": "",
+  "en": "Geh heh! He, cannot move... G-Gang up, on him, beat him down... Get him...",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "12:43"
@@ -839,7 +839,7 @@
  {
   "id": "12105",
   "jp": "待ちなさいっ！",
-  "en": "",
+  "en": "Hold it right there!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:43"
@@ -847,7 +847,7 @@
  {
   "id": "12106",
   "jp": "まま、また、貴様ら、か・・ま\nとめてここで、ここ殺して、く\nれ・・・違う、殺して、やる・・…",
-  "en": "",
+  "en": "Y-Y-You lot, again... A-All together, right here, k-kill me... no. Kill YOU...",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "12:43"
@@ -855,7 +855,7 @@
  {
   "id": "12107",
   "jp": "あ・・あれです！あたしが見た\nユーレイさんですぅ！",
-  "en": "",
+  "en": "Ah... That's her! She's the Ghost-san I saw, she is!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "12:139"
@@ -863,7 +863,7 @@
  {
   "id": "12108",
   "jp": "い、いくらやっても・・む、無\n駄なんだ、な・・・",
-  "en": "",
+  "en": "H-Hit me, all you like... It is, n-no use, it is...",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "12:141"
@@ -871,7 +871,7 @@
  {
   "id": "12109",
   "jp": "い、痛い・・",
-  "en": "",
+  "en": "O-Ow, it hurts...",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "12:142"
@@ -879,7 +879,7 @@
  {
   "id": "12110",
   "jp": "やった！",
-  "en": "",
+  "en": "Yes!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:142"
@@ -887,7 +887,7 @@
  {
   "id": "12111",
   "jp": "い、痛い・・けど、へ、平気な\nんだ、な",
-  "en": "",
+  "en": "I-It hurts... but, I am, f-fine, yes.",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "12:142"
@@ -895,7 +895,7 @@
  {
   "id": "12112",
   "jp": "うっそォ！何でェ！？",
-  "en": "",
+  "en": "No WAY! How come!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:142"
@@ -903,7 +903,7 @@
  {
   "id": "12113",
   "jp": "常命の者では、そいつに止めを\n刺すことはできない。早く逃げ\nろ",
-  "en": "",
+  "en": "No mortal can deal him the final blow. Run, quickly.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:142"
@@ -911,7 +911,7 @@
  {
   "id": "12114",
   "jp": "で、でも・・それじゃソーンさ\nんが・・",
-  "en": "",
+  "en": "B-But... what about you, Thorn-san...?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:142"
@@ -919,7 +919,7 @@
  {
   "id": "12115",
   "jp": "俺のことは気にしないでいい",
-  "en": "",
+  "en": "Do not concern yourselves with me.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:142"
@@ -927,7 +927,7 @@
  {
   "id": "12116",
   "jp": "ゲ、ゲゲッ！・・そん、な・・\nバカ、な・・・",
-  "en": "",
+  "en": "G-Geh!? ...N-No... C-Cannot, be...",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "12:143"
@@ -935,7 +935,7 @@
  {
   "id": "12117",
   "jp": "・・・何！？",
-  "en": "",
+  "en": "...What!?",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:143"
@@ -943,7 +943,7 @@
  {
   "id": "12118",
   "jp": "ゲ、ゲゲッ！・・しまっ、た・・・",
-  "en": "",
+  "en": "G-Geh!? ...B-Blast, it...",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "12:144"
@@ -951,7 +951,7 @@
  {
   "id": "12119",
   "jp": "愚かな・・・",
-  "en": "",
+  "en": "Fool...",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:144"
@@ -959,7 +959,7 @@
  {
   "id": "12120",
   "jp": "ゲッゲッ・・・で、でも・・・\n『鍵』・・見つけ、た・・・",
-  "en": "",
+  "en": "Geh heh... B-But... the \"Key\"... I f-found, it...",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "12:145"
@@ -967,7 +967,7 @@
  {
   "id": "12121",
   "jp": "『鍵』？",
-  "en": "",
+  "en": "The \"Key\"?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:145"
@@ -975,7 +975,7 @@
  {
   "id": "12122",
   "jp": "せせ、戦略的撤退・・・なんだ\nな",
-  "en": "",
+  "en": "S-S-Strategic, withdrawal... it is.",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "12:145"
@@ -983,7 +983,7 @@
  {
   "id": "12123",
   "jp": "ソーンさん、大丈夫？",
-  "en": "",
+  "en": "Thorn-san, are you okay?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "12:146"
@@ -991,7 +991,7 @@
  {
   "id": "12124",
   "jp": "俺のことは気にするなと言った\nはずだ",
-  "en": "",
+  "en": "I believe I told you not to concern yourselves with me.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:146"
@@ -999,7 +999,7 @@
  {
   "id": "12125",
   "jp": "おい！助けてやったのに、そん\nな言い方はねぇだろ！？",
-  "en": "",
+  "en": "Hey! We just saved your hide! Ya got no call to talk like that!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "12:146"
@@ -1007,7 +1007,7 @@
  {
   "id": "12126",
   "jp": "誰も助けてくれなどと頼んだ覚\nえはない",
-  "en": "",
+  "en": "I do not recall asking anyone to save me.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:146"
@@ -1015,7 +1015,7 @@
  {
   "id": "12127",
   "jp": "・・・最低にヤな性格",
-  "en": "",
+  "en": "...What a rotten damn attitude.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "12:146"
@@ -1023,7 +1023,7 @@
  {
   "id": "12128",
   "jp": "・・・・こんな私を、未だ見守\nり続けてくれているのか・・・",
-  "en": "",
+  "en": "...You still watch over me. Even a man like me...",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:146"
@@ -1031,7 +1031,7 @@
  {
   "id": "12129",
   "jp": "では、やはり彼がそうなのか？\nお前は、私にそう言いたいのだ\nな？",
-  "en": "",
+  "en": "Then he is the one, after all? That is what you are trying to tell me, is it not?",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:146"
@@ -1039,7 +1039,7 @@
  {
   "id": "12130",
   "jp": "バイパー・・・",
-  "en": "",
+  "en": "Viper...",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "12:146"

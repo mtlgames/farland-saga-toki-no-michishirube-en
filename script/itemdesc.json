@@ -2,1069 +2,1069 @@
  {
   "id": "itemdesc:0",
   "jp": "どこでも生えている一般的な薬草。\n体力を２０回復する。",
-  "en": "",
+  "en": "A common herb that grows just about anywhere. Restores 20 HP.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:1",
   "jp": "体内の毒を中和する作用がある。\n苦くてあまつさえ臭い。",
-  "en": "",
+  "en": "Neutralizes poison in the body. It's bitter and, to top it off, it stinks.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:2",
   "jp": "薬草のエキスを集めたものらしいのだが、\n妖精から手に入ることが多いので、\nこう呼ばれている。\n体力が４０、魔力が１０回復する。",
-  "en": "",
+  "en": "Supposedly just a collection of herb extracts, but it's called this because it so often comes from fairies. Restores 40 HP and 10 MP.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:3",
   "jp": "ポリポリとしていて、栄養がある。\n酒のつまみに最適。\n体力が６０回復する。",
-  "en": "",
+  "en": "Crunchy and nutritious. The perfect snack to go with a drink. Restores 60 HP.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:4",
   "jp": "薬草のエキスをさらに凝縮したもの。\n体力が１００回復する。",
-  "en": "",
+  "en": "Herb extract, concentrated even further. Restores 100 HP.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:5",
   "jp": "これを使うと、気絶以外のすべての状態が\n回復する。",
-  "en": "",
+  "en": "Cures every condition except being knocked out.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:6",
   "jp": "主成分はアンモニア。眠っている人や、\n気絶している人を一撃でたたき起こす。",
-  "en": "",
+  "en": "The main ingredient is ammonia. One whiff jolts the sleeping or the knocked out right off the floor.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:7",
   "jp": "北のさむ〜い土地で作られているお酒。\n力つきた人、凍った人に有効。ウオツカ\nと書いてウオッカと読む。\n体力を１００と魔力を少し回復させる。",
-  "en": "",
+  "en": "Liquor from the freeeezing lands of the north. Works on the fallen and the frozen. It's spelled \"vodka,\" but the locals say \"wodka.\" Restores 100 HP and a little MP.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:8",
   "jp": "麦から造られるお酒。\n力つきた人を気がつかせる他に、\n凍った人を溶かす力もある。\n体力を完全に、魔力を少し回復させる。",
-  "en": "",
+  "en": "Liquor made from barley. Besides bringing the fallen around, it can thaw the frozen. Restores all HP and a little MP.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:9",
   "jp": "一般的な剣で、初心者に最適。\n威力もそれなり。",
-  "en": "",
+  "en": "An ordinary sword, ideal for beginners. Its power is so-so.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:10",
   "jp": "幅広の剣。\nロングソードよりちょっと強い。",
-  "en": "",
+  "en": "A sword with a wide blade. A little stronger than the Long Sword.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:11",
   "jp": "片手でも両手でも使える剣。\n威力は高い。",
-  "en": "",
+  "en": "A sword you can wield with one hand or two. Its power is high.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:12",
   "jp": "大型の剣で、切れ味も鋭い。\n威力はかなりのもの。",
-  "en": "",
+  "en": "A large sword with a keen edge. Its power is considerable.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:13",
   "jp": "波形の刃を持つ大型の剣\n幾重にも傷をつけたような裂傷を与える\nとても凶悪な剣。",
-  "en": "",
+  "en": "A large sword with a wavy blade. A truly vicious weapon: every cut tears as if it had been slashed over and over.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:14",
   "jp": "とっても大きな剣。\n非常に重くて敏捷度が下がってしまうが、\n威力は絶大。",
-  "en": "",
+  "en": "A really big sword. It's so heavy that it lowers your agility, but its power is tremendous.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:15",
   "jp": "氷の魔法がかけられた剣。\n刀身はひんやりとして気持ちがいい。\n火の属性の魔物に対して威力を発揮する。",
-  "en": "",
+  "en": "A sword enchanted with ice magic. The blade is nice and cool to the touch. Powerful against fire monsters.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:16",
   "jp": "炎の魔法がかけられた剣。\n刀身はかなり熱いので取り扱いには注意。\n水の属性の魔物に対して威力を発揮する。",
-  "en": "",
+  "en": "A sword enchanted with fire magic. The blade is quite hot, so handle with care. Powerful against water monsters.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:17",
   "jp": "風の魔法がかけられた剣。\n刀身に触れるとバチッっとくるので注意。\n土の属性の魔物に対して威力を発揮する。",
-  "en": "",
+  "en": "A sword enchanted with wind magic. Touch the blade and it goes *zap!*, so be careful. Powerful against earth monsters.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:18",
   "jp": "文字どうり神を倒す為だけに作られた剣\n最強の破壊力を持つ。",
-  "en": "",
+  "en": "A sword made, quite literally, for the sole purpose of slaying gods. Nothing is more destructive.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:19",
   "jp": "腕に巻くバンド。\n気休め程度の威力しかない。",
-  "en": "",
+  "en": "A band you wrap around your arm. Its power is little more than a comfort.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:20",
   "jp": "パンチの威力を高めるナックル。\nこれで殴られると、ちょっと痛い。",
-  "en": "",
+  "en": "Knuckles that put more power in your punch. Getting hit with these hurts a bit.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:21",
   "jp": "虎の爪といわれる鉄製のカギ爪。\nこれでひっかかれると少し痛い。",
-  "en": "",
+  "en": "Iron claws known as the Tiger's Claws. Getting raked with these hurts a little.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:22",
   "jp": "ナックルの強化版。\nこれで殴られると、けっこう痛い。",
-  "en": "",
+  "en": "An improved set of knuckles. Getting hit with these hurts quite a lot.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:23",
   "jp": "銀狼の牙といわれる銀製のカギ爪。\nこれでひっかかれると非常に痛い。",
-  "en": "",
+  "en": "Silver claws known as the Fangs of the Silver Wolf. Getting raked with these hurts terribly.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:24",
   "jp": "龍の爪といわれる金属製のカギ爪。\nこれでひっかかれると強烈に痛い。",
-  "en": "",
+  "en": "Metal claws known as the Dragon's Claws. Getting raked with these hurts like nobody's business.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:25",
   "jp": "武闘家の理想、明鏡止水の心を使用者に\n与え、秘めたる力をひき出すという。",
-  "en": "",
+  "en": "Said to grant its user a mind like still water, the ideal of every martial artist, and draw out their hidden power.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:26",
   "jp": "大地の魔力が宿るグローブ。\nこれで殴られると、かなり痛い。",
-  "en": "",
+  "en": "Gloves imbued with the magic of the earth. Getting hit with these hurts a whole lot.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:27",
   "jp": "風の魔力が宿るグローブ。\n殴られるとしばらくしびれて痛い。",
-  "en": "",
+  "en": "Gloves imbued with the magic of the wind. Getting hit leaves you numb and aching for a while.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:28",
   "jp": "闇の魔人が造り出したといわれる手袋。\n殴られると痛さのあまり、声もでない。",
-  "en": "",
+  "en": "Gloves said to have been made by a demon of darkness. Getting hit hurts so much, you can't even scream.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:29",
   "jp": "魔法を少し覚えた程度の者が持つ杖。",
-  "en": "",
+  "en": "A staff carried by those who have learned a little magic.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:30",
   "jp": "ある程度の魔法が使える者が持つ杖。",
-  "en": "",
+  "en": "A staff carried by those who can use a fair amount of magic.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:31",
   "jp": "炎術士が好んで持つ杖。",
-  "en": "",
+  "en": "A staff favored by pyromancers.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:32",
   "jp": "錬金術師が好んで持つ杖。",
-  "en": "",
+  "en": "A staff favored by alchemists.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:33",
   "jp": "熟練した炎術士が好んで持つ杖。\nまさにカリンのためだけに作られた様な杖。",
-  "en": "",
+  "en": "A staff favored by expert pyromancers. You'd think it had been made just for Karin.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:34",
   "jp": "偉大なる賢者が持つ杖。",
-  "en": "",
+  "en": "A staff carried by great sages.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:35",
   "jp": "炎の魔力が宿った杖。",
-  "en": "",
+  "en": "A staff imbued with the magic of fire.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:36",
   "jp": "古の大魔法使いが作った業火の炎を\n宿した杖。",
-  "en": "",
+  "en": "A staff that holds hellfire conjured by an archmage of ancient times.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:37",
   "jp": "鉄の鎖で出来た鞭。",
-  "en": "",
+  "en": "A whip made of iron chain.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:38",
   "jp": "かじ屋が仕事で使う道具。\n戦闘にはあまり向かない。",
-  "en": "",
+  "en": "A tool blacksmiths use on the job. Not really suited to combat.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:39",
   "jp": "集団戦闘用のすごく長い槍。\n個人で使うのにはあまり向かない。",
-  "en": "",
+  "en": "An awfully long spear made for fighting in formation. Not really suited to use by one person.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:40",
   "jp": "単純な先端がついている軽い槍。\n威力はいまひとつ。",
-  "en": "",
+  "en": "A light spear with a simple tip. Its power leaves something to be desired.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:41",
   "jp": "古くから使われている三又槍。\n長い柄の先に槍状の刃が３本ついている。",
-  "en": "",
+  "en": "A three-pronged spear in use since ancient times. Three spearheads sit at the end of its long shaft.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:42",
   "jp": "戦闘用の巨大なフォーク。\n三本の刃をもつ槍の一種。",
-  "en": "",
+  "en": "A gigantic fork made for battle. A type of spear with three blades.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:43",
   "jp": "長い柄の先に切っ先がある槍。",
-  "en": "",
+  "en": "A spear with a sword-like blade at the end of its long shaft.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:44",
   "jp": "実戦用の頑丈な槍。",
-  "en": "",
+  "en": "A sturdy spear built for real combat.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:45",
   "jp": "斧と長槍を組み合わせた武器。\n周囲の敵をなぎ払う攻撃が有効。",
-  "en": "",
+  "en": "A weapon that combines an axe with a long spear. Good for mowing down the enemies around you.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:46",
   "jp": "海神トリトーンの霊力が込められた槍。",
-  "en": "",
+  "en": "A spear filled with the spirit of the sea god Triton.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:47",
   "jp": "女神ヴァルキリアの霊力が込められた槍。",
-  "en": "",
+  "en": "A spear filled with the spirit of the goddess Valkyrie.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:48",
   "jp": "神々が使ったとされる偉大な槍。",
-  "en": "",
+  "en": "A mighty spear said to have been wielded by the gods.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:49",
   "jp": "よそ行き用の手袋。白くてとっても軽い。",
-  "en": "",
+  "en": "Gloves for your Sunday best. White and wonderfully light.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:50",
   "jp": "親指だけ分かれた二股の手袋。",
-  "en": "",
+  "en": "Two-pronged gloves, with only the thumb set apart from the other fingers.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:51",
   "jp": "手首まである手袋。\n羽毛が詰まっているのでとても丈夫。",
-  "en": "",
+  "en": "Gloves that reach the wrist. They're stuffed with down, so they're very tough.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:52",
   "jp": "晩餐会用の腕まである手袋。",
-  "en": "",
+  "en": "Gloves for dinner parties that reach up the arm.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:53",
   "jp": "最高級のシルクでできたレースのついた\n腕まである手袋。",
-  "en": "",
+  "en": "Gloves of the finest silk, trimmed with lace, that reach up the arm.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:54",
   "jp": "王侯、貴族用の特注品。",
-  "en": "",
+  "en": "Made to special order for royalty and nobles.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:55",
   "jp": "ミスリルを糸状にして縫い上げた手袋。",
-  "en": "",
+  "en": "Gloves sewn from mithril drawn out into thread.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:56",
   "jp": "鳥の羽を編み込んだコート。\n耐水性がよい。",
-  "en": "",
+  "en": "A coat woven with bird feathers. Nicely water-resistant.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:57",
   "jp": "魔法に対する抵抗が増す指輪。",
-  "en": "",
+  "en": "A ring that increases your resistance to magic.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:58",
   "jp": "青銅で出来た鎧。\n防御効果はそこそこ。",
-  "en": "",
+  "en": "Armor made of bronze. Offers modest protection.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:59",
   "jp": "木でできた子供用のおもちゃ。\n短い杖なので全然攻撃に向かない。",
-  "en": "",
+  "en": "A child's toy made of wood. The wand is so short, it's no good at all for attacking.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:60",
   "jp": "とっても素敵なステッキ。\nだが、威力は期待しないほうがいい。",
-  "en": "",
+  "en": "A cane so fancy, you'll take a fancy to it. Just don't expect it to be powerful.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:61",
   "jp": "グルグルな目が回りそうな模様が入った杖。",
-  "en": "",
+  "en": "A wand with a swirly pattern that makes your head spin.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:62",
   "jp": "かわいい妖精の絵の入った杖。",
-  "en": "",
+  "en": "A wand with a picture of a cute fairy on it.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:63",
   "jp": "相手を黙らせる魔法がかけられた護身用\nの杖。",
-  "en": "",
+  "en": "A wand for self-defense, enchanted with magic that shuts your opponent up.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:64",
   "jp": "鉄でできた黒光りした杖。\nこれで殴られると、かなり痛い。",
-  "en": "",
+  "en": "A wand of gleaming black iron. Getting hit with this hurts quite a lot.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:65",
   "jp": "毒々しい紫や緑の入った変な色の杖。",
-  "en": "",
+  "en": "A weirdly colored wand with streaks of poisonous purple and green.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:66",
   "jp": "いろんな人や物とお友達になる事が\nできる杖？",
-  "en": "",
+  "en": "A wand that lets you make friends with all kinds of people and things...?",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:67",
   "jp": "水晶でできたすごく透き通った空を飛ぶ夢を\n叶えてくれる杖。",
-  "en": "",
+  "en": "A wand of perfectly clear crystal that makes your dreams of flying through the sky come true.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:68",
   "jp": "金剛石が散りばめられたすごい杖。\n奇麗さもすごいが、攻撃の威力もすごい。",
-  "en": "",
+  "en": "An amazing wand studded with diamonds. It's amazingly beautiful, and its attack power is amazing too.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:69",
   "jp": "最も基本的な短剣。その扱いやすさから、\n護身用としてよく使われる。",
-  "en": "",
+  "en": "The most basic of short blades. It's so easy to handle that people often carry it for self-defense.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:70",
   "jp": "銀製の短剣。ほんの少しではあるが、\n闇の魔物に対する攻撃力が高い。",
-  "en": "",
+  "en": "A dagger made of silver. It has slightly higher attack power against monsters of darkness.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:71",
   "jp": "刀身が木の葉のような形をしている、\n接近戦用の小剣。",
-  "en": "",
+  "en": "A short sword for close combat with a blade shaped like a leaf.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:72",
   "jp": "刀身に毒が塗り込められた短剣。\n強力な毒なので取り扱いに注意。",
-  "en": "",
+  "en": "A dagger with poison smeared on its blade. The poison is strong, so handle with care.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:73",
   "jp": "眠りの魔法が込められたナイフ。\nこれで切られると高確率で眠ってしまう。",
-  "en": "",
+  "en": "A knife charged with sleep magic. Anyone cut by it is very likely to doze off.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:74",
   "jp": "柄に魔力封じ込まれたが石があるため、\n飛行する事ができる上威力も絶大。",
-  "en": "",
+  "en": "The stone in its hilt has magic sealed inside, so it lets you fly, and its power is tremendous to boot.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:75",
   "jp": "華麗な彫刻の彫り込まれた対になった２本の\nナイフ。切れ味抜群。",
-  "en": "",
+  "en": "A matched pair of knives with splendid engravings. Razor-sharp.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:76",
   "jp": "異国で作られ、鍛え抜かれた短刀。\nその見事なまでの鍛冶の技術により、\n光の魔力を宿したという。",
-  "en": "",
+  "en": "A short blade forged and tempered in a foreign land. The smith's craft was so superb, they say, that it came to hold the magic of light.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:77",
   "jp": "犠牲者の魂を破壊してしまうといわれる、\n恐ろしい闇の短剣。",
-  "en": "",
+  "en": "A dreadful dagger of darkness said to destroy the souls of its victims.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:78",
   "jp": "#予備",
-  "en": "",
+  "en": "#Spare",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:79",
   "jp": "綿を入れキルティングを施した布製の鎧。\n衝撃を和らげる程度の威力しかない。",
-  "en": "",
+  "en": "Quilted cloth armor stuffed with cotton. It can soften a blow, but not much more.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:80",
   "jp": "柔らかい革の鎧。\n軽量で、動きやすいのが特徴。",
-  "en": "",
+  "en": "Armor of soft leather. It's light and easy to move in.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:81",
   "jp": "オイルで煮込んで作られた硬い革の鎧。\n防御効果はそこそこ。",
-  "en": "",
+  "en": "Armor of hard leather, made by boiling it in oil. Offers modest protection.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:82",
   "jp": "レザーアーマーの表面に、金属製の輪が縫い\n付けられたもの。",
-  "en": "",
+  "en": "Leather armor with metal rings sewn onto the surface.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:83",
   "jp": "レザーアーマーの表面に、小さな鉄板が\n鱗状に縫い付けられたもの。",
-  "en": "",
+  "en": "Leather armor with small iron plates sewn onto the surface like scales.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:84",
   "jp": "鉄製の胸当て。最も単純な鎧の一つだが、\nかなりの効果を期待できる。",
-  "en": "",
+  "en": "An iron chest guard. It's one of the simplest types of armor, but you can expect it to do its job well.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:85",
   "jp": "レザーマーマーの表面に、金属の小片が\n縫い付けられたもの。",
-  "en": "",
+  "en": "Leather armor with strips of metal sewn onto the surface.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:86",
   "jp": "金属製の輪を、鎖状につなぎ合わせた鎧。\n動きやすく防御効果も高い。",
-  "en": "",
+  "en": "Armor made of metal rings linked together like chain. Easy to move in and highly protective.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:87",
   "jp": "全身を編み込まれた針金で覆う形の鎧。\nチェインメイルよりも多少動きづらい。",
-  "en": "",
+  "en": "Armor that covers the whole body in woven wire. A bit harder to move in than Chain Mail.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:88",
   "jp": "チェインメイルの上から、全身を金属の板で\n覆った甲冑。防御効果も重量も最高クラス。",
-  "en": "",
+  "en": "A suit of armor that covers the whole body with metal plates over Chain Mail. Top class in both protection and weight.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:89",
   "jp": "氷の魔法が込められたチェインメイル。\n水系の攻撃には強いのだが、火には弱い。",
-  "en": "",
+  "en": "Chain Mail charged with ice magic. It's strong against water attacks, but weak against fire.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:90",
   "jp": "ミスリル鉱で作られたチェインメイル。\n軽くて頑丈なうえ、対魔法効果も備える。",
-  "en": "",
+  "en": "Chain Mail made from mithril ore. It's light, sturdy and even protects against magic.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:91",
   "jp": "龍の鱗を用いたスケールアーマー。\n高い防御効果と対魔法効果を備える。",
-  "en": "",
+  "en": "Scale Armor made with real dragon scales. It offers high protection and guards against magic.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:92",
   "jp": "聖なる加護を受けたプレートメイル。\n大変高価ではあるが防御力は最高。",
-  "en": "",
+  "en": "Plate Mail under holy protection. Extremely expensive, but its defense is the very best.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:93",
   "jp": "神の力が宿った最強の鎧。",
-  "en": "",
+  "en": "The strongest armor of all, filled with the power of a god.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:94",
   "jp": "動きやすく体にぴったり。",
-  "en": "",
+  "en": "Easy to move in and a perfect fit.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:95",
   "jp": "隠密行動に優れた服。\n行動力がかなり上がる。",
-  "en": "",
+  "en": "An outfit that excels in sneaking around. Greatly raises your mobility.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:96",
   "jp": "影にひそんで獲物を狙うのに最適。",
-  "en": "",
+  "en": "Ideal for lurking in the shadows and stalking your prey.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:97",
   "jp": "絹でできたロープ",
-  "en": "",
+  "en": "A robe made of silk.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:98",
   "jp": "特殊な魔法繊維でできた最高級のローブ。\n対魔法効果に優れる。",
-  "en": "",
+  "en": "A robe of the highest quality made from special magic fibers. Excellent protection against magic.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:99",
   "jp": "軍事用に作られたコートで、主に下級兵士\nが使用する。",
-  "en": "",
+  "en": "A coat made for the military, worn mostly by low-ranking soldiers.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:100",
   "jp": "動きやすいように設計された闘技用の服。",
-  "en": "",
+  "en": "Fighting clothes designed for easy movement.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:101",
   "jp": "龍の刺繍が施された道着。\nほんの少し対魔法効果がある。",
-  "en": "",
+  "en": "A gi embroidered with a dragon. It offers a tiny bit of protection against magic.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:102",
   "jp": "風の魔神、ジンの力が宿った衣。\n身につけていると常に風を纏い、行動力が\n格段に跳ね上がる。",
-  "en": "",
+  "en": "A garment that holds the power of Djinn, the demon god of wind. Its wearer is always wrapped in wind, and their mobility jumps dramatically.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:103",
   "jp": "一流の闘士が着用する戦闘服。\n最高クラスの防御効果を誇る。",
-  "en": "",
+  "en": "Combat clothes worn by first-rate fighters. They boast top-class protection.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:104",
   "jp": "アリスお気に入りのかわいい服。\n値段は高いが冒険には最悪。",
-  "en": "",
+  "en": "A cute outfit and Alice's favorite. It's expensive, but it's the worst thing you could wear on an adventure.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:105",
   "jp": "貴族や比較的裕福な家の普段着。",
-  "en": "",
+  "en": "Everyday wear for nobles and fairly well-off families.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:106",
   "jp": "シルクの晩餐会用のドレス。",
-  "en": "",
+  "en": "A silk dress for dinner parties.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:107",
   "jp": "スリットの入った黄色の縁に赤色の服。",
-  "en": "",
+  "en": "A red dress with yellow trim and a slit up the side.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:108",
   "jp": "天使が地上に降りた時に忘れて行ったと\n言われている羽衣で、飛行する事ができる。",
-  "en": "",
+  "en": "A robe said to have been left behind by an angel who came down to earth. It lets you fly.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:109",
   "jp": "お子様用のかわいらしい服。\n効果は衝撃をほんの少しやわらげる程度。",
-  "en": "",
+  "en": "A cute little outfit for kids. It softens blows only the tiniest bit.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:110",
   "jp": "白色の毛糸で編んだチョッキ。",
-  "en": "",
+  "en": "A vest knitted from white wool.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:111",
   "jp": "下級の魔法使いが着用する法衣。\n防御効果は、ほとんど期待できない。",
-  "en": "",
+  "en": "Robes worn by low-ranking mages. You can expect next to no protection.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:112",
   "jp": "中級の魔術師が着る魔導衣。\n魔法が込められているため、普通の服より\n高い防御力が見込める。",
-  "en": "",
+  "en": "Magic garments worn by mid-ranking sorcerers. They're charged with magic, so you can expect better defense than ordinary clothes.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:113",
   "jp": "魔法に熟練した者が好んで使う服。\n風の魔力がちょっと込められている。",
-  "en": "",
+  "en": "Clothes favored by those skilled in magic. They're charged with a little wind magic.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:114",
   "jp": "炎の魔力が込められたローブ。",
-  "en": "",
+  "en": "A robe charged with the magic of fire.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:115",
   "jp": "高位の魔法を習得した魔導師が着る服。\n付与魔法が幾重にも重ねがけされた、\n高性能の魔導衣で、効果は最高クラス。",
-  "en": "",
+  "en": "Clothes worn by archmages who have mastered high-level magic. These fine garments carry layer upon layer of enchantments, and their effect is top class.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:116",
   "jp": "偉大な賢者が、作り出したといわれる服。\n服の中では最高の防御力を誇る。",
-  "en": "",
+  "en": "Clothes said to have been made by a great sage. No other clothes boast a higher defense.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:117",
   "jp": "はめると魔法に対する抵抗力が増す指輪。",
-  "en": "",
+  "en": "Slip on this ring and your resistance to magic goes up.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:118",
   "jp": "はめると防御力が増す魔法の指輪。",
-  "en": "",
+  "en": "Slip on this magic ring and your defense goes up.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:119",
   "jp": "火の魔法がかけられた指輪。",
-  "en": "",
+  "en": "A ring enchanted with fire magic.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:120",
   "jp": "水の魔法がかけられた指輪。",
-  "en": "",
+  "en": "A ring enchanted with water magic.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:121",
   "jp": "これを身につけたものは、文字通り疾風の\nごとき移動力を手に入れる。ちなみに、\n『しっぷう』ではなく『はやて』と読む。",
-  "en": "",
+  "en": "Whoever wears this gains the power to move, quite literally, like a gale. By the way, that's \"gale\" as in the wind, not \"Gail\" as in the girl next door.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:122",
   "jp": "土の魔法がかけられた指輪。",
-  "en": "",
+  "en": "A ring enchanted with earth magic.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:123",
   "jp": "闇の魔法がかけられた指輪。",
-  "en": "",
+  "en": "A ring enchanted with dark magic.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:124",
   "jp": "聖職者の祈りが込められた指輪。\n身に付けると相手を労わる気持ちが\n強くなるため、攻撃を手加減してしまう。",
-  "en": "",
+  "en": "A ring filled with a priest's prayers. It makes its wearer feel so much kinder toward others that they go easy on their attacks.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:125",
   "jp": "風の魔神、ジンが封じられた腕輪。身に\nつけると、体が軽くなり空を飛べるよう\nになる。",
-  "en": "",
+  "en": "A bracelet with Djinn, the demon god of wind, sealed inside. Wear it and your body becomes light enough to fly.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:126",
   "jp": "暗黒の魔法がかけられた指輪。",
-  "en": "",
+  "en": "A bracelet enchanted with dark magic.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:127",
   "jp": "炎の魔法がかけられた指輪。",
-  "en": "",
+  "en": "A bracelet enchanted with fire magic.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:128",
   "jp": "普通より速く動ける様になる不思議な腕輪。",
-  "en": "",
+  "en": "A mysterious bracelet that lets you move faster than normal.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:129",
   "jp": "#敵剣Ａ",
-  "en": "",
+  "en": "#Enemy Sword A",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:130",
   "jp": "#敵剣Ｂ",
-  "en": "",
+  "en": "#Enemy Sword B",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:131",
   "jp": "#敵剣Ｃ",
-  "en": "",
+  "en": "#Enemy Sword C",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:132",
   "jp": "#敵剣Ｄ",
-  "en": "",
+  "en": "#Enemy Sword D",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:133",
   "jp": "#敵剣Ｅ",
-  "en": "",
+  "en": "#Enemy Sword E",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:134",
   "jp": "#敵槍Ａ",
-  "en": "",
+  "en": "#Enemy Spear A",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:135",
   "jp": "#敵槍Ｂ",
-  "en": "",
+  "en": "#Enemy Spear B",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:136",
   "jp": "#敵槍Ｃ",
-  "en": "",
+  "en": "#Enemy Spear C",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:137",
   "jp": "#敵槍Ｄ",
-  "en": "",
+  "en": "#Enemy Spear D",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:138",
   "jp": "#敵槍Ｅ",
-  "en": "",
+  "en": "#Enemy Spear E",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:139",
   "jp": "#敵大剣Ａ",
-  "en": "",
+  "en": "#Enemy Great Sword A",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:140",
   "jp": "#敵大剣Ｂ",
-  "en": "",
+  "en": "#Enemy Great Sword B",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:141",
   "jp": "#敵大剣Ｃ",
-  "en": "",
+  "en": "#Enemy Great Sword C",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:142",
   "jp": "#敵大剣Ｄ",
-  "en": "",
+  "en": "#Enemy Great Sword D",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:143",
   "jp": "#敵大剣Ｅ",
-  "en": "",
+  "en": "#Enemy Great Sword E",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:144",
   "jp": "#毒の爪Ｃ",
-  "en": "",
+  "en": "#Poison Claw C",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:145",
   "jp": "#石化の爪",
-  "en": "",
+  "en": "#Petrifying Claw",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:146",
   "jp": "#毒の爪Ｄ",
-  "en": "",
+  "en": "#Poison Claw D",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:147",
   "jp": "#予備",
-  "en": "",
+  "en": "#Spare",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:148",
   "jp": "#予備",
-  "en": "",
+  "en": "#Spare",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:149",
   "jp": "#予備",
-  "en": "",
+  "en": "#Spare",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:150",
   "jp": "#予備",
-  "en": "",
+  "en": "#Spare",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:151",
   "jp": "#予備",
-  "en": "",
+  "en": "#Spare",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:152",
   "jp": "#予備",
-  "en": "",
+  "en": "#Spare",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:153",
   "jp": "#予備",
-  "en": "",
+  "en": "#Spare",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:154",
   "jp": "食べると体力が増加する魔法のキノコ。\nとっても美味しい。",
-  "en": "",
+  "en": "A magic mushroom that increases your HP when eaten. Absolutely delicious.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:155",
   "jp": "読むと魔力が増加する古の魔導書。\nとっても難しい。",
-  "en": "",
+  "en": "An ancient book of magic that increases your MP when read. Absolutely baffling.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:156",
   "jp": "腕力が増す貴重な実。\n奇妙な味がするらしい・・・。",
-  "en": "",
+  "en": "A rare fruit that raises your strength. They say it tastes peculiar...",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:157",
   "jp": "神々の加護により、防御力が増す\nありがたい石。",
-  "en": "",
+  "en": "A blessed stone that raises your defense by the grace of the gods.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:158",
   "jp": "読むと知識が増加する書物。\nでも、読んでると眠くなるので注意。",
-  "en": "",
+  "en": "A book that increases your knowledge when read. Careful, though: reading it makes you sleepy.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:159",
   "jp": "魔力に対する抵抗力が増す秘石。",
-  "en": "",
+  "en": "A mystic stone that increases your resistance to magic.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:160",
   "jp": "魔法のエキスを詰め込んだ回復剤。\n魔力が３０回復する。",
-  "en": "",
+  "en": "A restorative packed with extract of magic. Restores 30 MP.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:161",
   "jp": "食べると失われた魔力が蘇るという、\n魔界に咲く花。\n魔力が１００回復する。",
-  "en": "",
+  "en": "A flower that blooms in the demon realm. Eating it is said to revive lost magic. Restores 100 MP.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:162",
   "jp": "あらゆる状態を回復させ、体力と魔力が\n全快する聖なる薬。",
-  "en": "",
+  "en": "A holy medicine that cures every condition and fully restores HP and MP.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:163",
   "jp": "何かは何かである。それ以外の何物でも\nない。結局のところ、よくわからない。\nわからないから誰も使えない。",
-  "en": "",
+  "en": "Something is something. It is nothing other than that. In the end, nobody really knows what it is. And since nobody knows, nobody can use it.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:164",
   "jp": "火の魔力が宿る、ルビーのペンダント。",
-  "en": "",
+  "en": "A ruby pendant that holds the magic of fire.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:165",
   "jp": "水の魔力が宿る水晶のペンダント。",
-  "en": "",
+  "en": "A crystal pendant that holds the magic of water.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:166",
   "jp": "風の魔力が宿る水晶のペンダント。",
-  "en": "",
+  "en": "A crystal pendant that holds the magic of wind.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:167",
   "jp": "大地の魔力が宿る黄金のペンダント。",
-  "en": "",
+  "en": "A golden pendant that holds the magic of the earth.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:168",
   "jp": "光の祝福を受けた真珠のペンダント。",
-  "en": "",
+  "en": "A pearl pendant blessed by the light.",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:169",
   "jp": "#敵弓Ａ",
-  "en": "",
+  "en": "#Enemy Bow A",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:170",
   "jp": "#敵弓Ｂ",
-  "en": "",
+  "en": "#Enemy Bow B",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:171",
   "jp": "#敵弓Ｃ",
-  "en": "",
+  "en": "#Enemy Bow C",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:172",
   "jp": "#敵弓Ｄ",
-  "en": "",
+  "en": "#Enemy Bow D",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:173",
   "jp": "#敵弓Ｅ",
-  "en": "",
+  "en": "#Enemy Bow E",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:174",
   "jp": "#爪Ａ",
-  "en": "",
+  "en": "#Claw A",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:175",
   "jp": "#爪Ｂ",
-  "en": "",
+  "en": "#Claw B",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:176",
   "jp": "#毒の爪Ａ",
-  "en": "",
+  "en": "#Poison Claw A",
   "box": "itemdesc"
  },
  {
   "id": "itemdesc:177",
   "jp": "#毒の爪Ｂ",
-  "en": "",
+  "en": "#Poison Claw B",
   "box": "itemdesc"
  }
 ]

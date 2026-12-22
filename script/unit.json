@@ -2,391 +2,391 @@
  {
   "id": "unit:0",
   "jp": "魔法使い",
-  "en": "",
+  "en": "Mage",
   "box": "unitclass"
  },
  {
   "id": "unit:1",
   "jp": "剣士",
-  "en": "",
+  "en": "Swordsman",
   "box": "unitclass"
  },
  {
   "id": "unit:2",
   "jp": "ヒーラー",
-  "en": "",
+  "en": "Healer",
   "box": "unitclass"
  },
  {
   "id": "unit:3",
   "jp": "シャーマン",
-  "en": "",
+  "en": "Shaman",
   "box": "unitclass"
  },
  {
   "id": "unit:4",
   "jp": "セイレーン",
-  "en": "",
+  "en": "Siren",
   "box": "unitclass"
  },
  {
   "id": "unit:5",
   "jp": "盗賊",
-  "en": "",
+  "en": "Thief",
   "box": "unitclass"
  },
  {
   "id": "unit:6",
   "jp": "精霊使い",
-  "en": "",
+  "en": "Elementalist",
   "box": "unitclass"
  },
  {
   "id": "unit:7",
   "jp": "ＮＰＣ",
-  "en": "",
+  "en": "NPC",
   "box": "unit"
  },
  {
   "id": "unit:8",
   "jp": "宝箱",
-  "en": "",
+  "en": "Treasure Chest",
   "box": "unit"
  },
  {
   "id": "unit:9",
   "jp": "金",
-  "en": "",
+  "en": "Money",
   "box": "unit"
  },
  {
   "id": "unit:10",
   "jp": "ブルースライム",
-  "en": "",
+  "en": "Blue Slime",
   "box": "unit"
  },
  {
   "id": "unit:11",
   "jp": "グリーンスライム",
-  "en": "",
+  "en": "Green Slime",
   "box": "unit"
  },
  {
   "id": "unit:12",
   "jp": "アシッドスライム",
-  "en": "",
+  "en": "Acid Slime",
   "box": "unit"
  },
  {
   "id": "unit:13",
   "jp": "グレイウーズ",
-  "en": "",
+  "en": "Gray Ooze",
   "box": "unit"
  },
  {
   "id": "unit:14",
   "jp": "マッドジェリー",
-  "en": "",
+  "en": "Mad Jelly",
   "box": "unit"
  },
  {
   "id": "unit:15",
   "jp": "白猫",
-  "en": "",
+  "en": "White Cat",
   "box": "unit"
  },
  {
   "id": "unit:16",
   "jp": "黒猫",
-  "en": "",
+  "en": "Black Cat",
   "box": "unit"
  },
  {
   "id": "unit:17",
   "jp": "三毛猫",
-  "en": "",
+  "en": "Calico Cat",
   "box": "unit"
  },
  {
   "id": "unit:18",
   "jp": "コソドロ",
-  "en": "",
+  "en": "Sneak Thief",
   "box": "unit"
  },
  {
   "id": "unit:19",
   "jp": "ゴロツキ",
-  "en": "",
+  "en": "Thug",
   "box": "unit"
  },
  {
   "id": "unit:20",
   "jp": "虎猫",
-  "en": "",
+  "en": "Tabby Cat",
   "box": "unit"
  },
  {
   "id": "unit:21",
   "jp": "ヒドラ",
-  "en": "",
+  "en": "Hydra",
   "box": "unit"
  },
  {
   "id": "unit:22",
   "jp": "ハーピー",
-  "en": "",
+  "en": "Harpy",
   "box": "unit"
  },
  {
   "id": "unit:23",
   "jp": "ベヒモス",
-  "en": "",
+  "en": "Behemoth",
   "box": "unit"
  },
  {
   "id": "unit:24",
   "jp": "アーマゴーレム",
-  "en": "",
+  "en": "Armor Golem",
   "box": "unit"
  },
  {
   "id": "unit:25",
   "jp": "ロックゴーレム",
-  "en": "",
+  "en": "Rock Golem",
   "box": "unit"
  },
  {
   "id": "unit:26",
   "jp": "ストーンゴーレム",
-  "en": "",
+  "en": "Stone Golem",
   "box": "unit"
  },
  {
   "id": "unit:27",
   "jp": "ゴースト",
-  "en": "",
+  "en": "Ghost",
   "box": "unit"
  },
  {
   "id": "unit:28",
   "jp": "スペクター",
-  "en": "",
+  "en": "Specter",
   "box": "unit"
  },
  {
   "id": "unit:29",
   "jp": "フェアリー",
-  "en": "",
+  "en": "Fairy",
   "box": "unit"
  },
  {
   "id": "unit:30",
   "jp": "ピクシー",
-  "en": "",
+  "en": "Pixie",
   "box": "unit"
  },
  {
   "id": "unit:31",
   "jp": "ネクロマンサー",
-  "en": "",
+  "en": "Necromancer",
   "box": "unit"
  },
  {
   "id": "unit:32",
   "jp": "デスウォリアー",
-  "en": "",
+  "en": "Death Warrior",
   "box": "unit"
  },
  {
   "id": "unit:33",
   "jp": "グール",
-  "en": "",
+  "en": "Ghoul",
   "box": "unit"
  },
  {
   "id": "unit:36",
   "jp": "迷子の子供",
-  "en": "",
+  "en": "Lost Child",
   "box": "unit"
  },
  {
   "id": "unit:37",
   "jp": "かじ屋見習い",
-  "en": "",
+  "en": "Novice Smith",
   "box": "unitclass"
  },
  {
   "id": "unit:38",
   "jp": "囚人",
-  "en": "",
+  "en": "Prisoner",
   "box": "unit"
  },
  {
   "id": "unit:43",
   "jp": "インプ",
-  "en": "",
+  "en": "Imp",
   "box": "unit"
  },
  {
   "id": "unit:44",
   "jp": "グレムリン",
-  "en": "",
+  "en": "Gremlin",
   "box": "unit"
  },
  {
   "id": "unit:45",
   "jp": "囚人",
-  "en": "",
+  "en": "Prisoner",
   "box": "unit"
  },
  {
   "id": "unit:46",
   "jp": "デーモン",
-  "en": "",
+  "en": "Demon",
   "box": "unit"
  },
  {
   "id": "unit:47",
   "jp": "ハーピー",
-  "en": "",
+  "en": "Harpy",
   "box": "unit"
  },
  {
   "id": "unit:48",
   "jp": "レッドクラブ",
-  "en": "",
+  "en": "Red Crab",
   "box": "unit"
  },
  {
   "id": "unit:49",
   "jp": "ギルドマスター",
-  "en": "",
+  "en": "Guildmaster",
   "box": "unit"
  },
  {
   "id": "unit:50",
   "jp": "コカトリス",
-  "en": "",
+  "en": "Cockatrice",
   "box": "unit"
  },
  {
   "id": "unit:51",
   "jp": "ソーサラー",
-  "en": "",
+  "en": "Sorcerer",
   "box": "unit"
  },
  {
   "id": "unit:52",
   "jp": "アルケミスト",
-  "en": "",
+  "en": "Alchemist",
   "box": "unit"
  },
  {
   "id": "unit:53",
   "jp": "スプライト",
-  "en": "",
+  "en": "Sprite",
   "box": "unit"
  },
  {
   "id": "unit:55",
   "jp": "チンピラ",
-  "en": "",
+  "en": "Punk",
   "box": "unit"
  },
  {
   "id": "unit:56",
   "jp": "ウィザード",
-  "en": "",
+  "en": "Wizard",
   "box": "unit"
  },
  {
   "id": "unit:57",
   "jp": "ペイルクラブ",
-  "en": "",
+  "en": "Pale Crab",
   "box": "unit"
  },
  {
   "id": "unit:58",
   "jp": "ウォーロック",
-  "en": "",
+  "en": "Warlock",
   "box": "unit"
  },
  {
   "id": "unit:60",
   "jp": "デブ猫",
-  "en": "",
+  "en": "Fat Cat",
   "box": "unit"
  },
  {
   "id": "unit:61",
   "jp": "サッキュバス",
-  "en": "",
+  "en": "Succubus",
   "box": "unit"
  },
  {
   "id": "unit:62",
   "jp": "ストレンジャー",
-  "en": "",
+  "en": "Stranger",
   "box": "unitclass"
  },
  {
   "id": "unit:64",
   "jp": "ドッペルゲンガー",
-  "en": "",
+  "en": "Doppelganger",
   "box": "unit"
  },
  {
   "id": "unit:65",
   "jp": "アークデーモン",
-  "en": "",
+  "en": "Archdemon",
   "box": "unit"
  },
  {
   "id": "unit:66",
   "jp": "エンジェル",
-  "en": "",
+  "en": "Angel",
   "box": "unit"
  },
  {
   "id": "unit:67",
   "jp": "アークエンジェル",
-  "en": "",
+  "en": "Archangel",
   "box": "unit"
  },
  {
   "id": "unit:68",
   "jp": "堕天使",
-  "en": "",
+  "en": "Fallen Angel",
   "box": "unit"
  },
  {
   "id": "unit:69",
   "jp": "デモンロード",
-  "en": "",
+  "en": "Demon Lord",
   "box": "unit"
  },
  {
   "id": "unit:70",
   "jp": "パイレーツ",
-  "en": "",
+  "en": "Pirate",
   "box": "unit"
  },
  {
   "id": "unit:71",
   "jp": "バイキング",
-  "en": "",
+  "en": "Viking",
   "box": "unit"
  },
  {
   "id": "unit:72",
   "jp": "セラフ",
-  "en": "",
+  "en": "Seraph",
   "box": "unit"
  },
  {
   "id": "unit:73",
   "jp": "セラフ",
-  "en": "",
+  "en": "Seraph",
   "box": "unit"
  }
 ]

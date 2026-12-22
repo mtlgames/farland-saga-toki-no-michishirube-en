@@ -2,37 +2,37 @@
  {
   "id": "spelldesc:0",
   "jp": "#麻痺の爪",
-  "en": "",
+  "en": "#Paralyzing Claw",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:1",
   "jp": "敵を爆炎で包み込む。\nレベルが上がると効果範囲が広くなる。",
-  "en": "",
+  "en": "Engulfs the enemy in a fiery blast. The area grows as the level rises.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:2",
   "jp": "凍ってしまった味方を一人溶かす。\n刺身の解凍には向かない。",
-  "en": "",
+  "en": "Thaws out one frozen ally. Not recommended for defrosting sashimi.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:3",
   "jp": "味方一人の武器に炎をまとわせ攻撃力を\nアップする。重ねがけが可能だが、術者\nの能力に応じて上限があり、毎ターンに\n効果も減少していく。",
-  "en": "",
+  "en": "Wraps an ally's weapon in flames to raise its attack power. It can be stacked, but only up to a limit set by the caster's ability, and the effect fades each turn.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:4",
   "jp": "爆発を起こし、その衝撃波で周りの敵に\n大ダメージを与える。",
-  "en": "",
+  "en": "Sets off an explosion whose shock wave deals heavy damage to the enemies around you.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:5",
   "jp": "目も眩む閃光を発して敵の動きを止めて\nしまう。当たり外れアリ。",
-  "en": "",
+  "en": "Gives off a blinding flash that stops the enemy from moving. It's a bit hit-or-miss.",
   "box": "spelldesc"
  },
  {
@@ -56,37 +56,37 @@
  {
   "id": "spelldesc:9",
   "jp": "火の精霊界から、イフリートを召還し、\n広範囲の敵を燃やし尽くす。",
-  "en": "",
+  "en": "Summons Ifrit from the spirit world of fire to burn enemies to ash over a wide area.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:10",
   "jp": "血を浄化し、毒に侵された身体を癒す。\nレベルが上がると効果範囲も広くなる。",
-  "en": "",
+  "en": "Cleanses the blood and heals a poisoned body. The area grows as the level rises.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:11",
   "jp": "冷気を発生させて敵を凍らせる。\nレベルが上がると効果範囲が広くなる。",
-  "en": "",
+  "en": "Creates a chill that freezes enemies. The area grows as the level rises.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:12",
   "jp": "自分を中心に猛烈な吹雪を発生させる。\n周りにいる鈍い敵は、凍ってしまう。",
-  "en": "",
+  "en": "Whips up a fierce snowstorm around the caster. Any sluggish enemies nearby will freeze.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:13",
   "jp": "毒、マヒなどの状態から回復させる。\n石化や魅了などにも有効。\nレベルが上がると効果範囲も広くなる。",
-  "en": "",
+  "en": "Cures poison, numbness and other conditions. Works on petrification and charm, too. The area grows as the level rises.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:14",
   "jp": "人間の持てる瞬発力を一時的に高めて、\n目にも止まらぬ速さで連続技を相手に\n叩き込む。『死のダンス』と呼ばれる\nわけである。",
-  "en": "",
+  "en": "Boosts human reflexes to the limit for a moment to unleash a flurry of blows too fast for the eye to see. There's a reason they call it the \"Dance of Death.\"",
   "box": "spelldesc"
  },
  {
@@ -116,49 +116,49 @@
  {
   "id": "spelldesc:19",
   "jp": "氷の精霊界から、スノードラゴンを召還\nして大吹雪を巻き起こす。広範囲の敵を\n凍らせることができる。",
-  "en": "",
+  "en": "Summons the Snow Dragon from the spirit world of ice to stir up a great blizzard. Can freeze enemies over a wide area.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:20",
   "jp": "大気中の電気を集めて敵に叩きつける。\nレベルが上がると効果範囲が広くなる。",
-  "en": "",
+  "en": "Gathers electricity from the air and hurls it at the enemy. The area grows as the level rises.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:21",
   "jp": "味方一人を風で包み、敏捷さを上げる。\nこの呪文をかけられると、自分の体重が\n軽くなったように感じられるだろう。\n重ねがけ有効。",
-  "en": "",
+  "en": "Wraps one ally in wind to raise their agility. Those under this spell will feel as if they'd lost weight. Can be stacked.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:22",
   "jp": "優しい調べを奏でて、聞くものの体力を\n回復させる。指向性が強く、たった一人\nしか回復させることができない。",
-  "en": "",
+  "en": "Plays a gentle melody that restores the listener's HP. It's highly directional, so it can only heal one person.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:23",
   "jp": "敵一人の周りの空気の振動を止め、呪文\nを唱えられないようにしてしまう。\nただし、悪口を言われても気がつかない\nという欠点もある。",
-  "en": "",
+  "en": "Stops the air around one enemy from vibrating so they can't chant spells. The drawback is that they won't notice when you insult them, either.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:24",
   "jp": "懐かしいメロディで夢見心地にさせ、\n眠りの世界へと誘う。",
-  "en": "",
+  "en": "A nostalgic melody puts listeners in a dreamy mood and beckons them into the world of sleep.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:25",
   "jp": "これを聞いた者は、ハッスルしてもう\n一度行動できるようになる。\nこれでバトンを手にミニスカートなら\n完璧なのだが。",
-  "en": "",
+  "en": "Whoever hears this gets so pumped up, they can act one more time. All it needs is a baton and a miniskirt, and it would be perfect.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:26",
   "jp": "風の精霊界から、サンダードラゴンを\n呼び出して広範囲に雷撃の嵐を落とす。\nマヒ効果あり。",
-  "en": "",
+  "en": "Calls the Thunder Dragon from the spirit world of wind to rain a storm of lightning over a wide area. Can cause numbness.",
   "box": "spelldesc"
  },
  {
@@ -170,49 +170,49 @@
  {
   "id": "spelldesc:28",
   "jp": "大気の震えを止め、その場にいる全ての\n人々の呪文を無効にする。",
-  "en": "",
+  "en": "Stops the air from trembling and nullifies the spells of everyone present.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:29",
   "jp": "大気の分子を震わせ、激しい放電と共に\n物体の分子結合を破壊してしまう、恐ろ\nしい呪文。",
-  "en": "",
+  "en": "A terrifying spell that shakes the very molecules of the air, breaking down the molecular bonds of matter in a violent electric discharge.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:30",
   "jp": "大地から逆つららが天に向かって伸び、\n敵にダメージを与える。\nレベルが上がると効果範囲が広くなる。",
-  "en": "",
+  "en": "Inverted icicles of stone shoot up from the ground toward the sky and damage enemies. The area grows as the level rises.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:31",
   "jp": "ラッパを鳴らして号令をかける。抵抗に\n失敗すると、思わずみんなと同じ方向を\n向いてしまう。ちなみに、演奏している\nのは軍隊の起床ラッパ。",
-  "en": "",
+  "en": "Sounds a bugle and barks an order. Those who fail to resist will find themselves facing the same way as everyone else. The tune, by the way, is the army's reveille.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:32",
   "jp": "母なる大地の恵みで疲れた身体を癒す。\n大地母神は意外とケチらしくて、一度に\n一人しか癒してくれない。",
-  "en": "",
+  "en": "Heals a weary body with the bounty of Mother Earth. The earth goddess is surprisingly stingy, it seems, and will only heal one person at a time.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:33",
   "jp": "身体の回りに不可視のバリアを張って、\n武器による攻撃を軽減する。残念ながら\n魔法に対しては効果がない。\n重ねがけ有効。",
-  "en": "",
+  "en": "Puts up an invisible barrier around the body to soften weapon attacks. Sadly, it does nothing against magic. Can be stacked.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:34",
   "jp": "地中から有毒な物質を呼び出して敵一体にダ\nメージを与え、さらに高確立で毒状態にして\nしまう。このガスは非常に臭いため、味方も\n嫌がる。レベルが上がると効果範囲が広くなる。",
-  "en": "",
+  "en": "Calls up toxic matter from the ground to damage an enemy and very likely poison it. The gas smells so foul, even your allies hate it. The area grows as the level rises.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:35",
   "jp": "この呪文をかけられた者は、一定の時間\nだけフワフワと空中を歩くことができる。\n調子に乗っていると、突然効果が切れる\nのでご用心。",
-  "en": "",
+  "en": "Whoever this is cast on can walk around in midair, light as a feather, for a while. Don't get carried away, though: it can wear off without warning.",
   "box": "spelldesc"
  },
  {
@@ -236,19 +236,19 @@
  {
   "id": "spelldesc:39",
   "jp": "遥か上空に浮かんでいるという岩の塊を\n呼び寄せ、敵の頭上に叩きつける。",
-  "en": "",
+  "en": "Calls down a mass of rock said to float far up in the sky and slams it onto the enemy's head.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:40",
   "jp": "神聖なる力で味方の体力を回復させる。\nレベルが上がると効果範囲も広くなる。",
-  "en": "",
+  "en": "Restores allies' HP with holy power. The area grows as the level rises.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:41",
   "jp": "気絶している味方一人を目覚めさせる。\n術者の能力に比例して、回復する体力も\n大きくなっていくらしい。",
-  "en": "",
+  "en": "Wakes up one ally who's been knocked out. They say the more able the caster, the more HP it restores.",
   "box": "spelldesc"
  },
  {
@@ -266,13 +266,13 @@
  {
   "id": "spelldesc:44",
   "jp": "味方一人を魔法の盾で守る。この呪文を\nかけられた味方は、魔法抵抗力が大幅に\nアップする。重ねがけ有効だが武器攻撃\nには効果がない。",
-  "en": "",
+  "en": "Protects one ally with a shield of magic. Their magic resistance goes up sharply. Can be stacked, but does nothing against weapon attacks.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:45",
   "jp": "聖なる力で、毒、眠りなど味方の体力\n以外のあらゆる状態を回復させる。\nレベルが上がると効果範囲も広くなる。",
-  "en": "",
+  "en": "Uses holy power to cure an ally of poison, sleep and any other condition, though it won't restore HP. The area grows as the level rises.",
   "box": "spelldesc"
  },
  {
@@ -302,37 +302,37 @@
  {
   "id": "spelldesc:50",
   "jp": "石化ガスを発生させ、浴びた者を石像に\nしてしまう。石になった者は、レストア\nやリカバリーなどの魔法をかけてもらわ\nない限り、復活することはない。",
-  "en": "",
+  "en": "Creates a petrifying gas that turns whoever it touches into a statue. They'll stay stone until someone casts Restore, Recovery or the like on them.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:51",
   "jp": "相手に呪いをかけて、その行動の全てを\n止めてしまう。時間がたつと解ける。",
-  "en": "",
+  "en": "Curses the target and stops them from doing anything at all. It wears off with time.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:52",
   "jp": "敵一体に呪いをかけて操り人形にする。\nかけられた者は、術者に敵対する者に\n攻撃を加えるようになる。",
-  "en": "",
+  "en": "Curses one enemy and makes them a puppet. The victim will start attacking whoever opposes the caster.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:53",
   "jp": "太古の悪霊を呼び出して、広範囲の敵に\nダメージと、毒、マヒ、眠りなどの効果\nを与える。",
-  "en": "",
+  "en": "Calls up evil spirits from the ancient past to damage enemies over a wide area and inflict poison, numbness, sleep and more.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:54",
   "jp": "全身の気力を一気に高め、次のターンの\n攻撃で敵に壊滅的なダメージを与える。\n敵をタコ殴りにする気分爽快な技。",
-  "en": "",
+  "en": "Builds up all your fighting spirit at once to deal devastating damage with your next turn's attack. Beating an enemy to a pulp feels so good.",
   "box": "spelldesc"
  },
  {
   "id": "spelldesc:55",
   "jp": "目標から体力を吸い取り、自分のものに\nしてしまう。味方からもらうのもＯＫ。",
-  "en": "",
+  "en": "Sucks the HP out of a target and makes it your own. Helping yourself to an ally's is OK, too.",
   "box": "spelldesc"
  },
  {
@@ -380,7 +380,7 @@
  {
   "id": "spelldesc:63",
   "jp": "ほんの僅かな間だけ時を止め、その間に\n相手をメッタ切りにする。当然ながら、\nあとにはボロ雑巾だけが残されることに\nなる。",
-  "en": "",
+  "en": "Stops time for the briefest of moments, and in that moment cuts the target to ribbons. All that's left afterward, naturally, is a tattered old rag.",
   "box": "spelldesc"
  },
  {

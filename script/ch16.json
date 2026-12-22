@@ -2,7 +2,7 @@
  {
   "id": "16001",
   "jp": "あたいの親父は、ここで時を遡\nる方法を研究していた・・",
-  "en": "",
+  "en": "This is where my father was looking for a way to go back in time...",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "16:0"
@@ -10,7 +10,7 @@
  {
   "id": "16002",
   "jp": "この、『時の神殿』と呼ばれる\n遺跡で",
-  "en": "",
+  "en": "In this ruin they call the \"Temple of Time.\"",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "16:0"
@@ -18,7 +18,7 @@
  {
   "id": "16003",
   "jp": "なぜ、『時の神殿』と？",
-  "en": "",
+  "en": "Why's it called the \"Temple of Time\"?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "16:0"
@@ -26,7 +26,7 @@
  {
   "id": "16004",
   "jp": "わからない。ただ、人が生まれ\nるよりも遥か昔に作られたもの\nだって言ってた",
-  "en": "",
+  "en": "Don't know. He just said it was built way, way before there were any people.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "16:0"
@@ -34,7 +34,7 @@
  {
   "id": "16005",
   "jp": "神殿・・って言っても、変な台\n座以外に何もないんですね",
-  "en": "",
+  "en": "It is called a temple... but I'm afraid there is nothing here except a strange pedestal.",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "16:0"
@@ -42,7 +42,7 @@
  {
   "id": "16006",
   "jp": "親父の研究によると、ここはた\nだの扉で、",
-  "en": "",
+  "en": "Going by my father's research, this place is only a door,",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "16:0"
@@ -50,7 +50,7 @@
  {
   "id": "16007",
   "jp": "他の場所にある本当の神殿に続\nいているんだとさ…",
-  "en": "",
+  "en": "and it leads to the real temple, somewhere else...",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "16:0"
@@ -58,7 +58,7 @@
  {
   "id": "16008",
   "jp": "時を渡る資格のない者が神殿に\n入ってこないように",
-  "en": "",
+  "en": "That way, nobody without the right to cross time can get into the temple.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "16:0"
@@ -66,7 +66,7 @@
  {
   "id": "16009",
   "jp": "私たちに、その資格はあるのか\nしらね？でも、私たちは間違い\nなく、時を越えて来たわ",
-  "en": "",
+  "en": "Do we have that right, I wonder? But there's no doubt that we did cross time to get here.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "16:0"
@@ -74,7 +74,7 @@
  {
   "id": "16010",
   "jp": "なんだろう？・・凄く嫌な予感\nがする。でも・・何か懐かしい\n・・・",
-  "en": "",
+  "en": "What is this...? I have a really bad feeling. But... somehow, it feels familiar...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "16:0"
@@ -82,7 +82,7 @@
  {
   "id": "16011",
   "jp": "こ・・これは！？",
-  "en": "",
+  "en": "W-What is this!?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "16:0"
@@ -90,7 +90,7 @@
  {
   "id": "16012",
   "jp": "いったい、何が起こったの！？",
-  "en": "",
+  "en": "What the heck just happened!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "16:0"
@@ -98,7 +98,7 @@
  {
   "id": "16013",
   "jp": "まさか・・・扉が開いたのか？",
-  "en": "",
+  "en": "No way... Did the door open?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "16:0"
@@ -115,7 +115,7 @@
  {
   "id": "16015",
   "jp": "アルーッ！",
-  "en": "",
+  "en": "AAAL!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "16:0"
@@ -132,7 +132,7 @@
  {
   "id": "16017",
   "jp": "仕方ないわね。私たちも行きま\nしょ",
-  "en": "",
+  "en": "Well, we don't have much choice. Let's go after him.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "16:0"
@@ -140,7 +140,7 @@
  {
   "id": "16018",
   "jp": "アル？",
-  "en": "",
+  "en": "Al?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "16:0"
@@ -148,7 +148,7 @@
  {
   "id": "16019",
   "jp": "ここは、時と空間の狭間・・・\nすべての時間と場所へと繋がる\nところ",
-  "en": "",
+  "en": "This is the rift between time and space... the place that leads to every time and every place.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "16:0"
@@ -165,7 +165,7 @@
  {
   "id": "16021",
   "jp": "どうして、アル君がそんなこと\nを知っているの？あなたは・・\nいったい？",
-  "en": "",
+  "en": "How do you know such a thing, Al-kun? Just... who are you?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "16:0"
@@ -173,7 +173,7 @@
  {
   "id": "16022",
   "jp": "わかりません・・・思い出せな\nいんです。",
-  "en": "",
+  "en": "I don't know... I can't remember.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "16:0"
@@ -181,7 +181,7 @@
  {
   "id": "16023",
   "jp": "ただ、わかっているのは、僕が\nなぜだか、ここを知っていると\nいう事・・・",
-  "en": "",
+  "en": "All I know is that, for some reason, I know this place...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "16:0"
@@ -189,7 +189,7 @@
  {
   "id": "16024",
   "jp": "アル・・やっぱり、あたいが昔\n見たのはアルだったのか？アル\nが、あたいの親父を・・・？",
-  "en": "",
+  "en": "Al... So it was you I saw, back then? Was it you who... my father...?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "16:0"
@@ -197,7 +197,7 @@
  {
   "id": "16025",
   "jp": "えっ？えっ？な、何のことです\nか？",
-  "en": "",
+  "en": "Huh? Huh? W-What do you mean?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "16:0"
@@ -205,7 +205,7 @@
  {
   "id": "16026",
   "jp": "じゃ、じゃあ、もとの時代へ帰\nる方法も知っているんですか？",
-  "en": "",
+  "en": "Th-Then, you know the way back to our own time, too? Do you, do you?",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "16:0"
@@ -213,7 +213,7 @@
  {
   "id": "16027",
   "jp": "ええ・・恐らく、みんなでもと\nの時代へ帰りたいと願えば、帰\nれると思います。",
-  "en": "",
+  "en": "Yes... I believe that if we all wish to return to our own time, we can.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "16:0"
@@ -221,7 +221,7 @@
  {
   "id": "16028",
   "jp": "今ならまだ間に合うはずです",
-  "en": "",
+  "en": "If we do it now, there should still be time.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "16:0"
@@ -229,7 +229,7 @@
  {
   "id": "16029",
   "jp": "今なら？",
-  "en": "",
+  "en": "If we do it now?",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "16:0"
@@ -246,7 +246,7 @@
  {
   "id": "16031",
   "jp": "カリン？",
-  "en": "",
+  "en": "Karin?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "16:0"
@@ -254,7 +254,7 @@
  {
   "id": "16032",
   "jp": "アル・・ここからは、もっと過\n去へ戻ることもできるの？",
-  "en": "",
+  "en": "Al... From here, could we go even further back into the past?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "16:0"
@@ -262,7 +262,7 @@
  {
   "id": "16033",
   "jp": "えっ、ええっ！？・・・そ、そ\nりゃあ、可能だと・・・思うけ\nど",
-  "en": "",
+  "en": "Huh? Whaaat!? ...W-Well, I think... it's possible, but...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "16:0"
@@ -270,7 +270,7 @@
  {
   "id": "16034",
   "jp": "ゴメン・・・みんな、一足先に\n帰っていてくれる？",
-  "en": "",
+  "en": "Sorry... Could you guys go on home ahead of me?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "16:0"
@@ -278,7 +278,7 @@
  {
   "id": "16035",
   "jp": "カッ、カリン！いきなり何を言\nい出すんだよ！？",
-  "en": "",
+  "en": "K-Karin! What are you saying, all of a sudden!?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "16:0"
@@ -286,7 +286,7 @@
  {
   "id": "16036",
   "jp": "ボク・・・・過去に戻ったとわ\nかったときから考えていたの。",
-  "en": "",
+  "en": "I've... been thinking about it ever since I found out we were in the past.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "16:0"
@@ -294,7 +294,7 @@
  {
   "id": "16037",
   "jp": "あと１年・・ううん、あと３ヶ\n月、過去に戻ることができれば、",
-  "en": "",
+  "en": "One more year... No, if I can go back just three more months...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "16:0"
@@ -302,7 +302,7 @@
  {
   "id": "16038",
   "jp": "パパとママの命を助けることが\nできるんじゃないかって・・",
-  "en": "",
+  "en": "maybe I can save Papa's and Mama's lives...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "16:0"
@@ -310,7 +310,7 @@
  {
   "id": "16039",
   "jp": "カリン、まさか過去を変えよう\nと言うの？だめだよ！そんなこ\nとをしたら・・・",
-  "en": "",
+  "en": "Karin, you don't mean to change the past, do you? You can't! If you do that...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "16:0"
@@ -318,7 +318,7 @@
  {
   "id": "16040",
   "jp": "ボクはもう決めたの。戦争が始\nまる前のエントリヒに戻って、",
-  "en": "",
+  "en": "I've already decided. I'm going back to Entrich, before the war starts,",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "16:0"
@@ -326,7 +326,7 @@
  {
   "id": "16041",
   "jp": "すぐに島から出るようにパパと\nママに言うんだ…そうすれば、\nパパとママも殺されずに・・",
-  "en": "",
+  "en": "and I'll tell Papa and Mama to get off the island right away... Then they won't be killed...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "16:0"
@@ -334,7 +334,7 @@
  {
   "id": "16042",
   "jp": "カリン！過去は変えられないん\nだ。もし、過去を変えようとす\nる者がいたら・・・",
-  "en": "",
+  "en": "Karin! The past can't be changed. If anyone ever tries to change it...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "16:0"
@@ -342,7 +342,7 @@
  {
   "id": "16043",
   "jp": "アル・・・まさか！？",
-  "en": "",
+  "en": "Al... You don't mean...!?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "16:0"
@@ -350,7 +350,7 @@
  {
   "id": "16044",
   "jp": "二人とも・・何を言ってるの？\nいったい、何をそんなに恐れて\nいるの？",
-  "en": "",
+  "en": "You two... what are you talking about? What in the world are you so afraid of?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "16:0"
@@ -358,7 +358,7 @@
  {
   "id": "16045",
   "jp": "カリン！やめて！でないと、奴\nが・・・",
-  "en": "",
+  "en": "Karin! Stop! If you don't, he'll...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "16:0"
@@ -366,7 +366,7 @@
  {
   "id": "16046",
   "jp": "ボクは、パパとママを助ける\nの！",
-  "en": "",
+  "en": "I'm going to save Papa and Mama!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "16:0"
@@ -374,7 +374,7 @@
  {
   "id": "16047",
   "jp": "う・・あぁ・・・",
-  "en": "",
+  "en": "Ngh... Aah...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "16:0"
@@ -391,7 +391,7 @@
  {
   "id": "16049",
   "jp": "我は、時の守護天使アルヴィー\nス。全ての時と空間を監視する\n者・・・",
-  "en": "",
+  "en": "I am Alvis, guardian angel of time. I am he who watches over all time and space...",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "16:0"
@@ -399,7 +399,7 @@
  {
   "id": "16050",
   "jp": "こいつだ・・こいつが、あたい\nの親父を殺したんだ！",
-  "en": "",
+  "en": "It's him... He's the one who killed my father!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "16:0"
@@ -407,7 +407,7 @@
  {
   "id": "16051",
   "jp": "時を侵す者どもよ・・・・死を\n以て罪を償うがよい",
-  "en": "",
+  "en": "You who trespass upon time... With death shall you atone for your sin.",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "16:0"
@@ -415,7 +415,7 @@
  {
   "id": "16052",
   "jp": "違うんです！僕たちは、未来か\nらここに飛ばされて・・・！",
-  "en": "",
+  "en": "No, it's not like that! We were thrown here from the future...!",
   "box": "dialogue",
   "speaker": "アル",
   "event": "16:0"
@@ -423,7 +423,7 @@
  {
   "id": "16053",
   "jp": "それはあり得ぬ・・・定命の者\nに、時を越える力はない",
-  "en": "",
+  "en": "That cannot be... Mortals possess no power to cross time.",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "16:0"
@@ -431,7 +431,7 @@
  {
   "id": "16054",
   "jp": "無駄だ。人間風情に、私は倒せ\nぬ・・・",
-  "en": "",
+  "en": "Futile. Never shall mere humans strike me down...",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "16:174"
@@ -439,7 +439,7 @@
  {
   "id": "16055",
   "jp": "何だと？・・バカな・・お前・\n・は・・",
-  "en": "",
+  "en": "What is this...? Impossible... You... are...",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "16:143"
@@ -447,7 +447,7 @@
  {
   "id": "16056",
   "jp": "・・・やっつけた？",
-  "en": "",
+  "en": "...Did we beat him?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "16:43"
@@ -455,7 +455,7 @@
  {
   "id": "16057",
   "jp": "の、よう・・ね",
-  "en": "",
+  "en": "So it... would seem...",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "16:43"
@@ -463,7 +463,7 @@
  {
   "id": "16058",
   "jp": "親父・・・仇はとったぜ",
-  "en": "",
+  "en": "Father... I got him for you.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "16:43"
@@ -471,7 +471,7 @@
  {
   "id": "16059",
   "jp": "お前たち、いったい何者だ？…",
-  "en": "",
+  "en": "What manner of beings are you...?",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "16:43"
@@ -479,7 +479,7 @@
  {
   "id": "16060",
   "jp": "人の身でありながら、この私を\n・・時の支配者たる、守護天使\nアルヴィースを倒すとは・・・",
-  "en": "",
+  "en": "That you, in human flesh, should defeat me... Alvis, guardian angel and ruler of time...",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "16:43"
@@ -487,7 +487,7 @@
  {
   "id": "16061",
   "jp": "だが、私は汝らを決して見逃し\nはせぬ…",
-  "en": "",
+  "en": "Yet you who trespass shall not escape me. Never...",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "16:43"
@@ -495,7 +495,7 @@
  {
   "id": "16062",
   "jp": "私が甦りし時は、すなわち、汝\nらの最期の時なり・・・",
-  "en": "",
+  "en": "The hour of my rebirth shall be the hour of your end...",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "16:43"
@@ -503,7 +503,7 @@
  {
   "id": "16063",
   "jp": "それまで、私はしばしの眠りに\nつこう・・・行け、汝らの来た\nところに戻るが良い・・・",
-  "en": "",
+  "en": "Until then, I shall sleep a while... Go. Return to the place whence you came...",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "16:43"
@@ -511,7 +511,7 @@
  {
   "id": "16064",
   "jp": "こっ、今度は何！？",
-  "en": "",
+  "en": "N-Now what!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "16:43"
@@ -519,7 +519,7 @@
  {
   "id": "16065",
   "jp": "ま、また・・・この感じは！？",
-  "en": "",
+  "en": "Th-This feeling... Not again!?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "16:43"
@@ -527,7 +527,7 @@
  {
   "id": "16066",
   "jp": "ボクらは、アトラクタの街に近\nい平原で倒れているところを救\n出された",
-  "en": "",
+  "en": "We were found lying on the plains near the city of Atracta, and rescued.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:0"
@@ -535,7 +535,7 @@
  {
   "id": "16067",
   "jp": "『今はいつ？』と尋ねるボクに\nＴ．Ｔ．おじさんは、笑って",
-  "en": "",
+  "en": "\"When is it now?\" I asked. Uncle T.T. smiled",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:0"
@@ -543,7 +543,7 @@
  {
   "id": "16068",
   "jp": "『君たちが海の上で消えてから\n２日目だよ』と教えてくれた。",
-  "en": "",
+  "en": "and told me, \"It's been two days since you all vanished at sea.\"",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:0"
@@ -551,7 +551,7 @@
  {
   "id": "16069",
   "jp": "ボクたちは、帰ってきたんだ・\n・・",
-  "en": "",
+  "en": "We had come home...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:0"
@@ -559,7 +559,7 @@
  {
   "id": "16070",
   "jp": "でも、何もかも元通りにはなら\nなかった。",
-  "en": "",
+  "en": "But not everything went back to the way it was.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:0"
@@ -567,7 +567,7 @@
  {
   "id": "16071",
   "jp": "マクドガルさんは、度重なる\nデュマの襲撃で財産のほとんど\nを失っていた。",
-  "en": "",
+  "en": "McDougal-san had lost almost his whole fortune in Duma's raids, one after another.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:0"
@@ -575,7 +575,7 @@
  {
   "id": "16072",
   "jp": "サーラは、自分の父親を殺した\nのがアル…天使アルヴィースで\nあることを知ってしまって、",
-  "en": "",
+  "en": "Sarah had learned that the one who killed her father was Al... was the angel Alvis.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:0"
@@ -583,7 +583,7 @@
  {
   "id": "16073",
   "jp": "ショックのあまり部屋に閉じこ\nもってしまった",
-  "en": "",
+  "en": "The shock was too much for her, and she shut herself up in her room.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:0"
@@ -591,7 +591,7 @@
  {
   "id": "16074",
   "jp": "そして、アルは・・・",
-  "en": "",
+  "en": "And Al...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:0"
@@ -599,7 +599,7 @@
  {
   "id": "16075",
   "jp": "アルは・・・帰って来なかった",
-  "en": "",
+  "en": "Al... did not come back.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:0"
@@ -607,7 +607,7 @@
  {
   "id": "16076",
   "jp": "もう起きてもいいのかい？",
-  "en": "",
+  "en": "Hey there. Sure you should be up already?",
   "box": "dialogue",
   "speaker": "マスター",
   "event": "17:0"
@@ -615,7 +615,7 @@
  {
   "id": "16077",
   "jp": "うん・・・もう大丈夫",
-  "en": "",
+  "en": "Yeah... I'm okay now.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:0"
@@ -623,7 +623,7 @@
  {
   "id": "16078",
   "jp": "・・・誰も帰ってこないね",
-  "en": "",
+  "en": "...Nobody's coming back, huh?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:0"
@@ -631,7 +631,7 @@
  {
   "id": "16079",
   "jp": "アリスちゃんは、お父さんがか\nなり大変らしいんで、家に帰る\nそうだ",
-  "en": "",
+  "en": "Alice-chan says she's going home. Sounds like her father's having a really hard time.",
   "box": "dialogue",
   "speaker": "マスター",
   "event": "17:0"
@@ -648,7 +648,7 @@
  {
   "id": "16081",
   "jp": "なあ、サーラちゃんに声をかけ\nてやってくれないか？",
-  "en": "",
+  "en": "Say, could you go and have a word with Sarah-chan?",
   "box": "dialogue",
   "speaker": "マスター",
   "event": "17:0"
@@ -656,7 +656,7 @@
  {
   "id": "16082",
   "jp": "何か口に入れないと、本当に倒\nれてしまうよ",
-  "en": "",
+  "en": "She'll collapse for real if she doesn't get some food in her.",
   "box": "dialogue",
   "speaker": "マスター",
   "event": "17:0"
@@ -664,7 +664,7 @@
  {
   "id": "16083",
   "jp": "・・・・・・・",
-  "en": "",
+  "en": ".....",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:0"
@@ -672,7 +672,7 @@
  {
   "id": "16084",
   "jp": "大丈夫。アル君はきっと無事だ\nよ",
-  "en": "",
+  "en": "It's all right. I'm sure Al-kun is safe.",
   "box": "dialogue",
   "speaker": "マスター",
   "event": "17:0"
@@ -689,7 +689,7 @@
  {
   "id": "16086",
   "jp": "君の方から訪ねてきてくれるな\nんて・・身体の方はもういいの\nかい？",
-  "en": "",
+  "en": "I never dreamed you would come to see me... Are you well enough to be up?",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "17:0"
@@ -706,7 +706,7 @@
  {
   "id": "16088",
   "jp": "そうか・・・とにかく、君が無\n事でいてくれて嬉しいよ",
-  "en": "",
+  "en": "I see... Well, I'm just glad that you're safe.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "17:0"
@@ -714,7 +714,7 @@
  {
   "id": "16089",
   "jp": "ガストンさんから聞いたの…",
-  "en": "",
+  "en": "Gaston-san told me...",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "17:0"
@@ -722,7 +722,7 @@
  {
   "id": "16090",
   "jp": "あなた、私たちが消えた後、あ\nたりの海を血眼になって探して\nくれたんですって？",
-  "en": "",
+  "en": "After we vanished, he says, you searched the sea like a madman, looking for us?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "17:0"
@@ -730,7 +730,7 @@
  {
   "id": "16091",
   "jp": "ああ・・・自分でも訳が分から\nないくらい取り乱してしまって\nね。実に恥ずかしい話さ",
-  "en": "",
+  "en": "Ah, yes... I went to pieces so badly, I couldn't make sense of it myself. It's really quite embarrassing.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "17:0"
@@ -738,7 +738,7 @@
  {
   "id": "16092",
   "jp": "あなた・・・本当に、８年前と\n変わってないのね",
-  "en": "",
+  "en": "You... You really haven't changed in eight years, have you?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "17:0"
@@ -755,7 +755,7 @@
  {
   "id": "16094",
   "jp": "ど、どうしたんだ？どこか痛む\nのか？",
-  "en": "",
+  "en": "W-What's wrong? Does it hurt? Does it hurt somewhere?",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "17:0"
@@ -763,7 +763,7 @@
  {
   "id": "16095",
   "jp": "ごめんなさい、ごめんなさい・\n・・",
-  "en": "",
+  "en": "I'm sorry, I'm so sorry...",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "17:0"
@@ -771,7 +771,7 @@
  {
   "id": "16096",
   "jp": "どうしたんだよ？いったい何を\n謝ることがあるんだ？",
-  "en": "",
+  "en": "What's wrong? What in the world do you have to be sorry for?",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "17:0"
@@ -779,7 +779,7 @@
  {
   "id": "16097",
   "jp": "私って本当にバカ・・",
-  "en": "",
+  "en": "I really am such a fool...",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "17:0"
@@ -787,7 +787,7 @@
  {
   "id": "16098",
   "jp": "あなたは、私との８年前の約束\nをちゃんと守ってくれたと言う\nのに・・・",
-  "en": "",
+  "en": "You kept your promise to me from eight years ago, dear. You really kept it, and yet I...",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "17:0"
@@ -795,7 +795,7 @@
  {
   "id": "16099",
   "jp": "ソフィア・・・",
-  "en": "",
+  "en": "Sophia...",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "17:0"
@@ -803,7 +803,7 @@
  {
   "id": "16100",
   "jp": "ソフィア・・・・・８年前に俺\nが君に言ったこと、覚えている\nかい？",
-  "en": "",
+  "en": "Sophia..... Do you remember what I said to you, eight years ago?",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "17:0"
@@ -811,7 +811,7 @@
  {
   "id": "16101",
   "jp": "ええ・・今度はちゃんと覚えて\nいるわ",
-  "en": "",
+  "en": "Yes... This time, I remember it very well.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "17:0"
@@ -819,7 +819,7 @@
  {
   "id": "16102",
   "jp": "お、俺・・・ルルちゃんの、い\nい父親になれると思うよ・・・",
-  "en": "",
+  "en": "I-I... I think I could be a... a good father to Lulu-chan...",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "17:0"
@@ -827,7 +827,7 @@
  {
   "id": "16103",
   "jp": "バカね・・・あなた、最初から\nあの子の父親よ・・・",
-  "en": "",
+  "en": "You fool... You've been her father from the very start...",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "17:0"
@@ -835,7 +835,7 @@
  {
   "id": "16104",
   "jp": "あたしたち、もうおしまいなの\nかな・・・",
-  "en": "",
+  "en": "Is this the end for all of us...?",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "17:0"
@@ -843,7 +843,7 @@
  {
   "id": "16105",
   "jp": "バイパー・・ようやく、お前と\nの約束を果たせる時が来たよう\nだ",
-  "en": "",
+  "en": "Viper... At last, the time has come to keep my promise to you.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:0"
@@ -851,7 +851,7 @@
  {
   "id": "16106",
   "jp": "こんな情けない男だが、せめて\n最後まで見守っていてくれ・・\n・",
-  "en": "",
+  "en": "I am a wretched man. But watch over me, at least until the end...",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:0"
@@ -859,7 +859,7 @@
  {
   "id": "16107",
   "jp": "ボクはその夜、アルの夢を見た\n・・・",
-  "en": "",
+  "en": "That night, I dreamed about Al...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:0"
@@ -867,7 +867,7 @@
  {
   "id": "16108",
   "jp": "アルは、誰もいない暗い場所で\nひとりぼっちで泣いていたんだ\n・・・",
-  "en": "",
+  "en": "Al was in a dark place with nobody there. He was all alone, and he was crying...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:0"

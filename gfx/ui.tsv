@@ -1,0 +1,353 @@
+# Menus, windows and messages drawn with the UI palette. Columns and options: tools/gfx.py
+# 811-826: victory conditions
+811	16	17	147	13	c	Wipe out the slimes!
+812	19	17	120	13	c	Wipe out the thieves!
+813	19	17	106	13	c	Defeat all enemies!
+814	16	17	176	13	c	If they want a fight, give them one!
+815	18	17	91	13	c	Defeat Sarah!
+816	16	17	119	13	c	Defeat Catherine!
+817	16	17	119	13	c	Wipe out the small fry!
+818	19	17	105	13	c	Defeat the Behemoth!
+819	17	17	147	13	c	Wipe out the harpies!
+820	16	17	119	13	c	Wipe out the crabs!
+821	16	17	200	13	c	Defeat all enemies (using Jean if possible)
+822	18	17	91	13	c	Defeat Duma!
+823	16	17	147	13	c	Defeat the Guildmaster!
+824	16	17	133	13	c	Defeat Alvis!
+825	18	17	90	13	c	Defeat Thorn!
+826	19	17	160	13	c	Defeat Thorn Weiss!
+# 827: sheet of menu entries; selected, normal and greyed-out copies
+827	15	33	26	13	c	Sell
+827	66	33	34	13	c	Cancel
+827	128	33	24	13	c	Buy
+827	183	34	25	11	c	Yes
+827	234	34	35	11	c	No
+827	15	49	26	13	c	Sell
+827	66	49	34	13	c	Cancel
+827	129	49	24	13	c	Buy
+827	183	51	25	11	c	Yes
+827	234	51	35	11	c	No
+827	8	65	55	13	c	Balanced
+827	80	65	55	13	c	Even
+827	152	65	55	13	c	Manual
+827	226	65	53	13	c	Done
+827	8	81	55	13	c	Balanced
+827	80	81	55	13	c	Even
+827	152	81	55	13	c	Manual
+827	226	81	53	13	c	Done
+827	14	97	27	13	c	Equip
+827	71	97	26	13	c	Give
+827	127	97	26	13	c	Sell
+827	182	97	27	13	c	Info
+827	234	97	34	13	c	Cancel
+827	295	97	26	13	c	Remove
+827	14	113	27	13	c	Equip
+827	71	113	26	13	c	Give
+827	127	113	26	13	c	Sell
+827	182	113	27	13	c	Info
+827	234	113	34	13	c	Cancel
+827	295	113	26	13	c	Remove
+827	14	129	27	13	c	{Equip}
+827	127	129	26	13	c	{Sell}
+827	14	169	62	13	c	Move/Attack
+827	14	185	62	13	c	Magic/Skills
+827	14	201	54	13	c	Use Item
+827	26	217	34	13	c	Info
+827	26	233	34	13	c	Equipment
+827	26	249	34	13	c	Cancel
+827	102	169	62	13	c	Move/Attack
+827	102	185	62	13	c	Magic/Skills
+827	102	201	54	13	c	Use Item
+827	114	217	34	13	c	Info
+827	114	233	34	13	c	Equipment
+827	114	249	34	13	c	Cancel
+827	16	281	54	13	c	Travel
+827	16	297	55	13	c	Unit List
+827	19	312	48	14	c	Save	top=312
+827	25	329	38	12	c	Load
+827	16	345	55	13	c	Options
+827	26	361	34	13	c	Cancel
+827	104	281	54	13	c	Travel
+827	104	297	55	13	c	Unit List
+827	107	312	48	14	c	Save	top=312
+827	113	329	38	12	c	Load
+827	104	345	55	13	c	Options
+827	114	361	34	13	c	Cancel
+827	21	393	46	13	c	End Turn
+827	16	409	55	13	c	Unit List
+827	19	425	48	13	c	Objective
+827	19	440	48	14	c	Save	top=440
+827	25	457	38	12	c	Load
+827	16	473	55	13	c	Options
+827	26	489	34	13	c	Cancel
+827	109	393	46	13	c	End Turn
+827	104	409	55	13	c	Unit List
+827	107	425	48	13	c	Objective
+827	107	440	48	14	c	Save	top=440
+827	113	457	38	12	c	Load
+827	104	473	55	13	c	Options
+827	114	489	34	13	c	Cancel
+827	206	161	27	13	c	Info
+827	259	161	34	13	c	Cancel
+827	319	162	25	11	c	Yes
+827	370	162	35	11	c	No
+827	206	177	27	13	c	Info
+827	259	177	34	13	c	Cancel
+827	319	178	25	11	c	Yes
+827	370	178	35	11	c	No
+827	203	193	24	13	c	Buy
+827	250	193	27	13	c	Info
+827	298	193	26	13	c	Units
+827	346	193	26	13	c	Leave
+827	203	209	24	13	c	Buy
+827	250	209	27	13	c	Info
+827	298	209	26	13	c	Units
+827	346	209	26	13	c	Leave
+827	198	225	26	13	c	Stats
+827	238	225	27	13	c	Equip
+827	278	225	27	13	c	Skills
+827	318	225	27	13	c	Items
+827	354	225	34	13	c	Cancel
+827	198	241	26	13	c	Stats
+827	238	241	27	13	c	Equip
+827	278	241	27	13	c	Skills
+827	318	241	27	13	c	Items
+827	354	241	34	13	c	Cancel
+827	203	281	24	13	c	Buy
+827	250	281	26	13	c	Units
+827	298	281	26	13	c	Leave
+827	203	297	24	13	c	Buy
+827	250	297	26	13	c	Units
+827	298	297	26	13	c	Leave
+827	195	312	48	14	c	{Save}	top=312
+827	201	329	38	12	c	{Load}
+827	190	345	62	13	c	{Magic/Skills}
+827	190	361	54	13	c	{Use Item}
+827	190	377	62	13	c	{Move/Attack}
+827	190	393	62	13	c	{Move/}Attack
+827	190	409	62	13	c	Move/{Attack}
+827	278	393	62	13	c	{Move/}Attack
+827	278	409	62	13	c	Move/{Attack}
+827	195	440	48	14	c	{Save}	top=440
+827	201	457	38	12	c	{Load}
+827	298	314	67	12	c	New Game
+827	298	330	67	12	c	New Game
+827	298	346	67	12	c	Continue
+827	298	362	67	12	c	Continue
+827	298	378	67	12	c	{Continue}
+827	453	9	39	13	c	Guild
+827	451	41	41	13	c	Inn
+827	444	73	55	13	c	Leave Town
+827	447	104	48	14	c	McDougal's	top=104
+827	451	137	41	13	c	Weapons
+827	451	169	41	13	c	General Store
+827	452	201	38	12	c	Cafe
+827	451	233	41	13	c	Graveyard
+827	451	265	41	13	c	Church
+827	451	297	41	13	c	Back Door
+827	451	329	41	13	c	Warehouse
+827	451	361	41	13	c	Lighthouse
+827	451	393	41	13	c	Blacksmith
+827	465	425	13	13	c	Harbor
+827	465	457	13	13	c	Farm
+# 828: battle prompts
+828	322	9	139	13	c	Select where to move
+828	330	25	123	13	c	or whom to attack.
+828	406	65	39	12	l	Turn
+828	21	89	150	13	c	Select a target.
+828	205	89	166	13	c	Select a destination.
+828	19	121	152	13	c	Select who to use it on.
+828	211	121	152	13	c	Select a direction.
+828	66	161	196	13	l	experience points gained!
+# 1170-1185: status, equipment and shop windows
+1170	160	73	26	13	l	HP
+1170	160	89	26	13	l	MP
+1170	160	105	40	13	l	Attack
+1170	160	121	40	13	l	Defense
+1170	160	137	26	13	l	Intellect
+1170	160	153	40	13	l	Resist
+1170	160	169	40	13	l	Agility
+1170	22	122	41	13	l	Experience
+1170	27	146	27	13	l	Element
+1171	174	66	27	13	l	Element
+1172	160	73	26	13	l	HP
+1172	160	89	26	13	l	MP
+1172	160	105	40	13	l	Attack
+1172	160	121	40	13	l	Defense
+1172	160	137	26	13	l	Intellect
+1172	160	153	40	13	l	Resist
+1172	160	169	40	13	l	Agility
+1172	27	114	27	13	l	Element
+1172	30	177	27	13	c	Info
+1172	83	177	34	13	c	Cancel
+1173	25	145	107	13	c	Give it to whom?
+1174	21	48	56	14	l	Usable By	ink=1 shadow=68
+1174	171	48	26	14	l	Effects	ink=1 shadow=68
+1175	60	57	137	13	l	Gold if you sell it
+1175	97	97	41	13	l	Gold
+1175	32	137	79	13	l	Sell it?
+1175	143	138	25	12	c	Yes
+1175	138	162	35	12	c	No
+1176	22	65	27	13	c	Equip
+1176	23	89	26	13	c	Give
+1176	23	113	26	13	c	Sell
+1176	22	137	27	13	c	Info
+1176	18	161	34	13	c	Cancel
+1176	80	48	56	14	l	Usable By	ink=1 shadow=68
+1176	80	120	26	14	l	Effects	ink=1 shadow=68
+1177	8	25	35	13	l	Weapon
+1177	8	49	35	13	l	Armor
+1177	8	73	35	13	l	Extra 1
+1177	8	97	36	13	l	Extra 2
+1177	8	121	35	13	l	Bag
+1178	33	64	27	13	l	You own
+1178	84	64	96	13	l	of these
+1178	217	78	41	13	l	Gold
+1178	33	137	120	13	l	Buy how many?
+1178	224	142	27	13	l	Total
+1178	74	161	13	13	c
+1178	105	161	24	13	c	Buy
+1178	146	161	34	13	c	Cancel
+1181	60	57	137	13	l	Gold if you sell it
+1181	97	97	41	13	l	Gold
+1181	33	137	120	13	l	Sell how many?
+1181	74	161	13	13	c
+1181	103	161	26	13	c	Sell
+1181	146	161	34	13	c	Cancel
+1182	27	33	24	13	c	Buy
+1182	26	57	26	13	c	Units
+1182	26	81	26	14	c	Leave
+1182	185	105	41	13	l	Gold
+1183	46	129	26	13	c	Stats
+1183	94	129	27	13	c	Equip
+1183	142	129	27	13	c	Skills
+1183	190	129	27	13	c	Items
+1183	234	129	34	13	c	Cancel
+1184	182	39	82	13	c	Current Items
+1184	25	173	107	13	c	Who is buying?
+1185	27	17	24	13	c	Buy
+1185	26	41	27	13	c	Info
+1185	26	65	26	12	c	Units
+1185	26	89	26	13	c	Leave
+1185	185	105	41	13	l	Gold
+1185	24	128	56	14	l	Usable By	ink=1 shadow=68
+1185	171	128	26	14	l	Effects	ink=1 shadow=68
+# 1187, 1188: options
+1187	124	10	55	13	c	Options
+1187	40	33	66	13	l	Movement Animations
+1187	40	49	66	13	l	Effect Animations
+1187	40	65	94	13	l	Ally Attack Animations
+1187	40	81	94	13	l	Enemy Attack Animations
+1187	40	97	94	13	l	Auto-Advance Messages
+1187	41	114	53	13	l	Sound
+1187	41	129	39	13	l	Voices
+1187	41	145	81	13	l	Voice Volume
+1187	121	177	53	13	c	Done
+1188	8	1	66	13	l	Movement Animations
+1188	8	17	66	13	l	Effect Animations
+1188	8	33	94	13	l	Ally Attack Animations
+1188	8	49	94	13	l	Enemy Attack Animations
+1188	8	65	94	13	l	Auto-Advance Messages
+1188	9	82	53	13	l	Sound
+1188	9	97	39	13	l	Voices
+1188	9	113	81	13	l	Voice Volume
+1188	152	1	66	13	l	Movement Animations
+1188	152	17	66	13	l	Effect Animations
+1188	152	33	94	13	l	Ally Attack Animations
+1188	152	49	94	13	l	Enemy Attack Animations
+1188	152	65	94	13	l	Auto-Advance Messages
+1188	153	82	53	13	l	Sound
+1188	153	97	39	13	l	Voices
+1188	153	113	81	13	l	Voice Volume
+1188	89	145	53	13	c	Done
+1188	89	161	53	13	c	Done
+1188	4	177	90	0	c		ink=1 shadow=99
+1188	4	178	42	11	c	OK	ink=1 shadow=10
+1188	56	178	34	11	c	Cancel	ink=1 shadow=10
+# 1186-1213: messages and questions. 1196, 1197: the game puts the name (name_wa, right-aligned) before the first line
+1186	12	17	135	13	c	There is no free memory
+1186	39	42	82	13	c	to save to.
+1189	17	17	124	13	c	Your equipment is full.
+1190	32	168	55	14	c	Balanced
+1190	96	168	55	14	c	Even
+1190	160	169	55	13	c	Manual
+1190	226	169	53	13	c	Done
+1191	66	17	67	13	l	experience
+1191	17	41	125	13	c	points gained!
+1192	42	41	82	13	c	obtained!
+1193	23	41	82	13	c	obtained!
+1194	20	41	137	13	c	You can't carry any more.
+1195	31	17	121	13	c	Take the job?
+1195	55	42	25	11	c	Yes
+1195	106	42	35	11	c	No
+1196	27	41	24	12	r	level
+1196	83	41	68	13	l
+1196	76	41	3	13	l	!
+1196	99	17	60	13	l	reached
+1197	60	49	54	13	c
+1197	99	17	60	13	l	learned
+1198	12	9	161	13	c	Cast the spell here?
+1198	55	34	25	11	c	Yes
+1198	106	34	35	11	c	No
+1199	70	17	81	13	l	Overwrite this
+1199	85	33	78	13	c	save?
+1199	79	58	25	11	c	Yes
+1199	130	58	35	11	c	No
+1200	32	42	125	13	c	received as a reward!
+1203	35	17	92	13	c	Set sail?
+1203	39	42	25	11	c	Yes
+1203	90	42	35	11	c	No
+1204	34	17	93	13	c	Leave the shop?
+1204	39	42	25	11	c	Yes
+1204	90	42	35	11	c	No
+1205	20	17	135	13	c	Turn in for the day?
+1205	55	42	25	11	c	Yes
+1205	106	42	35	11	c	No
+1206	34	18	67	12	c	New Game
+1206	34	42	67	12	c	Continue
+1207	34	2	67	12	c	New Game
+1207	170	2	67	12	c	Continue
+1207	34	18	67	12	c	New Game
+1207	170	18	67	12	c	Continue
+1207	170	34	67	12	c	{Continue}
+1208	18	17	147	13	c	End your turn?
+1208	55	42	25	11	c	Yes
+1208	106	42	35	11	c	No
+1209	17	17	149	13	c	Go and have a look?
+1209	55	42	25	11	c	Yes
+1209	106	42	35	11	c	No
+1210	27	17	68	13	c	Purchased!	ink=232
+1211	29	17	69	13	c	Removed!	ink=232
+1212	29	17	69	13	c	Sold!	ink=232
+1213	22	17	83	13	c	Equipped!	ink=232
+# 1201: save and load
+1201	72	1	98	13	c	New Save
+1201	72	17	98	13	c	New Save
+1201	61	33	126	13	c	No Data
+1201	256	2	66	12	l	Save Data
+1201	256	18	66	12	l	Save Data
+1201	426	2	27	13	l	hours
+1201	473	2	13	13	l	min
+1201	426	18	27	13	l	hours
+1201	473	18	13	13	l	min
+1201	250	34	83	13	c	Load Game	ink=93 clear=all
+1201	338	34	83	13	c	Save Game	ink=96 clear=all
+1201	338	49	66	13	l	Atracta
+1201	488	49	22	13	l	days
+1201	4	49	199	14	l	This Memory Card cannot be used.
+1201	3	66	172	13	l	Saving your game...
+1201	259	66	157	13	l	Checking the Memory Card...
+1201	3	82	242	13	l	Do not insert or remove Memory Cards.
+1201	258	82	214	13	l	Loading your game...
+1201	3	98	127	13	l	Loading failed.
+1201	259	98	139	13	l	Overwrite this save?
+1201	3	114	131	13	l	Game saved.
+1201	259	114	149	13	l	Load this save?
+1201	3	130	226	13	l	The Memory Card is not formatted.
+1201	259	130	129	13	l	Formatting...
+1201	2	146	114	13	l	Format it now?
+1201	259	146	197	13	l	No Memory Card is inserted.
+1201	2	162	171	13	l	There are not enough free blocks.
+1201	259	162	251	13	l	The game could not be saved correctly.
+1201	2	178	246	13	l	A new save needs 2 free blocks.
+1201	259	178	236	13	l	Please try saving again.

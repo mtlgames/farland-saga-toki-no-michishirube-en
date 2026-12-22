@@ -2,73 +2,73 @@
  {
   "id": "user:0",
   "jp": "カリン",
-  "en": "",
+  "en": "Karin",
   "box": "user"
  },
  {
   "id": "user:1",
   "jp": "アル",
-  "en": "",
+  "en": "Al",
   "box": "user"
  },
  {
   "id": "user:2",
   "jp": "アリス",
-  "en": "",
+  "en": "Alice",
   "box": "user"
  },
  {
   "id": "user:3",
   "jp": "サーラ",
-  "en": "",
+  "en": "Sarah",
   "box": "user"
  },
  {
   "id": "user:4",
   "jp": "ラディッシュ",
-  "en": "",
+  "en": "Radish",
   "box": "user"
  },
  {
   "id": "user:5",
   "jp": "ソフィア",
-  "en": "",
+  "en": "Sophia",
   "box": "user"
  },
  {
   "id": "user:6",
   "jp": "ルル",
-  "en": "",
+  "en": "Lulu",
   "box": "user"
  },
  {
   "id": "user:7",
   "jp": "ソーン",
-  "en": "",
+  "en": "Thorn",
   "box": "user"
  },
  {
   "id": "user:8",
   "jp": "ジャン",
-  "en": "",
+  "en": "Jean",
   "box": "user"
  },
  {
   "id": "user:9",
   "jp": "全員",
-  "en": "",
+  "en": "Everyone",
   "box": "user"
  },
  {
   "id": "user:10",
   "jp": "女性のみ",
-  "en": "",
+  "en": "Women Only",
   "box": "user"
  },
  {
   "id": "user:11",
   "jp": "魔術師以外",
-  "en": "",
+  "en": "All but Mages",
   "box": "user"
  }
 ]

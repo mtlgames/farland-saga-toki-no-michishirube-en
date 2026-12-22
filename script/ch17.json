@@ -2,7 +2,7 @@
  {
   "id": "17001",
   "jp": "やあ、眠れたかい？",
-  "en": "",
+  "en": "Hey there. Did you get any sleep?",
   "box": "dialogue",
   "speaker": "マスター",
   "event": "17:0"
@@ -10,7 +10,7 @@
  {
   "id": "17002",
   "jp": "うん・・・ちょっとだけ。サー\nラは？",
-  "en": "",
+  "en": "Yeah... just a little. Where's Sarah?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:0"
@@ -18,7 +18,7 @@
  {
   "id": "17003",
   "jp": "さっき、出て行ったよ。声をか\nけようとしたんだが・・・",
-  "en": "",
+  "en": "She left a little while ago. I meant to say something to her, but...",
   "box": "dialogue",
   "speaker": "マスター",
   "event": "17:0"
@@ -26,7 +26,7 @@
  {
   "id": "17004",
   "jp": "そう",
-  "en": "",
+  "en": "Oh.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:0"
@@ -34,7 +34,7 @@
  {
   "id": "17005",
   "jp": "なあ・・・まだ寝ていた方がい\nいんじゃないか？こっちは別に\n構わないぞ？",
-  "en": "",
+  "en": "Say... shouldn't you stay in bed a while longer? I don't mind a bit.",
   "box": "dialogue",
   "speaker": "マスター",
   "event": "17:0"
@@ -42,7 +42,7 @@
  {
   "id": "17006",
   "jp": "大丈夫。あれから色々考えて、\nやっぱりアルを探しに行くこと\nにしたの",
-  "en": "",
+  "en": "I'm okay. I did a lot of thinking, and I've decided. I'm going to look for Al after all.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:0"
@@ -50,7 +50,7 @@
  {
   "id": "17007",
   "jp": "そうか・・・そうだな、それが\nいい",
-  "en": "",
+  "en": "I see... Yes. That's the right thing to do.",
   "box": "dialogue",
   "speaker": "マスター",
   "event": "17:0"
@@ -58,7 +58,7 @@
  {
   "id": "17008",
   "jp": "もしかしたら、しばらく帰って\n来れないかも知れないけど",
-  "en": "",
+  "en": "I might not be able to come back for a while, though.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:0"
@@ -66,7 +66,7 @@
  {
   "id": "17009",
   "jp": "それは構わないが・・・他のみ\nんなは？",
-  "en": "",
+  "en": "That's fine by me... But what about the others?",
   "box": "dialogue",
   "speaker": "マスター",
   "event": "17:0"
@@ -74,7 +74,7 @@
  {
   "id": "17010",
   "jp": "だめでも、ボク一人で行くつも\nり。一応、声はかけてみるけど\n・・・",
-  "en": "",
+  "en": "Even if they say no, I'm going, all by myself. I'll go ask them, at least...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:0"
@@ -82,7 +82,7 @@
  {
   "id": "17011",
   "jp": "大丈夫。きっとみんな同じこと\nを考えているさ",
-  "en": "",
+  "en": "It's all right. I'm sure they're all thinking the same thing.",
   "box": "dialogue",
   "speaker": "マスター",
   "event": "17:0"
@@ -90,7 +90,7 @@
  {
   "id": "17012",
   "jp": "じゃあ、行って来るね",
-  "en": "",
+  "en": "Well, I'm off.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:0"
@@ -98,7 +98,7 @@
  {
   "id": "17013",
   "jp": "ああ、気をつけてな",
-  "en": "",
+  "en": "Take care now.",
   "box": "dialogue",
   "speaker": "マスター",
   "event": "17:0"
@@ -106,7 +106,7 @@
  {
   "id": "17014",
   "jp": "いらっしゃあい！おや？いつも\nの元気はどうした？",
-  "en": "",
+  "en": "WELCOOOME! Oh? What happened to that usual pep of yours?",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "17:8"
@@ -123,7 +123,7 @@
  {
   "id": "17016",
   "jp": "アトラクタを救った英雄たちが、\nそんな顔をしてちゃいかんなぁ",
-  "en": "",
+  "en": "Now, now, the heroes who saved Atracta can't go around with faces like that!",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "17:8"
@@ -131,7 +131,7 @@
  {
   "id": "17017",
   "jp": "アル君が帰って来ないことは聞\nいとるよ。心配なのはわかるが、\n悩んでいても仕方あるまい？",
-  "en": "",
+  "en": "I heard Al-kun hasn't come back. I know you're worried, but fretting won't do any good, will it?",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "17:8"
@@ -139,7 +139,7 @@
  {
   "id": "17018",
   "jp": "そうじゃないんだ…もしかした\nら、アルはあたいの親父の仇か\nも知れないんだ・・",
-  "en": "",
+  "en": "It's not that... Al might be the one... who killed my father...",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:8"
@@ -147,7 +147,7 @@
  {
   "id": "17019",
   "jp": "あたい、どうしたらいいのか・\n・",
-  "en": "",
+  "en": "I don't know what to do...",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:8"
@@ -155,7 +155,7 @@
  {
   "id": "17020",
   "jp": "何があったかは知らんが、あの\n子は良い子だよ。",
-  "en": "",
+  "en": "I don't know what happened, young lady, but he's a good boy, that one.",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "17:8"
@@ -163,7 +163,7 @@
  {
   "id": "17021",
   "jp": "ただ、幼い子供のように傷つき\nやすそうなのが心配だがね",
-  "en": "",
+  "en": "What worries me is that he seems so easily hurt, like a small child.",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "17:8"
@@ -171,7 +171,7 @@
  {
   "id": "17022",
   "jp": "傷つきやすい・・・？",
-  "en": "",
+  "en": "Easily hurt...?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:8"
@@ -179,7 +179,7 @@
  {
   "id": "17023",
   "jp": "ワシの勝手な感想だがね。長く\n旅をしていたそうだから、知識\nは色々豊富らしいんだが・・",
-  "en": "",
+  "en": "That's only my own impression, mind you. He's traveled a long time, so he does seem to know all sorts of things...",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "17:8"
@@ -187,7 +187,7 @@
  {
   "id": "17024",
   "jp": "時々、ふと幼い子供のように見\nえることがあるよ",
-  "en": "",
+  "en": "But every now and then, he looks just like a small child to me.",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "17:8"
@@ -195,7 +195,7 @@
  {
   "id": "17025",
   "jp": "あたい・・・昨日の夜、変な夢\nを見てさ・・・・アルが、ひと\nりぼっちで泣いているんだ・・",
-  "en": "",
+  "en": "I... had this weird dream last night... Al was all alone, crying...",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:8"
@@ -203,7 +203,7 @@
  {
   "id": "17026",
   "jp": "そりゃ、助けを求めてるんじゃ\nないかね？",
-  "en": "",
+  "en": "Well now, couldn't that mean he's calling for help?",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "17:8"
@@ -211,7 +211,7 @@
  {
   "id": "17027",
   "jp": "助けを？",
-  "en": "",
+  "en": "For help?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:8"
@@ -219,7 +219,7 @@
  {
   "id": "17028",
   "jp": "心当たりがあるのかね？",
-  "en": "",
+  "en": "Does that ring a bell, young lady?",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "17:8"
@@ -236,7 +236,7 @@
  {
   "id": "17030",
   "jp": "あたい、ちょっと旅に出てくる\nよ。",
-  "en": "",
+  "en": "I'm gonna go away for a bit. On a trip.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:8"
@@ -244,7 +244,7 @@
  {
   "id": "17031",
   "jp": "で、帰ってきたら、その・・こ\nこで、バイトさせてくれないか\nな？",
-  "en": "",
+  "en": "And, when I get back, uh... could ya maybe give me a part-time job here?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:8"
@@ -252,7 +252,7 @@
  {
   "id": "17032",
   "jp": "そりゃ大助かりだが・・・どう\nいう風の吹き回しだ？",
-  "en": "",
+  "en": "That'd be a mighty big help, but... what's brought this on?",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "17:8"
@@ -260,7 +260,7 @@
  {
   "id": "17033",
   "jp": "ま、まあ・・いいじゃん。細か\nいことは。",
-  "en": "",
+  "en": "W-Well... who cares, right? Don't sweat the details.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:8"
@@ -268,7 +268,7 @@
  {
   "id": "17034",
   "jp": "とにかく、ちょこっとだけ吹っ\n切れたよ。ありがとな！",
-  "en": "",
+  "en": "Anyway, I've shaken it off. Just a little bit. Thanks, old man!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:8"
@@ -276,7 +276,7 @@
  {
   "id": "17035",
   "jp": "おう、がんばれよ！",
-  "en": "",
+  "en": "That's the spirit! Go get 'em!",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "17:8"
@@ -284,7 +284,7 @@
  {
   "id": "17036",
   "jp": "いらっしゃあい！",
-  "en": "",
+  "en": "WELCOOOME!",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "17:8"
@@ -292,7 +292,7 @@
  {
   "id": "17037",
   "jp": "がんばって来いよぉ！",
-  "en": "",
+  "en": "Give it all you've got out there!",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "17:15"
@@ -309,7 +309,7 @@
  {
   "id": "17039",
   "jp": "気をつけてね。無事を祈ってる\nわ。ありがとうございました！",
-  "en": "",
+  "en": "You take care, hon. I'll be praying you come back safe. Thank you for your business!",
   "box": "dialogue",
   "speaker": "ショップ姉ちゃん",
   "event": "17:16"
@@ -317,7 +317,7 @@
  {
   "id": "17040",
   "jp": "また、ここでシスターに戻るの\nもいいかも知れませんね・・・",
-  "en": "",
+  "en": "Maybe it would be nice to come back here and be a nun again...",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "17:20"
@@ -325,7 +325,7 @@
  {
   "id": "17041",
   "jp": "でも、その前に・・・",
-  "en": "",
+  "en": "But before that...",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "17:20"
@@ -333,7 +333,7 @@
  {
   "id": "17042",
   "jp": "・・・もう、身体は大丈夫なの\nか？",
-  "en": "",
+  "en": "...Are you feeling well enough now?",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "17:48"
@@ -350,7 +350,7 @@
  {
   "id": "17044",
   "jp": "パパ・・今まで、わがままばか\nり言ってごめんなさい。",
-  "en": "",
+  "en": "Papa... I am sorry I have been so selfish all this time.",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "17:48"
@@ -358,7 +358,7 @@
  {
   "id": "17045",
   "jp": "パパがもうずっと前から会社の\nことで苦しんでいたと知ってい\nたら・・・",
-  "en": "",
+  "en": "If only I had known how long you had been suffering over the company, Papa...",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "17:48"
@@ -366,7 +366,7 @@
  {
   "id": "17046",
   "jp": "今回のことは、私自身の責任だ\nよ。ただ、お前には、謝らなく\nてはならない…",
-  "en": "",
+  "en": "What has happened is my own responsibility. But there is something I must apologize to you for...",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "17:48"
@@ -374,7 +374,7 @@
  {
   "id": "17047",
   "jp": "母さんとの思い出が、たくさん\n詰まっているこの屋敷を手放さ\nなければならなくなった・・・",
-  "en": "",
+  "en": "I must part with this house, which holds so many of our memories of your mother...",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "17:48"
@@ -382,7 +382,7 @@
  {
   "id": "17048",
   "jp": "そんなことない・・・だって、\n私よりもパパの方がよっぽど辛\nいはずだもの・・",
-  "en": "",
+  "en": "Do not say that... It must be so much harder on you, Papa, than it is on me...",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "17:48"
@@ -390,7 +390,7 @@
  {
   "id": "17049",
   "jp": "パパ・・私、家に戻って来てバ\nイトでも何でもして、パパを助\nけるわ。",
-  "en": "",
+  "en": "Papa... I will come back home. I will take a part-time job, or anything at all, and help you.",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "17:48"
@@ -398,7 +398,7 @@
  {
   "id": "17050",
   "jp": "だから、もう一度、一からがん\nばろうよ",
-  "en": "",
+  "en": "So let us start again from the very beginning, Papa.",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "17:48"
@@ -406,7 +406,7 @@
  {
   "id": "17051",
   "jp": "アリス・・・",
-  "en": "",
+  "en": "Alice...",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "17:48"
@@ -414,7 +414,7 @@
  {
   "id": "17052",
   "jp": "その前に、最後のわがままを聞\nいて欲しい・・・友達を助けに\n行きたいの。",
-  "en": "",
+  "en": "Before that, please hear one last selfish wish... I want to go and save a friend.",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "17:48"
@@ -422,7 +422,7 @@
  {
   "id": "17053",
   "jp": "この街で、ラディッシュの次に\n初めて友達になってくれた人を\n・・・",
-  "en": "",
+  "en": "The first person in this city, after Radish, who became my friend...",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "17:48"
@@ -430,7 +430,7 @@
  {
   "id": "17054",
   "jp": "気をつけて行きなさい。私は、母\nさんと一緒にお前の無事を祈っ\nているよ・・・",
-  "en": "",
+  "en": "Go, and take care. Your mother and I will be praying together for your safety...",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "17:48"
@@ -438,7 +438,7 @@
  {
   "id": "17055",
   "jp": "ありがとう、パパ・・・",
-  "en": "",
+  "en": "Thank you, Papa...",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "17:48"
@@ -446,7 +446,7 @@
  {
   "id": "17056",
   "jp": "母さん・・あの子は、強くなっ\nたよ・・私の知らない間に・・",
-  "en": "",
+  "en": "My dear... That child has grown strong... All while I was not looking...",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "17:48"
@@ -454,7 +454,7 @@
  {
   "id": "17057",
   "jp": "やっぱり行くのかい？",
-  "en": "",
+  "en": "So you're going after all?",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "17:35"
@@ -462,7 +462,7 @@
  {
   "id": "17058",
   "jp": "ええ。あの子たちがいなかった\nら、今のあたしたちはなかった\nかも知れないから・・・",
-  "en": "",
+  "en": "Yes. If it weren't for those children, we might not be together like this now...",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "17:35"
@@ -470,7 +470,7 @@
  {
   "id": "17059",
   "jp": "俺も行かなくていいのか？",
-  "en": "",
+  "en": "Are you sure I shouldn't come, too?",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "17:35"
@@ -478,7 +478,7 @@
  {
   "id": "17060",
   "jp": "だめよ。あなたがいなくなった\nら、この街はどうなるの？",
-  "en": "",
+  "en": "You mustn't. What would become of this city without you, dear?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "17:35"
@@ -486,7 +486,7 @@
  {
   "id": "17061",
   "jp": "し、しかし・・・ルルはまだ小\nさい子供なんだぞ？",
-  "en": "",
+  "en": "B-But... Lulu's still a kid! She's only a little kid!",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "17:35"
@@ -494,7 +494,7 @@
  {
   "id": "17062",
   "jp": "ルル、子供じゃないモン！",
-  "en": "",
+  "en": "Lulu's not a little kid!",
   "box": "dialogue",
   "speaker": "ルル",
   "event": "17:35"
@@ -502,7 +502,7 @@
  {
   "id": "17063",
   "jp": "ほーら、怒られた",
-  "en": "",
+  "en": "See? Now you've made her cross.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "17:35"
@@ -510,7 +510,7 @@
  {
   "id": "17064",
   "jp": "仕方ないな・・だが、くれぐれ\nも無茶はしないでくれよ？",
-  "en": "",
+  "en": "Oh, very well... But please, please don't do anything reckless, all right?",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "17:35"
@@ -518,7 +518,7 @@
  {
   "id": "17065",
   "jp": "わかってますわ、あなた。ほら\nルル？行って来ますの挨拶は？",
-  "en": "",
+  "en": "I know, dear. Now, Lulu? What do we say when we're leaving?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "17:35"
@@ -526,7 +526,7 @@
  {
   "id": "17066",
   "jp": "行って来まーす！パパ！",
-  "en": "",
+  "en": "Bye-byeee! Lulu's going now, Papa!",
   "box": "dialogue",
   "speaker": "ルル",
   "event": "17:35"
@@ -534,7 +534,7 @@
  {
   "id": "17067",
   "jp": "パパ、泣いてるよ？",
-  "en": "",
+  "en": "You know what? Papa's crying!",
   "box": "dialogue",
   "speaker": "ルル",
   "event": "17:35"
@@ -542,7 +542,7 @@
  {
   "id": "17068",
   "jp": "男は、他人に涙を見られたくな\nいものなのよ。そっとしておい\nてあげなさい",
-  "en": "",
+  "en": "Men don't like other people to see their tears, you know. Let's leave him be.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "17:35"
@@ -559,7 +559,7 @@
  {
   "id": "17070",
   "jp": "あ、やっと来たです",
-  "en": "",
+  "en": "Ah, you're finally here, you are!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "17:148"
@@ -567,7 +567,7 @@
  {
   "id": "17071",
   "jp": "カリンさん遅いです！リーダー\nがいないと始まらないじゃない\nですか！",
-  "en": "",
+  "en": "You are late, Karin-san! We cannot begin without our leader, you know!",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "17:148"
@@ -575,7 +575,7 @@
  {
   "id": "17072",
   "jp": "いいじゃないの。とにかく、全\n員揃ったんだから",
-  "en": "",
+  "en": "Oh, let it go. We're all here now, and that's what counts.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "17:148"
@@ -583,7 +583,7 @@
  {
   "id": "17073",
   "jp": "早く出発しよーぜ！？",
-  "en": "",
+  "en": "C'mon, let's get moving already!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:148"
@@ -591,7 +591,7 @@
  {
   "id": "17074",
   "jp": "出発ぅ！",
-  "en": "",
+  "en": "Let's gooo!",
   "box": "dialogue",
   "speaker": "ルル",
   "event": "17:148"
@@ -599,7 +599,7 @@
  {
   "id": "17075",
   "jp": "みんな・・・",
-  "en": "",
+  "en": "You guys...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:148"
@@ -607,7 +607,7 @@
  {
   "id": "17076",
   "jp": "ガストン！これからアルを迎え\nに行って来るね。確かに報告し\nたよ！",
-  "en": "",
+  "en": "Gaston! We're heading out to bring Al back. There, that's my report!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:148"
@@ -615,7 +615,7 @@
  {
   "id": "17077",
   "jp": "おおっ、確かに承ったぜ！だが\nその前に、海賊退治の報酬を受\nけ取ってくれ",
-  "en": "",
+  "en": "You bet! Heard ya loud and clear! But look, before ya go, take your pay for that pirate job.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "17:148"
@@ -623,7 +623,7 @@
  {
   "id": "17078",
   "jp": "これから、『時の神殿』へ向か\nう！これがボクたちパーティの\n最後の仕事よ！",
-  "en": "",
+  "en": "We're heading for the \"Temple of Time\"! This is our party's last job!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:148"
@@ -631,7 +631,7 @@
  {
   "id": "17079",
   "jp": "おおっ！！",
-  "en": "",
+  "en": "YEAH!!",
   "box": "dialogue",
   "speaker": "全員",
   "event": "17:148"
@@ -639,7 +639,7 @@
  {
   "id": "17080",
   "jp": "扉が開いている・・・やっぱり、\nアルはここに？",
-  "en": "",
+  "en": "The door's open... So Al really is here?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:6"
@@ -647,7 +647,7 @@
  {
   "id": "17081",
   "jp": "普通は、入ったら閉じるもの\nじゃないんですか？",
-  "en": "",
+  "en": "Is it not usual for a door to close once someone has gone in?",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "17:6"
@@ -655,7 +655,7 @@
  {
   "id": "17082",
   "jp": "そんなこと、どうでもいいじゃ\nねぇか！",
-  "en": "",
+  "en": "Who cares about that!?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:6"
@@ -663,7 +663,7 @@
  {
   "id": "17083",
   "jp": "アルがいることは間違いないん\nだろ？だったら早く入ろうぜ！",
-  "en": "",
+  "en": "Al's in there for sure, right? Then let's hurry up and get inside!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:6"
@@ -671,7 +671,7 @@
  {
   "id": "17084",
   "jp": "そうね・・・考えても始まらな\nいわね",
-  "en": "",
+  "en": "Yeah... Thinking about it won't get us anywhere.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:6"
@@ -679,7 +679,7 @@
  {
   "id": "17085",
   "jp": "でも、罠かも知れなくてよ？",
-  "en": "",
+  "en": "It could be a trap, you know.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "17:6"
@@ -687,7 +687,7 @@
  {
   "id": "17086",
   "jp": "その時はその時よ！",
-  "en": "",
+  "en": "If it is, we'll deal with it then!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:6"
@@ -695,7 +695,7 @@
  {
   "id": "17087",
   "jp": "僕は・・・人間じゃない・・・",
-  "en": "",
+  "en": "I'm... not human...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:6"
@@ -703,7 +703,7 @@
  {
   "id": "17088",
   "jp": "そうだ・・・私は人間ではない\n・・・",
-  "en": "",
+  "en": "Indeed... I am not human...",
   "box": "dialogue",
   "speaker": "",
   "event": "17:6"
@@ -711,7 +711,7 @@
  {
   "id": "17089",
   "jp": "今ならわかる・・僕の中に、も\nう一人の僕がいる・・・",
-  "en": "",
+  "en": "Now I understand... There is another me inside of me...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:6"
@@ -719,7 +719,7 @@
  {
   "id": "17090",
   "jp": "私はお前であり、お前は私なの\nだ・・・",
-  "en": "",
+  "en": "I am you, and you are I...",
   "box": "dialogue",
   "speaker": "",
   "event": "17:6"
@@ -727,7 +727,7 @@
  {
   "id": "17091",
   "jp": "もし、僕がこのままカリンたち\nと一緒にいれば、",
-  "en": "",
+  "en": "If I stay with Karin and the others like this,",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:6"
@@ -735,7 +735,7 @@
  {
   "id": "17092",
   "jp": "僕は彼女らに危害を加えること\nになるかも知れない・・・",
-  "en": "",
+  "en": "I might end up hurting them...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:6"
@@ -743,7 +743,7 @@
  {
   "id": "17093",
   "jp": "彼の者たちは、裁かれねばなら\nない・・・",
-  "en": "",
+  "en": "They must be judged...",
   "box": "dialogue",
   "speaker": "",
   "event": "17:6"
@@ -751,7 +751,7 @@
  {
   "id": "17094",
   "jp": "カリン・・・来ないで！・・・",
-  "en": "",
+  "en": "Karin... Don't come here...!",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:6"
@@ -759,7 +759,7 @@
  {
   "id": "17095",
   "jp": "さあ、来い・・・",
-  "en": "",
+  "en": "Now, come...",
   "box": "dialogue",
   "speaker": "",
   "event": "17:6"
@@ -767,7 +767,7 @@
  {
   "id": "17096",
   "jp": "やめて・・・",
-  "en": "",
+  "en": "Stop it...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:6"
@@ -775,7 +775,7 @@
  {
   "id": "17097",
   "jp": "ククク・・・扉は開けておいた\n・・・ここに着いた時が、汝ら\nの最期だ・・",
-  "en": "",
+  "en": "Heh heh heh... I have left the door open... The moment you arrive here shall be your last...",
   "box": "dialogue",
   "speaker": "",
   "event": "17:6"
@@ -783,7 +783,7 @@
  {
   "id": "17098",
   "jp": "やめろ！僕は誰も傷付けたくな\nいんだ！",
-  "en": "",
+  "en": "Stop! I don't want to hurt anyone!",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:6"
@@ -791,7 +791,7 @@
  {
   "id": "17099",
   "jp": "そうだ・・僕が、今ここから飛\nび降りて命を絶てば・・",
-  "en": "",
+  "en": "That's it... If I jump from here right now, and end my life...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:6"
@@ -799,7 +799,7 @@
  {
   "id": "17100",
   "jp": "それは不可能だ。天使の魂を持\nつ少年よ",
-  "en": "",
+  "en": "That is impossible, boy with the soul of an angel.",
   "box": "dialogue",
   "speaker": "？？？",
   "event": "17:6"
@@ -807,7 +807,7 @@
  {
   "id": "17101",
   "jp": "誰！？",
-  "en": "",
+  "en": "Who's there!?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:6"
@@ -815,7 +815,7 @@
  {
   "id": "17102",
   "jp": "あなたは・・・ソーンさん！？",
-  "en": "",
+  "en": "You're... Thorn-san!?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:6"
@@ -823,7 +823,7 @@
  {
   "id": "17103",
   "jp": "君の知りたいことを教えてやろ\nう",
-  "en": "",
+  "en": "I will tell you what you wish to know.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:6"
@@ -831,7 +831,7 @@
  {
   "id": "17104",
   "jp": "あなたは知っているんですか？\n僕が、何者なのかを",
-  "en": "",
+  "en": "Do you know? Do you know what I am?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:6"
@@ -839,7 +839,7 @@
  {
   "id": "17105",
   "jp": "知っている。君は、『時を視る\n者』・・時間と空間の支配者。",
-  "en": "",
+  "en": "I know. You are the \"Watcher of Time\"... the ruler of time and space.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:6"
@@ -847,7 +847,7 @@
  {
   "id": "17106",
   "jp": "そして、時を司る守護天使、ア\nルヴィースの化身だ",
-  "en": "",
+  "en": "And you are the incarnation of Alvis, the guardian angel who governs time.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:6"
@@ -855,7 +855,7 @@
  {
   "id": "17107",
   "jp": "なぜ・・僕がカリンたちを殺さ\nなければいけないんですか！？",
-  "en": "",
+  "en": "Why... Why do I have to kill Karin and the others!?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:6"
@@ -863,7 +863,7 @@
  {
   "id": "17108",
   "jp": "なぜ、僕は記憶をなくされてい\nたんですか？",
-  "en": "",
+  "en": "Why were my memories taken from me?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:6"
@@ -871,7 +871,7 @@
  {
   "id": "17109",
   "jp": "アルヴィースは、時に干渉しよ\nうとする者を、排除する役目を\n担っている。",
-  "en": "",
+  "en": "Alvis bears a duty. He removes those who would interfere with time.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:6"
@@ -879,7 +879,7 @@
  {
   "id": "17110",
   "jp": "普段は人間の姿をとりながら、\n裁くべき者を探し続ける・・・\n君のことだ・・・",
-  "en": "",
+  "en": "He walks in human form, ever searching for those he must judge... That human form is you...",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:6"
@@ -887,7 +887,7 @@
  {
   "id": "17111",
   "jp": "だが、アルヴィースは不覚にも\n８年前、人間に返り討ちにあっ\nてしまった…",
-  "en": "",
+  "en": "But eight years ago, Alvis blundered. The humans he meant to judge struck him down instead...",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:6"
@@ -895,7 +895,7 @@
  {
   "id": "17112",
   "jp": "彼ほどの上級天使であれば、人\n間などに倒されると言うのはあ\nり得ないことだ。",
-  "en": "",
+  "en": "An angel of his rank, defeated by mere humans. It should have been impossible.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:6"
@@ -903,7 +903,7 @@
  {
   "id": "17113",
   "jp": "だが、現実に彼は倒された・・",
-  "en": "",
+  "en": "Yet he was, in fact, defeated...",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:6"
@@ -911,7 +911,7 @@
  {
   "id": "17114",
   "jp": "彼は、無力な人間の姿となり、\n再び甦るための眠りについた。",
-  "en": "",
+  "en": "He took the form of a powerless human, and slept until he could rise again.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:6"
@@ -919,7 +919,7 @@
  {
   "id": "17115",
   "jp": "しかし魂がなければ肉体は死ん\nでしまう。そこで、アル・・君\nという人格が生まれたのだ",
-  "en": "",
+  "en": "But without a soul, the body dies. And so a new person was born... You, Al.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:6"
@@ -927,7 +927,7 @@
  {
   "id": "17116",
   "jp": "僕が！？",
-  "en": "",
+  "en": "I was!?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:6"
@@ -935,7 +935,7 @@
  {
   "id": "17117",
   "jp": "そうだ。君は、まだ生まれて８\n歳の子供に過ぎないのだ",
-  "en": "",
+  "en": "Yes. You are no more than a child, born only eight years ago.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:6"
@@ -943,7 +943,7 @@
  {
   "id": "17118",
   "jp": "でも、僕が死ねば？・・・そう\nすれば、カリンたちは・・",
-  "en": "",
+  "en": "But what if I die? ...Then Karin and the others would be safe...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:6"
@@ -951,7 +951,7 @@
  {
   "id": "17119",
   "jp": "先程も言った。我々天上界の者\nは、自ら死ぬことを許されてい\nない",
-  "en": "",
+  "en": "I have already told you. We of heaven are not permitted to die by our own hand.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:6"
@@ -959,7 +959,7 @@
  {
   "id": "17120",
   "jp": "我々！？・・・じゃあ、あなた\nも？",
-  "en": "",
+  "en": "We!? ...Then, you are, too?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:6"
@@ -967,7 +967,7 @@
  {
   "id": "17121",
   "jp": "私は、天上界で至高の座に就き\nながらも、反逆者の汚名を着せ\nられ、",
-  "en": "",
+  "en": "I once held the highest seat in heaven. Yet I was branded a traitor,",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:6"
@@ -975,7 +975,7 @@
  {
   "id": "17122",
   "jp": "戦いに敗れて地に墜とされた者\nだ",
-  "en": "",
+  "en": "defeated in battle, and cast down to the earth.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:6"
@@ -983,7 +983,7 @@
  {
   "id": "17123",
   "jp": "・・以前君が倒したデュマも恐\nらくは、かつて私の旗下で戦い、\n共に墜とされた者なのだろう",
-  "en": "",
+  "en": "...Duma, whom you defeated, likely fought under my banner once. He was cast down with me.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:6"
@@ -991,7 +991,7 @@
  {
   "id": "17124",
   "jp": "だが、私は必ずや天上界に戻っ\nてみせる。そのためには、君の\n力が必要なのだ",
-  "en": "",
+  "en": "But I will return to heaven, whatever it takes. For that, I need your power.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:6"
@@ -999,7 +999,7 @@
  {
   "id": "17125",
   "jp": "僕の力が！？",
-  "en": "",
+  "en": "My power!?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:6"
@@ -1007,7 +1007,7 @@
  {
   "id": "17126",
   "jp": "そ、そんな・・・？",
-  "en": "",
+  "en": "N-No... It can't be...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:6"
@@ -1015,7 +1015,7 @@
  {
   "id": "17127",
   "jp": "さあ、目覚めよ！\nアルヴィース！",
-  "en": "",
+  "en": "Now, awaken! Alvis!",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:6"
@@ -1023,7 +1023,7 @@
  {
   "id": "17128",
   "jp": "何で一気に最上階まで跳ばない\nのよ！？",
-  "en": "",
+  "en": "Why couldn't it just zap us straight to the top floor!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:6"
@@ -1031,7 +1031,7 @@
  {
   "id": "17129",
   "jp": "チックショー！お前ら、アルを\nどうしやがったんだよォッ！？",
-  "en": "",
+  "en": "Dammit! What'd you creeps do with Al!?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:6"
@@ -1039,7 +1039,7 @@
  {
   "id": "17130",
   "jp": "上へ急ぐわよ！",
-  "en": "",
+  "en": "C'mon, we've got to get upstairs!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:43"
@@ -1047,7 +1047,7 @@
  {
   "id": "17131",
   "jp": "ソーンさん！？",
-  "en": "",
+  "en": "Thorn-san!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:43"
@@ -1055,7 +1055,7 @@
  {
   "id": "17132",
   "jp": "ウソだろ？・・・羽が生えてる\nぜ？",
-  "en": "",
+  "en": "You're kidding, right? ...He's got wings.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:43"
@@ -1063,7 +1063,7 @@
  {
   "id": "17133",
   "jp": "すまないが、君たちをこれ以上\n行かせるわけにはいかない",
-  "en": "",
+  "en": "I am sorry, but I cannot let you go any further.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:43"
@@ -1071,7 +1071,7 @@
  {
   "id": "17134",
   "jp": "どうして！？どうして、ソーン\nさんが！",
-  "en": "",
+  "en": "Why!? Why you, Thorn-san!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:43"
@@ -1079,7 +1079,7 @@
  {
   "id": "17135",
   "jp": "アルヴィースは、目覚めたばか\nりだ・・",
-  "en": "",
+  "en": "Alvis has only just awakened...",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:43"
@@ -1087,7 +1087,7 @@
  {
   "id": "17136",
   "jp": "天使とは言え、再び不覚をとる\nやも知れぬ。リスクは排除せね\nばならない",
-  "en": "",
+  "en": "Angel or not, he may blunder a second time. I must remove the risk.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:43"
@@ -1095,7 +1095,7 @@
  {
   "id": "17137",
   "jp": "そんな・・・まさか、ソーンさ\nんがアルを・・・？",
-  "en": "",
+  "en": "No... Thorn-san, you didn't... Did you do something to Al...?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:43"
@@ -1103,7 +1103,7 @@
  {
   "id": "17138",
   "jp": "てめぇッ！アルをどうしたんだ\nよ！？",
-  "en": "",
+  "en": "You creep! What'd you do to Al!?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:43"
@@ -1111,7 +1111,7 @@
  {
   "id": "17139",
   "jp": "知りたくば、俺を倒して見せ\nろ！",
-  "en": "",
+  "en": "If you want to know, then defeat me!",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:43"
@@ -1119,7 +1119,7 @@
  {
   "id": "17140",
   "jp": "ソーンさん・・・どうして？",
-  "en": "",
+  "en": "Thorn-san... Why?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:139"
@@ -1127,7 +1127,7 @@
  {
   "id": "17141",
   "jp": "俺は・・・天に還りたかった・\n・・",
-  "en": "",
+  "en": "I... wanted to return to heaven...",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:139"
@@ -1135,7 +1135,7 @@
  {
   "id": "17142",
   "jp": "行け・・・今なら、お前たちで\nも戦える・・・彼を・・・取り\n戻すがいい・・・",
-  "en": "",
+  "en": "Go... Now, even you can fight him... Take him... back...",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:139"
@@ -1143,7 +1143,7 @@
  {
   "id": "17143",
   "jp": "アルを助けられるの！？",
-  "en": "",
+  "en": "We can save Al!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:139"
@@ -1151,7 +1151,7 @@
  {
   "id": "17144",
   "jp": "本当か！？",
-  "en": "",
+  "en": "For real!?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:139"
@@ -1159,7 +1159,7 @@
  {
   "id": "17145",
   "jp": "急げ・・・時間は、・・残り少\nない・・",
-  "en": "",
+  "en": "Hurry... There is... little time left...",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:139"
@@ -1167,7 +1167,7 @@
  {
   "id": "17146",
   "jp": "誰もいませんね？",
-  "en": "",
+  "en": "There does not seem to be anyone here.",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "17:177"
@@ -1175,7 +1175,7 @@
  {
   "id": "17147",
   "jp": "アルは・・・？",
-  "en": "",
+  "en": "Where's Al...?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:177"
@@ -1183,7 +1183,7 @@
  {
   "id": "17148",
   "jp": "ここにいる",
-  "en": "",
+  "en": "He is here.",
   "box": "dialogue",
   "speaker": "？？？",
   "event": "17:177"
@@ -1191,7 +1191,7 @@
  {
   "id": "17149",
   "jp": "再び会えたな・・・罪人達よ。",
-  "en": "",
+  "en": "So we meet again... sinners.",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "17:177"
@@ -1199,7 +1199,7 @@
  {
   "id": "17150",
   "jp": "まさか、時の番人たるこの私が\n時に弄ばれようとは、思っても\nみなかったぞ・・・",
-  "en": "",
+  "en": "Never did I imagine that I, the keeper of time, should be made the plaything of time...",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "17:177"
@@ -1207,7 +1207,7 @@
  {
   "id": "17151",
   "jp": "天使アルヴィース！・・・",
-  "en": "",
+  "en": "The angel Alvis...!",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "17:177"
@@ -1215,7 +1215,7 @@
  {
   "id": "17152",
   "jp": "アルはどこなの！？",
-  "en": "",
+  "en": "Where's Al!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:177"
@@ -1223,7 +1223,7 @@
  {
   "id": "17153",
   "jp": "クックック・・汝らの目の前に\nいるではないか、愚か者どもめ",
-  "en": "",
+  "en": "Heh heh heh... Does he not stand before your very eyes, fools?",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "17:177"
@@ -1231,7 +1231,7 @@
  {
   "id": "17154",
   "jp": "ウソだ！あたいは信じないぞ！",
-  "en": "",
+  "en": "You're lying! I don't believe it!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:177"
@@ -1239,7 +1239,7 @@
  {
   "id": "17155",
   "jp": "だって、アルは、アルは・・・",
-  "en": "",
+  "en": "'Cause Al... Al's...",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:177"
@@ -1247,7 +1247,7 @@
  {
   "id": "17156",
   "jp": "少女よ・・お前の考えていると\nおりだ。私は、アルであり、ア\nルでない。",
-  "en": "",
+  "en": "Girl... It is as you suspect. I am Al, and I am not Al.",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "17:177"
@@ -1255,7 +1255,7 @@
  {
   "id": "17157",
   "jp": "だが、悲しむことはない。せめ\nてもの慈悲で、父親と同じ所に\n送ってやろう",
-  "en": "",
+  "en": "Yet you need not grieve. As a final mercy, I shall send you to the same place as your father.",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "17:177"
@@ -1263,7 +1263,7 @@
  {
   "id": "17158",
   "jp": "あ、あんた・・\nやっぱりアルじゃない！返せ！\nアルを返せよーーーーっ！！",
-  "en": "",
+  "en": "Y-You... You're not Al after all! Give him back! Give Al BAAACK!!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:177"
@@ -1271,7 +1271,7 @@
  {
   "id": "17159",
   "jp": "アル‼聞こえてるんでしょ！？\nこんな奴に負けたら、承知しな\nいわよ！？",
-  "en": "",
+  "en": "Al!! You can hear me, can't you!? Don't you DARE lose to a guy like him!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:177"
@@ -1279,7 +1279,7 @@
  {
   "id": "17160",
   "jp": "無駄なことだ。人間ごときの卑\n小な意志など、とうに潰れて消\nえ去っているわ",
-  "en": "",
+  "en": "Futile. The paltry will of a mere human was crushed long ago. Naught remains of it.",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "17:177"
@@ -1287,7 +1287,7 @@
  {
   "id": "17161",
   "jp": "・・・さて、そろそろ茶番は終\nわりだ。８年前の借りを返すと\nしよう",
-  "en": "",
+  "en": "...Now, let us bring this farce to its end. I shall repay the debt of eight years ago.",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "17:177"
@@ -1295,7 +1295,7 @@
  {
   "id": "17162",
   "jp": "クックック・・・お前たちがい\nくら私を傷つけようとも、決し\nて私を倒すことはできぬ…",
-  "en": "",
+  "en": "Heh heh heh... Wound me as you may, never shall you strike me down...",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "17:174"
@@ -1303,7 +1303,7 @@
  {
   "id": "17163",
   "jp": "グッ！？",
-  "en": "",
+  "en": "Gh!?",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "17:174"
@@ -1311,7 +1311,7 @@
  {
   "id": "17164",
   "jp": "ヌ・・・ウ・・・貴様、あくま\nでもこの私に刃向かうつもりな\nのか・・・？",
-  "en": "",
+  "en": "Ngh... Rgh... You... Do you still mean to defy me...?",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "17:174"
@@ -1319,7 +1319,7 @@
  {
   "id": "17165",
   "jp": "何が起こったの？",
-  "en": "",
+  "en": "What just happened?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "17:174"
@@ -1327,7 +1327,7 @@
  {
   "id": "17166",
   "jp": "まさか・・・アル！？",
-  "en": "",
+  "en": "Could it be... Al!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:174"
@@ -1335,7 +1335,7 @@
  {
   "id": "17167",
   "jp": "おのれ・・",
-  "en": "",
+  "en": "Curse you...",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "17:174"
@@ -1343,7 +1343,7 @@
  {
   "id": "17168",
   "jp": "ならば、こ奴らを蹴散らしてか\nら、意志の最後の一片まで消し\n去ってくれるわ・・・",
-  "en": "",
+  "en": "Then I shall scatter these wretches first, and afterward erase your will to its very last shred...",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "17:174"
@@ -1351,7 +1351,7 @@
  {
   "id": "17169",
   "jp": "みんな！アルはまだ無事よ！今\nのうちに、もう一度奴を！",
-  "en": "",
+  "en": "You guys! Al's still okay in there! Now's our chance, let's hit Alvis one more time!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:174"
@@ -1359,7 +1359,7 @@
  {
   "id": "17170",
   "jp": "こしゃくな！人間風情が！",
-  "en": "",
+  "en": "Insolence! Mere humans!",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "17:174"
@@ -1367,7 +1367,7 @@
  {
   "id": "17171",
   "jp": "そんな、馬鹿な！この私が、二\n度までも人間風情にやられるな\nど・・・",
-  "en": "",
+  "en": "It cannot be! That I should fall to mere humans, not once, but twice...",
   "box": "dialogue",
   "speaker": "アルヴィース",
   "event": "17:178"
@@ -1384,7 +1384,7 @@
  {
   "id": "17173",
   "jp": "アルぅ・・・しっかりしてくれ\nよ・・・お前が死んだら、あた\nい、あたい・・・",
-  "en": "",
+  "en": "Aaal... C'mon, stay with me... If you die, I... I'll...",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:179"
@@ -1392,7 +1392,7 @@
  {
   "id": "17174",
   "jp": "アル・・・起きて・・・",
-  "en": "",
+  "en": "Al... Wake up...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:179"
@@ -1400,7 +1400,7 @@
  {
   "id": "17175",
   "jp": "う・・・ん・・・",
-  "en": "",
+  "en": "Nn... Mmm...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:179"
@@ -1417,7 +1417,7 @@
  {
   "id": "17177",
   "jp": "あ・・・おはようございます・\n・・",
-  "en": "",
+  "en": "Um... good morning.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:179"
@@ -1425,7 +1425,7 @@
  {
   "id": "17178",
   "jp": "アルぅ・・・お前って奴は・・",
-  "en": "",
+  "en": "Aaal... You big...",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:179"
@@ -1433,7 +1433,7 @@
  {
   "id": "17179",
   "jp": "あ、サーラさん・・・みんなも",
-  "en": "",
+  "en": "Oh, Sarah-san... And everyone else, too.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:179"
@@ -1441,7 +1441,7 @@
  {
   "id": "17180",
   "jp": "お帰り・・・アル",
-  "en": "",
+  "en": "Welcome back... Al.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:179"
@@ -1449,7 +1449,7 @@
  {
   "id": "17181",
   "jp": "真っ暗闇の中で、カリンやサー\nラさんや、皆さんの声が聞こえ\nてた…",
-  "en": "",
+  "en": "In the pitch dark, I could hear your voice, Karin, and Sarah-san's, and everyone's...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:179"
@@ -1457,7 +1457,7 @@
  {
   "id": "17182",
   "jp": "おかげで、アルヴィースと戦う\nことができました",
-  "en": "",
+  "en": "Thanks to that, I was able to fight Alvis.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:179"
@@ -1465,7 +1465,7 @@
  {
   "id": "17183",
   "jp": "お疲れさま",
-  "en": "",
+  "en": "You did great.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:179"
@@ -1473,7 +1473,7 @@
  {
   "id": "17184",
   "jp": "かっ、感動的です・・・",
-  "en": "",
+  "en": "I-It's so moving, it is...",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "17:179"
@@ -1481,7 +1481,7 @@
  {
   "id": "17185",
   "jp": "良かったですね",
-  "en": "",
+  "en": "I am so very glad.",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "17:179"
@@ -1489,7 +1489,7 @@
  {
   "id": "17186",
   "jp": "何はともあれ、めでたしめでた\nしと言うところかしら？",
-  "en": "",
+  "en": "Well, at any rate, I suppose all's well that ends well?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "17:179"
@@ -1497,7 +1497,7 @@
  {
   "id": "17187",
   "jp": "めでたし、めでたし！",
-  "en": "",
+  "en": "All's well! All's well!",
   "box": "dialogue",
   "speaker": "ルル",
   "event": "17:179"
@@ -1505,7 +1505,7 @@
  {
   "id": "17188",
   "jp": "まだだ・・・",
-  "en": "",
+  "en": "Not yet...",
   "box": "dialogue",
   "speaker": "",
   "event": "17:179"
@@ -1513,7 +1513,7 @@
  {
   "id": "17189",
   "jp": "旧き友よ・・・汝の願いを叶え\nよう代わりに、我に今一度の力\nを・・・！",
-  "en": "",
+  "en": "Old friend... I shall grant your wish. In return, lend me your power once more...!",
   "box": "dialogue",
   "speaker": "",
   "event": "17:179"
@@ -1521,7 +1521,7 @@
  {
   "id": "17190",
   "jp": "・・・終わったの？",
-  "en": "",
+  "en": "...Is it over?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:181"
@@ -1529,7 +1529,7 @@
  {
   "id": "17191",
   "jp": "終わったよ・・・すべて",
-  "en": "",
+  "en": "It's over... All of it.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:181"
@@ -1537,7 +1537,7 @@
  {
   "id": "17192",
   "jp": "あ、あたいら、本当に天使を\nやっつけちまったのか！？",
-  "en": "",
+  "en": "D-Did we really just take down an angel!?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:181"
@@ -1545,7 +1545,7 @@
  {
   "id": "17193",
   "jp": "すごいですわ！",
-  "en": "",
+  "en": "Oh my, that was amazing!",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "17:181"
@@ -1553,7 +1553,7 @@
  {
   "id": "17194",
   "jp": "はや〜、びっくりしました",
-  "en": "",
+  "en": "Phewww, that surprised me, it did!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "17:181"
@@ -1561,7 +1561,7 @@
  {
   "id": "17195",
   "jp": "きっと・・・あの人のおかげだ\nよ",
-  "en": "",
+  "en": "I'm sure... it was thanks to him.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:181"
@@ -1569,7 +1569,7 @@
  {
   "id": "17196",
   "jp": "色々と迷惑をかけてしまったな\n・・・",
-  "en": "",
+  "en": "I have caused you a great deal of trouble...",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:181"
@@ -1577,7 +1577,7 @@
  {
   "id": "17197",
   "jp": "そんな・・・ソーンさんこそ、\n僕たちを助けてくれたじゃあり\nませんか。",
-  "en": "",
+  "en": "Not at all... You're the one who helped us, Thorn-san.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:181"
@@ -1585,7 +1585,7 @@
  {
   "id": "17198",
   "jp": "だって、僕たちの力だけで、天\n使を倒せたはずがないんですか\nら・・・",
-  "en": "",
+  "en": "After all, we could never have defeated an angel with our strength alone...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:181"
@@ -1593,7 +1593,7 @@
  {
   "id": "17199",
   "jp": "これ以上、奴に協力する義理も\nなかったのでな",
-  "en": "",
+  "en": "I no longer owed him any further help. That is all.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:181"
@@ -1601,7 +1601,7 @@
  {
   "id": "17200",
   "jp": "これから、ソーンさんはどこへ\n行くんですか？",
-  "en": "",
+  "en": "Where will you go now, Thorn-san?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:181"
@@ -1609,7 +1609,7 @@
  {
   "id": "17201",
   "jp": "天上界を目指す。君たちに倒さ\nれることも、天上界へ還る方法\nの一つなのだよ",
-  "en": "",
+  "en": "I will make for heaven. To be defeated by you is also one of the ways to return there.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:181"
@@ -1626,7 +1626,7 @@
  {
   "id": "17203",
   "jp": "完全に甦るには、長い時が必要\nだろうし、償わねばならないこ\nともたくさんあるが…",
-  "en": "",
+  "en": "It will take a long time before I fully rise again. And there is much I must atone for...",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:181"
@@ -1634,7 +1634,7 @@
  {
   "id": "17204",
   "jp": "きっと、やり遂げられるだろう",
-  "en": "",
+  "en": "But I am sure I will see it through.",
   "box": "dialogue",
   "speaker": "ソーン",
   "event": "17:181"
@@ -1642,7 +1642,7 @@
  {
   "id": "17205",
   "jp": "こんな私でも、共に歩んでくれ\nる者がいるから・・・",
-  "en": "",
+  "en": "For even I have someone who will walk beside me...",
   "box": "dialogue",
   "speaker": "",
   "event": "17:181"
@@ -1650,7 +1650,7 @@
  {
   "id": "17206",
   "jp": "さらばだ、我が旧き友よ・・も\nう、二度と会うことはあるまい",
-  "en": "",
+  "en": "Farewell, my old friend... We shall never meet again.",
   "box": "dialogue",
   "speaker": "",
   "event": "17:181"
@@ -1658,7 +1658,7 @@
  {
   "id": "17207",
   "jp": "もう天使さん出て来ないの？",
-  "en": "",
+  "en": "Aren't the angels gonna come out anymore?",
   "box": "dialogue",
   "speaker": "ルル",
   "event": "17:181"
@@ -1666,7 +1666,7 @@
  {
   "id": "17208",
   "jp": "そうよ。\nみんなお家へ帰っちゃったの",
-  "en": "",
+  "en": "That's right. They've all gone home now.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "17:181"
@@ -1674,7 +1674,7 @@
  {
   "id": "17209",
   "jp": "ルルも、パパの所に帰りたい・\n・・",
-  "en": "",
+  "en": "Lulu wants to go home to Papa, too...",
   "box": "dialogue",
   "speaker": "ルル",
   "event": "17:181"
@@ -1682,7 +1682,7 @@
  {
   "id": "17210",
   "jp": "帰りましょう。私たちの家へ",
-  "en": "",
+  "en": "Let's go home. To our very own home.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "17:181"
@@ -1690,7 +1690,7 @@
  {
   "id": "17211",
   "jp": "ところで・・・どうやって帰る\nんだ？",
-  "en": "",
+  "en": "So, uh... how're we gonna get home?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "17:181"
@@ -1698,7 +1698,7 @@
  {
   "id": "17212",
   "jp": "そうね。それに、ここをこのま\nまにしておいていいものかしら\nね？",
-  "en": "",
+  "en": "Good question. And is it really all right to leave this place as it is, I wonder?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "17:181"
@@ -1706,7 +1706,7 @@
  {
   "id": "17213",
   "jp": "天使は不滅ですけれど、甦るの\nは数百年、数千年後です。",
-  "en": "",
+  "en": "Angels never perish, but it will be hundreds or thousands of years before they rise again.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:181"
@@ -1714,7 +1714,7 @@
  {
   "id": "17214",
   "jp": "地上の扉を開けられる者は他に\nいませんから、放置しておいて\nも差し支えないでしょう",
-  "en": "",
+  "en": "No one else can open the earthly door, so I think it will do no harm to leave it as it is.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:181"
@@ -1722,7 +1722,7 @@
  {
   "id": "17215",
   "jp": "僕には、もう何の力もありませ\nん・・・",
-  "en": "",
+  "en": "I don't have any power left...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:181"
@@ -1730,7 +1730,7 @@
  {
   "id": "17216",
   "jp": "けれど、ここからなら一度だけ\n好きな時間、好きな場所へ行く\nことはできると思います",
-  "en": "",
+  "en": "But from here, I think we can go, just once, to any time and any place we like.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:181"
@@ -1738,7 +1738,7 @@
  {
   "id": "17217",
   "jp": "一度出たら、もう二度と戻って\n来れないのね",
-  "en": "",
+  "en": "And once we leave, we can never come back here, can we?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "17:181"
@@ -1746,7 +1746,7 @@
  {
   "id": "17218",
   "jp": "そうです。さあ、皆さんで行き\nたい時間、行きたい場所を思い\n浮かべて下さい・・",
-  "en": "",
+  "en": "That's right. Now, everyone, please picture the time and the place where you want to go...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:181"
@@ -1754,7 +1754,7 @@
  {
   "id": "17219",
   "jp": "そこが、僕たちの帰る場所です",
-  "en": "",
+  "en": "That is the place we return to. Our home.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "17:181"
@@ -1762,7 +1762,7 @@
  {
   "id": "17220",
   "jp": "なぜなら、今や君は、アルと言\nう一人の人間なのだから・・・",
-  "en": "",
+  "en": "For you are now a human being, a man named Al...",
   "box": "dialogue",
   "speaker": "",
   "event": "17:181"

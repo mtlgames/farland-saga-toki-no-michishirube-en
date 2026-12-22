@@ -1,0 +1,32 @@
+# Speaker nameplates in the dialogue box, 72 px wide, up to 3 lines. Columns: tools/gfx.py
+4278	2	0	66	45	l	Cook	ink=77 clear=all top=0
+4279	2	0	66	45	l	Waitress	ink=77 clear=all top=0
+4280	1	0	67	45	l	Sailor	ink=77 clear=all top=0
+4281	2	0	66	45	l	Thug A	ink=77 clear=all top=0
+4282	2	0	66	45	l	Thug B	ink=77 clear=all top=0
+4283	1	0	67	45	l	Thugs	ink=77 clear=all top=0
+4284	1	0	67	45	l	Everyone	ink=77 clear=all top=0
+4285	2	0	66	45	l	Elizabeth	ink=77 clear=all top=0
+4286	2	0	66	45	l	Kashim	ink=77 clear=all top=0
+4287	2	0	66	45	l	Nora	ink=77 clear=all top=0
+4288	2	0	66	45	l	Sarah &	ink=77 clear=all top=0
+4288	2	17	66	13	l	Alice &	ink=77
+4288	2	33	66	13	l	Radish	ink=77
+4289	1	0	67	45	l	Announcer	ink=77 clear=all top=0
+4290	2	0	66	45	l	Julia	ink=77 clear=all top=0
+4291	1	0	67	45	l	Blacksmith	ink=77 clear=all top=0
+4292	2	0	66	45	l	Viper	ink=77 clear=all top=0
+4293	1	0	67	45	l	Crewman	ink=77 clear=all top=0
+4294	2	0	66	45	l	Thug	ink=77 clear=all top=0
+4295	2	0	66	45	l	Sarah &	ink=77 clear=all top=0
+4295	2	17	66	13	l	Radish	ink=77
+4296	2	0	66	45	l	Punk A	ink=77 clear=all top=0
+4297	2	0	66	45	l	Punk B	ink=77 clear=all top=0
+4298	1	0	67	45	l	Thief	ink=77 clear=all top=0
+4299	1	0	67	45	l	Sleepless	ink=77 clear=all top=0
+4299	1	17	67	13	l	Thug	ink=77
+4300	2	0	66	45	l	Guildmaster	ink=77 clear=all top=0
+4301	2	0	66	45	l	Sarah's	ink=77 clear=all top=0
+4301	2	17	66	13	l	Father	ink=77
+4302	2	0	66	45	l	Karin &	ink=77 clear=all top=0
+4302	2	17	66	13	l	Al	ink=77

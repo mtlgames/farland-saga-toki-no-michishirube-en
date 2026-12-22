@@ -104,6 +104,8 @@ def double(ink):
 
 def picture(box, text, shape):
     x, y, scale = START.get(box, STRIP)
+    if box == "name_wa":  # right-aligned: "reached" or "learned" follows it in the window art (gfx/ui.tsv 1196, 1197)
+        x += boxes()[box][0] - font.width(text)
     if scale == 1:
         return font.draw(fit(box, text), shape, x, y)
     small = font.draw(fit(box, text), (shape[0] // scale, shape[1] // scale), x // scale, y // scale)

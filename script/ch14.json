@@ -2,7 +2,7 @@
  {
   "id": "14001",
   "jp": "・・・静かだね",
-  "en": "",
+  "en": "...It's quiet, isn't it?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "14:0"
@@ -19,7 +19,7 @@
  {
   "id": "14003",
   "jp": "見えたぞーっ！海賊だぁっ！！",
-  "en": "",
+  "en": "There they aaare! It's PIRAAATES!!",
   "box": "dialogue",
   "speaker": "船員",
   "event": "14:0"
@@ -27,7 +27,7 @@
  {
   "id": "14004",
   "jp": "どうやら、出番みたいだぜ",
-  "en": "",
+  "en": "Looks like we're on, buddy.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "14:0"
@@ -35,7 +35,7 @@
  {
   "id": "14005",
   "jp": "行こう！",
-  "en": "",
+  "en": "Let's go!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "14:0"
@@ -43,7 +43,7 @@
  {
   "id": "14006",
   "jp": "ゲッゲッ・・『鍵』、来た・・\n作戦通り・・・俺、天才？",
-  "en": "",
+  "en": "Geh heh... The \"Key,\" it comes... J-Just like, my plan... Am I, genius?",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "14:0"
@@ -51,7 +51,7 @@
  {
   "id": "14007",
   "jp": "無駄なこと・・・ま、まだわか\nらない？お、お前たち、カバ・\n・違う、バカ",
-  "en": "",
+  "en": "No use... S-S-Still, don't get it? Y-You lot are, morals... no. Morons.",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "14:141"
@@ -59,7 +59,7 @@
  {
   "id": "14008",
   "jp": "ゲ、ゲゲッ！・・俺の作戦・・\n・何か、おかしかった？",
-  "en": "",
+  "en": "G-Geh!? ...M-My plan... Something, wrong, with it?",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "14:143"
@@ -67,7 +67,7 @@
  {
   "id": "14009",
   "jp": "…海の上、誘い出す・・『鍵』、\n逃げられない",
-  "en": "",
+  "en": "...Lure them, out to sea... Then the \"Key,\" c-cannot escape, yes.",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "14:143"
@@ -75,7 +75,7 @@
  {
   "id": "14010",
   "jp": "あ・・・俺も、逃げられ、ない\n・・",
-  "en": "",
+  "en": "Oh... I, c-cannot escape... either...",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "14:143"
@@ -83,7 +83,7 @@
  {
   "id": "14011",
   "jp": "やったの？",
-  "en": "",
+  "en": "Did we get him?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "14:143"
@@ -91,7 +91,7 @@
  {
   "id": "14012",
   "jp": "すごいぜ、アル！",
-  "en": "",
+  "en": "Damn, Al! That was awesome!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "14:143"
@@ -99,7 +99,7 @@
  {
   "id": "14013",
   "jp": "ゲッゲッ・・もう、遅い・・お\n前、と、同調・・した・・・",
-  "en": "",
+  "en": "Geh heh... T-Too, late... I am, in tune... with you, yes...",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "14:43"
@@ -107,7 +107,7 @@
  {
   "id": "14014",
   "jp": "やめて・・・やめてください・\n・・",
-  "en": "",
+  "en": "Stop... Please, stop it...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "14:43"
@@ -115,7 +115,7 @@
  {
   "id": "14015",
   "jp": "アル！？どうしたの！？",
-  "en": "",
+  "en": "Al!? What's wrong!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "14:43"
@@ -123,7 +123,7 @@
  {
   "id": "14016",
   "jp": "この空間に、いる限り・・・に\n逃げられない・・・さあ・・・\n『扉』、を・・・開け・・・",
-  "en": "",
+  "en": "As long as, you are, in this space... you c-cannot, escape... Now... the \"Door\"... o-open, it...",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "14:43"
@@ -131,7 +131,7 @@
  {
   "id": "14017",
   "jp": "だめ・・だ・・そんなことをし\nたら・・みんな・・が・・・",
-  "en": "",
+  "en": "I... can't... If I do that... everyone... will be...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "14:43"
@@ -139,7 +139,7 @@
  {
   "id": "14018",
   "jp": "か、還る・・・おお俺たちの・\n・・本来の居場所に・・・",
-  "en": "",
+  "en": "G-Go, home... W-W-We go back... to where, we belong...",
   "box": "dialogue",
   "speaker": "デュマ",
   "event": "14:43"
@@ -147,7 +147,7 @@
  {
   "id": "14019",
   "jp": "やめ・・・",
-  "en": "",
+  "en": "Stop...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "14:43"
@@ -155,7 +155,7 @@
  {
   "id": "14020",
   "jp": "やめろーーーーっ！！",
-  "en": "",
+  "en": "STOOOOOP!!",
   "box": "dialogue",
   "speaker": "アル",
   "event": "14:43"
@@ -163,7 +163,7 @@
  {
   "id": "14021",
   "jp": "どうした？何の騒ぎだ！？",
-  "en": "",
+  "en": "What is it? What's all this commotion!?",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "14:43"
@@ -171,7 +171,7 @@
  {
   "id": "14022",
   "jp": "・・・どうやら、カリンたちが\nデュマを倒したらしいんですが\n・・・",
-  "en": "",
+  "en": "...Well, Boss, looks like Karin and her lot went and beat Duma, but...",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "14:43"
@@ -179,7 +179,7 @@
  {
   "id": "14023",
   "jp": "そいつはすごい！で、彼女たち\nは？",
-  "en": "",
+  "en": "That's fantastic! So where are they?",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "14:43"
@@ -187,7 +187,7 @@
  {
   "id": "14024",
   "jp": "そ、それが・・いきなりピカッ\nと光って・・・",
-  "en": "",
+  "en": "Th-That's the thing, Boss... There was this flash, outta nowhere...",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "14:43"
@@ -195,7 +195,7 @@
  {
   "id": "14025",
   "jp": "何があったんだ！？はっきり言\nえ！",
-  "en": "",
+  "en": "What happened!? Out with it!",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "14:43"
@@ -203,7 +203,7 @@
  {
   "id": "14026",
   "jp": "みんな、消えちまったんです・\n・・",
-  "en": "",
+  "en": "They're gone, Boss. The whole lot of 'em just vanished...",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "14:43"

@@ -2,7 +2,7 @@
  {
   "id": "9001",
   "jp": "ついにこの日がやって来た・・・",
-  "en": "",
+  "en": "The day has come at last...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "9:0"
@@ -10,7 +10,7 @@
  {
   "id": "9002",
   "jp": "待っていた甲斐があったってモ\nンだな",
-  "en": "",
+  "en": "Sure was worth the wait, huh?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "9:0"
@@ -18,7 +18,7 @@
  {
   "id": "9003",
   "jp": "アリス、がんばります！",
-  "en": "",
+  "en": "I, Alice, shall do my very best!",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "9:0"
@@ -26,7 +26,7 @@
  {
   "id": "9004",
   "jp": "ふえぇ〜、やっぱりやるんです\nかぁ？",
-  "en": "",
+  "en": "Awww... So we really are doing this after all, are we?",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "9:0"
@@ -34,7 +34,7 @@
  {
   "id": "9005",
   "jp": "いったい今日は何があるの？",
-  "en": "",
+  "en": "What in the world is happening today?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "9:0"
@@ -42,7 +42,7 @@
  {
   "id": "9006",
   "jp": "は、はぁ・・・",
-  "en": "",
+  "en": "U-Um, well...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "9:0"
@@ -50,7 +50,7 @@
  {
   "id": "9007",
   "jp": "栄冠はボクたちのためにある！\nみんなっ！がんばろー！！",
-  "en": "",
+  "en": "That crown was MADE for us! C'mon, you guys! Let's go get it!!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "9:0"
@@ -58,7 +58,7 @@
  {
   "id": "9008",
   "jp": "おお〜〜〜っ！",
-  "en": "",
+  "en": "YEEEAAAH!",
   "box": "dialogue",
   "speaker": "サーラ＆アリス＆ラディッシュ",
   "event": "9:0"
@@ -66,7 +66,7 @@
  {
   "id": "9009",
   "jp": "お〜・・・",
-  "en": "",
+  "en": "Yeeeah...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "9:0"
@@ -74,7 +74,7 @@
  {
   "id": "9010",
   "jp": "誰もいない・・・",
-  "en": "",
+  "en": "Nobody's here...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "9:35"
@@ -82,7 +82,7 @@
  {
   "id": "9011",
   "jp": "って、こんなところで油を売っ\nてる場合じゃなーい！",
-  "en": "",
+  "en": "Wait, this is no time to be goofing off in a place like thiiis!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "9:35"
@@ -90,7 +90,7 @@
  {
   "id": "9012",
   "jp": "うおおっ！\n買うのか？買うのか？",
-  "en": "",
+  "en": "WHOOOA! You buying? Are you BUYING?",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "9:8"
@@ -107,7 +107,7 @@
  {
   "id": "9014",
   "jp": "買うなら早く買ってくれえ！\n急がないと始まってしまうぅ！",
-  "en": "",
+  "en": "If you're buying, then buy it QUICK! Hurry, or it's gonna start without meee!",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "9:8"
@@ -115,7 +115,7 @@
  {
   "id": "9015",
   "jp": "早く買ってくれえぇ！",
-  "en": "",
+  "en": "Hurry up and BUYYY!",
   "box": "dialogue",
   "speaker": "まっする親父",
   "event": "9:94"
@@ -132,7 +132,7 @@
  {
   "id": "9017",
   "jp": "あああ、早く水着に着替えて行\nかないと、棄権になってしまう\nわあぁっ！",
-  "en": "",
+  "en": "Aaah, hon, if I don't get into my swimsuit and get over there, they'll count me ooout!",
   "box": "dialogue",
   "speaker": "ショップ姉ちゃん",
   "event": "9:16"
@@ -140,7 +140,7 @@
  {
   "id": "9018",
   "jp": "いらっしゃいませぇ！ああああ\nあ水着はどこだったかしら？",
-  "en": "",
+  "en": "Welcooome! Aaaaah, now where did I put that swimsuit, hon?",
   "box": "dialogue",
   "speaker": "ショップ姉ちゃん",
   "event": "9:96"
@@ -148,7 +148,7 @@
  {
   "id": "9019",
   "jp": "やあ、私も後で見に行くよ",
-  "en": "",
+  "en": "Hey there. I'll be coming along to watch later, too.",
   "box": "dialogue",
   "speaker": "マスター",
   "event": "9:7"
@@ -156,7 +156,7 @@
  {
   "id": "9020",
   "jp": "さあ、行くわよっ！",
-  "en": "",
+  "en": "C'mon, let's GO!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "9:6"
@@ -164,7 +164,7 @@
  {
   "id": "9021",
   "jp": "イェイ！今年も暑い夏がやって\nきたぜ！みんな！準備はいいか\nい？",
-  "en": "",
+  "en": "Yeah! Another hot, hot summer has rolled into town! Everybody! Are you ready?",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -172,7 +172,7 @@
  {
   "id": "9022",
   "jp": "オーケー！！それじゃあ、今年\nも浜開き恒例、ミス・アトラク\nタコンテストを始めるぜっ！！",
-  "en": "",
+  "en": "Okaaay!! Then let's kick off our beach opening tradition, the Miss Atracta Contest!!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -180,7 +180,7 @@
  {
   "id": "9023",
   "jp": "さあて、栄冠を手にするのは誰\nか？行ってみよー、レッツゴー！！",
-  "en": "",
+  "en": "Now then, who's gonna take home the crown? Here we go, let's gooo!!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -188,7 +188,7 @@
  {
   "id": "9024",
   "jp": "スタートを飾るエントリーナン\nバー１、ウェイトレスの花、\nジュリアちゃんだあ！",
-  "en": "",
+  "en": "Kicking things off is entry number one! The fairest flower of all waitresses, it's Julia-chan!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -196,7 +196,7 @@
  {
   "id": "9025",
   "jp": "それじゃ、色々聞いてみよう！\nこのコンテストに参加したきっ\nかけは？",
-  "en": "",
+  "en": "All right, let's ask her a few things! What made you enter this contest?",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -204,7 +204,7 @@
  {
   "id": "9026",
   "jp": "ミスアトラクタに選ばれたら、\nバイト料を上げていただけると\n店長に言われましたので・・",
-  "en": "",
+  "en": "The manager informed me that my wages would be raised if I were chosen as Miss Atracta.",
   "box": "dialogue",
   "speaker": "ウェイトレス",
   "event": "9:6"
@@ -212,7 +212,7 @@
  {
   "id": "9027",
   "jp": "なるほど！では、何か一言",
-  "en": "",
+  "en": "I see! And do you have a few words for us?",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -220,7 +220,7 @@
  {
   "id": "9028",
   "jp": "カフェ『Ｌｏｖｅ＆Ｐｅａｃｅ』\nをよろしくお願いします",
-  "en": "",
+  "en": "We look forward to serving you at Cafe \"Love & Peace.\"",
   "box": "dialogue",
   "speaker": "ウェイトレス",
   "event": "9:6"
@@ -228,7 +228,7 @@
  {
   "id": "9029",
   "jp": "ありがとう！",
-  "en": "",
+  "en": "Thank you!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -236,7 +236,7 @@
  {
   "id": "9030",
   "jp": "オッケェ！審査員代表は、抽選\nで選ばれたアトラクタの暑苦し\nい、もとい、熱い奴らだ。",
-  "en": "",
+  "en": "Okaaay! Our judges were drawn by lottery: the sweatiest, I mean, the HOTTEST guys in Atracta!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -244,7 +244,7 @@
  {
   "id": "9031",
   "jp": "早速感想を聞いてみよう。\nヘイ！",
-  "en": "",
+  "en": "Let's find out what they think right away. Hey!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -252,7 +252,7 @@
  {
   "id": "9032",
   "jp": "ウェイトレス姿もいいが、水着\nも素敵だ",
-  "en": "",
+  "en": "She's lovely as a waitress, but she's just as ravishing in a swimsuit.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "9:6"
@@ -260,7 +260,7 @@
  {
   "id": "9033",
   "jp": "うむ",
-  "en": "",
+  "en": "Hmm. Indeed.",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "9:6"
@@ -277,7 +277,7 @@
  {
   "id": "9035",
   "jp": "サンキュウ！それじゃあ、どん\nどん行ってみよお！",
-  "en": "",
+  "en": "Thaaank you! All right, let's keep 'em coming!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -285,7 +285,7 @@
  {
   "id": "9036",
   "jp": "２番手は、南国からやってきた\n小麦色の悪魔！サーラちゃんだ\nあ！",
-  "en": "",
+  "en": "Number two! The bronze-skinned devil from the southern lands! Iiit's Sarah-chan!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -293,7 +293,7 @@
  {
   "id": "9037",
   "jp": "では、何か一言",
-  "en": "",
+  "en": "So, do you have a few words for us?",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -301,7 +301,7 @@
  {
   "id": "9038",
   "jp": "みんな！あたいに投票してくれ\nよな！",
-  "en": "",
+  "en": "Hey, everybody! Ya better vote for me!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "9:6"
@@ -309,7 +309,7 @@
  {
   "id": "9039",
   "jp": "ストレートなコメントありがと\nうっ！",
-  "en": "",
+  "en": "Now that's what I call straight to the point! Thaaank you!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -317,7 +317,7 @@
  {
   "id": "9040",
   "jp": "それでは審査員！",
-  "en": "",
+  "en": "And now, judges!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -325,7 +325,7 @@
  {
   "id": "9041",
   "jp": "健康的な女の子はいいねえ",
-  "en": "",
+  "en": "Ahh, there's nothing like a girl in the bloom of health.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "9:6"
@@ -351,7 +351,7 @@
  {
   "id": "9044",
   "jp": "サンキュウ！\n次、行ってみよおっ",
-  "en": "",
+  "en": "Thaaank you! Next up, let's gooo!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -359,7 +359,7 @@
  {
   "id": "9045",
   "jp": "３番手は、雑貨屋のマドンナ、\n・・・・",
-  "en": "",
+  "en": "Number three! The dream girl of the general store...",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -376,7 +376,7 @@
  {
   "id": "9047",
   "jp": "あのー・・・お名前、これでい\nいんですか？",
-  "en": "",
+  "en": "Um... this name you put down. Is this really the one you want?",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -384,7 +384,7 @@
  {
   "id": "9048",
   "jp": "いいのよっ！",
-  "en": "",
+  "en": "It's FINE, hon!",
   "box": "dialogue",
   "speaker": "？？？",
   "event": "9:6"
@@ -392,7 +392,7 @@
  {
   "id": "9049",
   "jp": "３番手、雑貨屋のマドンナ、\nショップ姉ちゃんっ！",
-  "en": "",
+  "en": "Number three! The dream girl of the general store, Shooop Gal!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -400,7 +400,7 @@
  {
   "id": "9050",
   "jp": "あの〜、ホントのお名前は何と\nおっしゃるので？",
-  "en": "",
+  "en": "Um... And what might your real name be, ma'am?",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -408,7 +408,7 @@
  {
   "id": "9051",
   "jp": "いーじゃない。美しければそん\nなこと",
-  "en": "",
+  "en": "Oh, who cares, hon? When you're beautiful, a little thing like that doesn't matter.",
   "box": "dialogue",
   "speaker": "ショップ姉ちゃん",
   "event": "9:6"
@@ -416,7 +416,7 @@
  {
   "id": "9052",
   "jp": "確かに！では、何か一言",
-  "en": "",
+  "en": "You said it! So, do you have a few words for us?",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -424,7 +424,7 @@
  {
   "id": "9053",
   "jp": "あたしに投票しないと、ハーブ\nを値上げするわよん",
-  "en": "",
+  "en": "If you don't vote for me, hon, the price of herbs is going up!",
   "box": "dialogue",
   "speaker": "ショップ姉ちゃん",
   "event": "9:6"
@@ -432,7 +432,7 @@
  {
   "id": "9054",
   "jp": "クーッ！こいつぁ投票しないと、\nこの街の観光収入が大ダメージ\nだぁ！",
-  "en": "",
+  "en": "Oooh! If we don't vote for this one, the city's tourist trade is gonna take a massive hit!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -440,7 +440,7 @@
  {
   "id": "9055",
   "jp": "オッケー！審査員！",
-  "en": "",
+  "en": "Okaaay! Judges!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -448,7 +448,7 @@
  {
   "id": "9056",
   "jp": "ハーブもいいが、君が欲しい",
-  "en": "",
+  "en": "Herbs are all very well, but it's you I want.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "9:6"
@@ -456,7 +456,7 @@
  {
   "id": "9057",
   "jp": "う〜む",
-  "en": "",
+  "en": "Hmmmm. Indeed.",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "9:6"
@@ -473,7 +473,7 @@
  {
   "id": "9059",
   "jp": "サンキュウ！よぉし次行こ、\n次！",
-  "en": "",
+  "en": "Thaaank you! Aaall right, next, next!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -481,7 +481,7 @@
  {
   "id": "9060",
   "jp": "４番手っ！温室育ちの汚れなき\n一輪の花、アリスちゃあぁん！",
-  "en": "",
+  "en": "Number four! A single spotless flower, raised in a hothouse! Aaalice-chan!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -489,7 +489,7 @@
  {
   "id": "9061",
   "jp": "緊張しているようだけど、何か\n一言",
-  "en": "",
+  "en": "You look a little nervous there, but do you have a few words for us?",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -506,7 +506,7 @@
  {
   "id": "9063",
   "jp": "クーッ！初々しくてグッド！\n年柄もなくときめいちゃったよ",
-  "en": "",
+  "en": "Oooh! So fresh and innocent! Good! She's got my heart fluttering, and at my age, too!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -514,7 +514,7 @@
  {
   "id": "9064",
   "jp": "どうかな？審査員！",
-  "en": "",
+  "en": "How about it, judges?",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -522,7 +522,7 @@
  {
   "id": "9065",
   "jp": "少年の頃を思い出すね",
-  "en": "",
+  "en": "She takes me back to my boyhood days.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "9:6"
@@ -530,7 +530,7 @@
  {
   "id": "9066",
   "jp": "あうあうあう・・・",
-  "en": "",
+  "en": "Abababababa...",
   "box": "dialogue",
   "speaker": "マクドガル",
   "event": "9:6"
@@ -547,7 +547,7 @@
  {
   "id": "9068",
   "jp": "感動で声も出ないようだぜ！\nオッケー、次っ！",
-  "en": "",
+  "en": "Looks like he's so moved he can't even speak! Okaaay, next!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -555,7 +555,7 @@
  {
   "id": "9069",
   "jp": "まだまだ来るぜ！お次は、屋根\nの上の女王、カトリーヌちゃあ\nん！",
-  "en": "",
+  "en": "We're not done yet! Next, the queen of the rooftops, Catherine-chaaan!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -563,7 +563,7 @@
  {
   "id": "9070",
   "jp": "誰か、つまみ出せ",
-  "en": "",
+  "en": "Somebody throw that out.",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -571,7 +571,7 @@
  {
   "id": "9071",
   "jp": "オッケェ！気を取り直していっ\nてみよう！",
-  "en": "",
+  "en": "Okaaay! Let's shake that off and get right back to it!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -579,7 +579,7 @@
  {
   "id": "9072",
   "jp": "次は注目だ！その姿は、まさに\nビーチに舞い降りた天使！セイ\nレーンのラディッシュ！！",
-  "en": "",
+  "en": "Keep your eyes on this one! She's an angel come down to the beach! Radish the Siren!!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -587,7 +587,7 @@
  {
   "id": "9073",
   "jp": "ひ〜ん、あたしは鳥じゃありま\nせえぇん！\n食べないでくださあぁい！",
-  "en": "",
+  "en": "Waaah, I'm not a bird, I'm nooot! Please don't eat meee!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "9:6"
@@ -595,7 +595,7 @@
  {
   "id": "9074",
   "jp": "誰か！さっさと捕まえて海に捨\nててこい！",
-  "en": "",
+  "en": "Somebody! Hurry up and catch that cat and dump it in the sea!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -603,7 +603,7 @@
  {
   "id": "9075",
   "jp": "さあ、お祭りもいよいよ大詰め\nだ！",
-  "en": "",
+  "en": "All right, folks, our party is heading for the grand finale!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -611,7 +611,7 @@
  {
   "id": "9076",
   "jp": "最後に登場するのは、エントリ\nヒの爆発娘、カリンちゃん\nだあぁっ！！",
-  "en": "",
+  "en": "Last but not least, the bombshell of Entrich! Iiiiit's Karin-chan!!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -619,7 +619,7 @@
  {
   "id": "9077",
   "jp": "派手な登場ですねぇ。\n今のはいったい何なんですか？",
-  "en": "",
+  "en": "That was quite the flashy entrance. What in the world WAS that just now?",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -627,7 +627,7 @@
  {
   "id": "9078",
   "jp": "燃えるいい女よ。オホホホホホ",
-  "en": "",
+  "en": "Just one red-hot woman, on fire! Oh ho ho ho ho ho!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "9:6"
@@ -635,7 +635,7 @@
  {
   "id": "9079",
   "jp": "うーん、ベタベタだけど\nグッド！",
-  "en": "",
+  "en": "Mmm, corny as can be, but good!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -643,7 +643,7 @@
  {
   "id": "9080",
   "jp": "では、審査員！",
-  "en": "",
+  "en": "And now, judges!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -651,7 +651,7 @@
  {
   "id": "9081",
   "jp": "その炎で、世界中の男性のハー\nトを焦がして欲しい",
-  "en": "",
+  "en": "With those flames of yours, I'd have you set the heart of every man in the world ablaze.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "9:6"
@@ -677,7 +677,7 @@
  {
   "id": "9084",
   "jp": "サンキュウ！一人は完全に燃え\n尽きちまったようだぜ！",
-  "en": "",
+  "en": "Thaaank you! Looks like one of 'em has completely burned out!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -685,7 +685,7 @@
  {
   "id": "9085",
   "jp": "オーケー！！それでは、審査に\n移るとしよう。みんなっ、手元\nに用紙は行ってるかい？",
-  "en": "",
+  "en": "Okaaay!! Then it's time for the judging. Everybody! Have you all got your ballots?",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -693,7 +693,7 @@
  {
   "id": "9086",
   "jp": "そいつに、一番ハートにビンビ\nン来た彼女の名前を書いてくれ。",
-  "en": "",
+  "en": "Write down the name of the girl who sent the biggest jolt right through your heart!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -701,7 +701,7 @@
  {
   "id": "9087",
   "jp": "それじゃあ、結果発表までシー\nユーアゲーン！",
-  "en": "",
+  "en": "All right, until we announce the results, see you agaaain!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -709,7 +709,7 @@
  {
   "id": "9088",
   "jp": "さーて、どうやら投票の集計も\n終わったようだ。それでは発表\nするぜ！",
-  "en": "",
+  "en": "Aaall right, looks like the votes have been counted. Time to announce the winner!",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -717,7 +717,7 @@
  {
   "id": "9089",
   "jp": "今年の、ミス・アトラクタは！？",
-  "en": "",
+  "en": "And this year's Miss Atracta is...!?",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -725,7 +725,7 @@
  {
   "id": "9090",
   "jp": "なっ、何だ！？",
-  "en": "",
+  "en": "W-What the!?",
   "box": "dialogue",
   "speaker": "司会者",
   "event": "9:6"
@@ -733,7 +733,7 @@
  {
   "id": "9091",
   "jp": "なっ、何なんですか？これ？",
-  "en": "",
+  "en": "W-What is it? What are those things?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "9:6"
@@ -741,7 +741,7 @@
  {
   "id": "9092",
   "jp": "馬鹿な！？まだそんな時期では\nないはずだ！？",
-  "en": "",
+  "en": "Impossible!? It shouldn't be that time of year yet!",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "9:6"
@@ -749,7 +749,7 @@
  {
   "id": "9093",
   "jp": "アル君、至急君たちに依頼した\nい。",
-  "en": "",
+  "en": "Al-kun, I have an urgent job for you all.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "9:6"
@@ -757,7 +757,7 @@
  {
   "id": "9094",
   "jp": "我々がみんなを避難させる間、\nここで上陸を食い止めて欲しい",
-  "en": "",
+  "en": "While we get everyone to safety, I want you to stop them from coming ashore here.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "9:6"
@@ -765,7 +765,7 @@
  {
   "id": "9095",
   "jp": "わ、わかりました！",
-  "en": "",
+  "en": "Y-Yes, sir!",
   "box": "dialogue",
   "speaker": "アル",
   "event": "9:6"
@@ -773,7 +773,7 @@
  {
   "id": "9096",
   "jp": "何だか、とんでもないことに\nなっちゃったわね",
-  "en": "",
+  "en": "Boy, this has turned into one crazy mess, huh?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "9:6"
@@ -781,7 +781,7 @@
  {
   "id": "9097",
   "jp": "捕まえて、カニ鍋にしてやろー\nぜ？",
-  "en": "",
+  "en": "Whaddaya say we catch 'em and make crab hot pot?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "9:6"
@@ -789,7 +789,7 @@
  {
   "id": "9098",
   "jp": "よしっ！お仕事完了！",
-  "en": "",
+  "en": "All right! Job done!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "9:43"
@@ -797,7 +797,7 @@
  {
   "id": "9099",
   "jp": "ペッペッ・・こいつ、まずくて\n食えねぇ",
-  "en": "",
+  "en": "Ptoo, ptoo... These things taste lousy. Ain't fit to eat.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "9:43"
@@ -805,7 +805,7 @@
  {
   "id": "9100",
   "jp": "カニの産卵？",
-  "en": "",
+  "en": "The crabs were laying eggs?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "9:43"
@@ -813,7 +813,7 @@
  {
   "id": "9101",
   "jp": "そう。アトラクタでは見慣れた\n光景だ。",
-  "en": "",
+  "en": "Yes. It's a familiar sight here in Atracta.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "9:43"
@@ -821,7 +821,7 @@
  {
   "id": "9102",
   "jp": "夏が終わる頃、カニたちは、一\n斉に浜に上がって産卵する。",
-  "en": "",
+  "en": "When summer draws to a close, the crabs all come up onto the beach at once to lay their eggs.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "9:43"
@@ -829,7 +829,7 @@
  {
   "id": "9103",
   "jp": "気が立ってるから、狂暴なこと\nこの上ない",
-  "en": "",
+  "en": "They're on edge when they do, so you won't find a more ferocious creature.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "9:43"
@@ -837,7 +837,7 @@
  {
   "id": "9104",
   "jp": "でも、夏はこれからよ？",
-  "en": "",
+  "en": "But summer's only just getting started, isn't it?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "9:43"
@@ -845,7 +845,7 @@
  {
   "id": "9105",
   "jp": "そうなんだ・・・さっきの爆音\nと、何か関係があるのかも知れ\nないな",
-  "en": "",
+  "en": "That's just it... Perhaps it had something to do with that explosion earlier.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "9:43"
@@ -853,7 +853,7 @@
  {
   "id": "9106",
   "jp": "それはそうと、コンテストの審\n査結果はどうなったんだい？",
-  "en": "",
+  "en": "Never mind that, what about the contest? Who'd they pick?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "9:43"
@@ -861,7 +861,7 @@
  {
   "id": "9107",
   "jp": "投票用紙が全部カニに食い散ら\nかされてボロボロさ",
-  "en": "",
+  "en": "The crabs chewed up every last ballot. They're in tatters.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "9:43"
@@ -869,7 +869,7 @@
  {
   "id": "9108",
   "jp": "あらら・・・残念です",
-  "en": "",
+  "en": "Oh nooo... That's a shame, it is.",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "9:43"
@@ -877,7 +877,7 @@
  {
   "id": "9109",
   "jp": "Ｔ．Ｔ．さんとアルさんはどな\nたに投票したんですか？",
-  "en": "",
+  "en": "T.T.-san, Al-san, please tell me, who did you vote for?",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "9:43"
@@ -885,7 +885,7 @@
  {
   "id": "9110",
   "jp": "秘密だ",
-  "en": "",
+  "en": "That's a secret.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "9:43"
@@ -893,7 +893,7 @@
  {
   "id": "9111",
   "jp": "アルはもちろん、あたいに入れ\nたんだよな？",
-  "en": "",
+  "en": "Aaal, ya voted for me, of course. Didn't ya?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "9:43"
@@ -901,7 +901,7 @@
  {
   "id": "9112",
   "jp": "え？えーと・・・",
-  "en": "",
+  "en": "Huh? Um, well...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "9:43"
@@ -918,7 +918,7 @@
  {
   "id": "9114",
   "jp": "あははは・・・忘れちゃった",
-  "en": "",
+  "en": "Ahahaha... I forgot.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "9:43"
@@ -926,7 +926,7 @@
  {
   "id": "9115",
   "jp": "何だよそれぇ！？",
-  "en": "",
+  "en": "What kinda answer is THAT!?",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "9:43"
@@ -934,7 +934,7 @@
  {
   "id": "9116",
   "jp": "ゴ・・・ゴメン",
-  "en": "",
+  "en": "S... Sorry.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "9:43"

@@ -2,235 +2,235 @@
  {
   "id": "spell:0",
   "jp": "フレイムバースト",
-  "en": "",
+  "en": "Flame Burst",
   "box": "spell"
  },
  {
   "id": "spell:1",
   "jp": "メルト",
-  "en": "",
+  "en": "Melt",
   "box": "spell"
  },
  {
   "id": "spell:2",
   "jp": "ヒートブレード",
-  "en": "",
+  "en": "Heat Blade",
   "box": "spell"
  },
  {
   "id": "spell:3",
   "jp": "エクスプロージョン",
-  "en": "",
+  "en": "Explosion",
   "box": "spell"
  },
  {
   "id": "spell:4",
   "jp": "フラッシュ",
-  "en": "",
+  "en": "Flash",
   "box": "spell"
  },
  {
   "id": "spell:8",
   "jp": "イフリート",
-  "en": "",
+  "en": "Ifrit",
   "box": "spell"
  },
  {
   "id": "spell:9",
   "jp": "ピュリファイ",
-  "en": "",
+  "en": "Purify",
   "box": "spell"
  },
  {
   "id": "spell:10",
   "jp": "フリーズ",
-  "en": "",
+  "en": "Freeze",
   "box": "spell"
  },
  {
   "id": "spell:11",
   "jp": "ブリザード",
-  "en": "",
+  "en": "Blizzard",
   "box": "spell"
  },
  {
   "id": "spell:12",
   "jp": "レストア",
-  "en": "",
+  "en": "Restore",
   "box": "spell"
  },
  {
   "id": "spell:13",
   "jp": "マカブルダンス",
-  "en": "",
+  "en": "Danse Macabre",
   "box": "spell"
  },
  {
   "id": "spell:18",
   "jp": "スノードラゴン",
-  "en": "",
+  "en": "Snow Dragon",
   "box": "spell"
  },
  {
   "id": "spell:19",
   "jp": "ライトニング",
-  "en": "",
+  "en": "Lightning",
   "box": "spell"
  },
  {
   "id": "spell:20",
   "jp": "ヘイスト",
-  "en": "",
+  "en": "Haste",
   "box": "spell"
  },
  {
   "id": "spell:21",
   "jp": "エイド",
-  "en": "",
+  "en": "Aid",
   "box": "spell"
  },
  {
   "id": "spell:22",
   "jp": "ミュート",
-  "en": "",
+  "en": "Mute",
   "box": "spell"
  },
  {
   "id": "spell:23",
   "jp": "ララバイ",
-  "en": "",
+  "en": "Lullaby",
   "box": "spell"
  },
  {
   "id": "spell:24",
   "jp": "チアリング",
-  "en": "",
+  "en": "Cheering",
   "box": "spell"
  },
  {
   "id": "spell:25",
   "jp": "サンダードラゴン",
-  "en": "",
+  "en": "Thunder Dragon",
   "box": "spell"
  },
  {
   "id": "spell:27",
   "jp": "サイレンス",
-  "en": "",
+  "en": "Silence",
   "box": "spell"
  },
  {
   "id": "spell:28",
   "jp": "バニッシュ",
-  "en": "",
+  "en": "Vanish",
   "box": "spell"
  },
  {
   "id": "spell:29",
   "jp": "ストーンエッジ",
-  "en": "",
+  "en": "Stone Edge",
   "box": "spell"
  },
  {
   "id": "spell:30",
   "jp": "オーダー",
-  "en": "",
+  "en": "Order",
   "box": "spell"
  },
  {
   "id": "spell:31",
   "jp": "アース",
-  "en": "",
+  "en": "Earth",
   "box": "spell"
  },
  {
   "id": "spell:32",
   "jp": "プロテクション",
-  "en": "",
+  "en": "Protection",
   "box": "spell"
  },
  {
   "id": "spell:33",
   "jp": "ガスクラウド",
-  "en": "",
+  "en": "Gas Cloud",
   "box": "spell"
  },
  {
   "id": "spell:34",
   "jp": "レビテート",
-  "en": "",
+  "en": "Levitate",
   "box": "spell"
  },
  {
   "id": "spell:38",
   "jp": "メテオ",
-  "en": "",
+  "en": "Meteor",
   "box": "spell"
  },
  {
   "id": "spell:39",
   "jp": "ヒーリング",
-  "en": "",
+  "en": "Healing",
   "box": "spell"
  },
  {
   "id": "spell:40",
   "jp": "リザレクション",
-  "en": "",
+  "en": "Resurrection",
   "box": "spell"
  },
  {
   "id": "spell:43",
   "jp": "マジックシールド",
-  "en": "",
+  "en": "Magic Shield",
   "box": "spell"
  },
  {
   "id": "spell:44",
   "jp": "リカバリー",
-  "en": "",
+  "en": "Recovery",
   "box": "spell"
  },
  {
   "id": "spell:49",
   "jp": "ペトロクラウド",
-  "en": "",
+  "en": "Petrify Cloud",
   "box": "spell"
  },
  {
   "id": "spell:50",
   "jp": "ホールド",
-  "en": "",
+  "en": "Hold",
   "box": "spell"
  },
  {
   "id": "spell:51",
   "jp": "パペット",
-  "en": "",
+  "en": "Puppet",
   "box": "spell"
  },
  {
   "id": "spell:52",
   "jp": "ダークフォース",
-  "en": "",
+  "en": "Dark Force",
   "box": "spell"
  },
  {
   "id": "spell:53",
   "jp": "滅神乱舞",
-  "en": "",
+  "en": "Godslaying Frenzy",
   "box": "spell"
  },
  {
   "id": "spell:54",
   "jp": "ライフスティール",
-  "en": "",
+  "en": "Life Steal",
   "box": "spell"
  },
  {
   "id": "spell:62",
   "jp": "デス・モーメント",
-  "en": "",
+  "en": "Death Moment",
   "box": "spell"
  }
 ]

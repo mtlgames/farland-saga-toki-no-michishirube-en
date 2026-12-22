@@ -2,7 +2,7 @@
  {
   "id": "8001",
   "jp": "カリン、起きてる？",
-  "en": "",
+  "en": "Karin, are you awake?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:0"
@@ -10,7 +10,7 @@
  {
   "id": "8002",
   "jp": "・・・どうしたの？",
-  "en": "",
+  "en": "...What is it?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:0"
@@ -18,7 +18,7 @@
  {
   "id": "8003",
   "jp": "ほんの少しだけど、風を感じる\nんだ",
-  "en": "",
+  "en": "It's only very faint, but I can feel a breeze.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:0"
@@ -26,7 +26,7 @@
  {
   "id": "8004",
   "jp": "ホント？ボクにはわからない…",
-  "en": "",
+  "en": "Really? I can't tell...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:0"
@@ -34,7 +34,7 @@
  {
   "id": "8005",
   "jp": "風をたどって行けば、外に出ら\nれるかも知れない。やってみよ\nうよ",
-  "en": "",
+  "en": "If we follow the breeze, maybe we can get outside. Let's give it a try.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:0"
@@ -42,7 +42,7 @@
  {
   "id": "8006",
   "jp": "うん・・・わかった。アルにま\nかせる。ボクはどうすればいい\nの？",
-  "en": "",
+  "en": "Yeah... okay. I'll leave it to you, Al. What should I do?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:0"
@@ -50,7 +50,7 @@
  {
   "id": "8007",
   "jp": "カリンは僕の後についてきて",
-  "en": "",
+  "en": "Just stay right behind me, Karin.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:0"
@@ -58,7 +58,7 @@
  {
   "id": "8008",
   "jp": "手を・・・握っていてくれる？",
-  "en": "",
+  "en": "Will you... hold my hand?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:0"
@@ -66,7 +66,7 @@
  {
   "id": "8009",
   "jp": "え・・・えっ！？",
-  "en": "",
+  "en": "Huh... What!?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:0"
@@ -74,7 +74,7 @@
  {
   "id": "8010",
   "jp": "絶対に離さないでね",
-  "en": "",
+  "en": "Don't let go, no matter what.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:0"
@@ -82,7 +82,7 @@
  {
   "id": "8011",
   "jp": "もちろん",
-  "en": "",
+  "en": "Of course I won't.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:0"
@@ -90,7 +90,7 @@
  {
   "id": "8012",
   "jp": "どれぐらい歩いたのかな・・・？",
-  "en": "",
+  "en": "I wonder how long we've been walking...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:0"
@@ -98,7 +98,7 @@
  {
   "id": "8013",
   "jp": "まだ、そんなにたってないと思\nうよ",
-  "en": "",
+  "en": "I don't think it's been all that long yet.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:0"
@@ -106,7 +106,7 @@
  {
   "id": "8014",
   "jp": "もう、丸一日歩いているような\n気がするの・・・",
-  "en": "",
+  "en": "It feels like we've been walking a whole day already...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:0"
@@ -114,7 +114,7 @@
  {
   "id": "8015",
   "jp": "あっ⁉向こうに光が見えるよ！",
-  "en": "",
+  "en": "Ah!? I can see a light up ahead!",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:0"
@@ -122,7 +122,7 @@
  {
   "id": "8016",
   "jp": "ホント！？助かったの！？",
-  "en": "",
+  "en": "Really!? Are we saved!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:0"
@@ -130,7 +130,7 @@
  {
   "id": "8017",
   "jp": "使われなくなった坑道みたいだ\nね・・・",
-  "en": "",
+  "en": "It looks like an old mine tunnel nobody uses anymore...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:0"
@@ -138,7 +138,7 @@
  {
   "id": "8018",
   "jp": "あのトロッコを使えば、外に出\nられないかな？",
-  "en": "",
+  "en": "You think we could ride that mine cart out of here?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:0"
@@ -146,7 +146,7 @@
  {
   "id": "8019",
   "jp": "で、でも、どこに出るかわから\nないよ？",
-  "en": "",
+  "en": "B-But we don't know where we'd end up, do we?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:0"
@@ -154,7 +154,7 @@
  {
   "id": "8020",
   "jp": "このまま、ここで朽ち果てるよ\nりはマシでしょ！？男が情けな\nいこと言わないでよ！",
-  "en": "",
+  "en": "It beats rotting away down here, doesn't it!? If you're a man, quit talking like such a wimp!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:0"
@@ -162,7 +162,7 @@
  {
   "id": "8021",
   "jp": "うん、そう・・・そうだよね",
-  "en": "",
+  "en": "Yeah, right... I guess you're right.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:0"
@@ -170,7 +170,7 @@
  {
   "id": "8022",
   "jp": "何よ。ニヤニヤしちゃって",
-  "en": "",
+  "en": "What? What are you grinning about?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:0"
@@ -178,7 +178,7 @@
  {
   "id": "8023",
   "jp": "いやぁ、やっと、いつものカリ\nンらしくなったなぁって・・・",
-  "en": "",
+  "en": "Oh, I was just thinking, you finally sound like the usual Karin again...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:0"
@@ -186,7 +186,7 @@
  {
   "id": "8024",
   "jp": "いい！？ボクが暗闇で泣いたな\nんてこと、他の人に言ったら許\nさないからね！？",
-  "en": "",
+  "en": "Listen up, you! Tell anybody I cried in the dark, and you're DEAD! Got it!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:0"
@@ -194,7 +194,7 @@
  {
   "id": "8025",
   "jp": "わかってるよ",
-  "en": "",
+  "en": "I know, I know.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:0"
@@ -202,7 +202,7 @@
  {
   "id": "8026",
   "jp": "これ、どうすれば動くのかな？",
-  "en": "",
+  "en": "So how do we get this thing moving?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:0"
@@ -210,7 +210,7 @@
  {
   "id": "8027",
   "jp": "あ、後ろにブレーキがある。多\n分これを外せば動くんじゃない\nかな？",
-  "en": "",
+  "en": "Ah, there's a brake in the back. Maybe it'll move if we release this?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:0"
@@ -218,7 +218,7 @@
  {
   "id": "8028",
   "jp": "オッケー！それじゃ、早速出発\nしましょ",
-  "en": "",
+  "en": "Okay! Then c'mon, let's get going!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:0"
@@ -226,7 +226,7 @@
  {
   "id": "8029",
   "jp": "う、うん。じゃあ、危ないから\nどこかにつかまって",
-  "en": "",
+  "en": "Y-Yeah. Um, it's dangerous, so grab on to something.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:0"
@@ -234,7 +234,7 @@
  {
   "id": "8030",
   "jp": "りょーかい・・・",
-  "en": "",
+  "en": "Rooooger...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:0"
@@ -242,7 +242,7 @@
  {
   "id": "8031",
   "jp": "あっ・・・ゴ、ゴメン",
-  "en": "",
+  "en": "Ah... S-Sorry!",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:0"
@@ -250,7 +250,7 @@
  {
   "id": "8032",
   "jp": "まったくもう・・・",
-  "en": "",
+  "en": "Honestly, you...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:0"
@@ -258,7 +258,7 @@
  {
   "id": "8033",
   "jp": "いいわよ",
-  "en": "",
+  "en": "Okay, I'm ready.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:0"
@@ -266,7 +266,7 @@
  {
   "id": "8034",
   "jp": "じゃあ、行くよ",
-  "en": "",
+  "en": "All right, here we go.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:0"
@@ -274,7 +274,7 @@
  {
   "id": "8035",
   "jp": "ず・・ずいぶん長いね",
-  "en": "",
+  "en": "Th-This is... an awfully long ride...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:0"
@@ -282,7 +282,7 @@
  {
   "id": "8036",
   "jp": "そっ・・・そうね・・・",
-  "en": "",
+  "en": "Y-Yeah... it sure is...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:0"
@@ -290,7 +290,7 @@
  {
   "id": "8037",
   "jp": "カリン！後ろ！？",
-  "en": "",
+  "en": "Karin! Behind you!",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:0"
@@ -298,7 +298,7 @@
  {
   "id": "8038",
   "jp": "いっ・・・いつになったら・・\n外に出るのかな？",
-  "en": "",
+  "en": "W-When... do you think... we'll get outside?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:43"
@@ -306,7 +306,7 @@
  {
   "id": "8039",
   "jp": "アル！前方に光が見えるよ？",
-  "en": "",
+  "en": "Al! I can see a light up ahead!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -314,7 +314,7 @@
  {
   "id": "8040",
   "jp": "本当⁉僕ら助かったんだね⁉",
-  "en": "",
+  "en": "Really!? Then we're saved, aren't we!?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:43"
@@ -322,7 +322,7 @@
  {
   "id": "8041",
   "jp": "・・・・えっ？",
-  "en": "",
+  "en": "...Huh?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -330,7 +330,7 @@
  {
   "id": "8042",
   "jp": "ど、どうしたの？",
-  "en": "",
+  "en": "W-What's wrong?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:43"
@@ -338,7 +338,7 @@
  {
   "id": "8043",
   "jp": "線路が・・なくなってる！？",
-  "en": "",
+  "en": "The tracks... They're GONE!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -346,7 +346,7 @@
  {
   "id": "8044",
   "jp": "ええええぇ〜っ！？",
-  "en": "",
+  "en": "Whaaaaat!?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:43"
@@ -354,7 +354,7 @@
  {
   "id": "8045",
   "jp": "キャアアアアアッ！",
-  "en": "",
+  "en": "EEEEEEEEEEEK!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -362,7 +362,7 @@
  {
   "id": "8046",
   "jp": "・・・生きてる",
-  "en": "",
+  "en": "...I'm alive.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -370,7 +370,7 @@
  {
   "id": "8047",
   "jp": "・・・どうして助かったんだろ\nう？",
-  "en": "",
+  "en": "...But how come we made it?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -378,7 +378,7 @@
  {
   "id": "8048",
   "jp": "やっと目が覚めたのね？",
-  "en": "",
+  "en": "So you're finally awake?",
   "box": "dialogue",
   "speaker": "？？？",
   "event": "8:43"
@@ -386,7 +386,7 @@
  {
   "id": "8049",
   "jp": "！？",
-  "en": "",
+  "en": "!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -394,7 +394,7 @@
  {
   "id": "8050",
   "jp": "なかなか目が覚めないんで心配\nしていたのよ。あ、私はソフィ\nア。あなたは？",
-  "en": "",
+  "en": "You wouldn't wake up, so I was getting worried, you know. Ah, I'm Sophia. And you are?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -411,7 +411,7 @@
  {
   "id": "8052",
   "jp": "そう、カリンちゃんね",
-  "en": "",
+  "en": "I see. Karin-chan, is it?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -419,7 +419,7 @@
  {
   "id": "8053",
   "jp": "あなたが助けてくれたんです\nか？",
-  "en": "",
+  "en": "Are you the one who saved us?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -427,7 +427,7 @@
  {
   "id": "8054",
   "jp": "私じゃないわ。あの子よ",
-  "en": "",
+  "en": "Oh, not me. That was her doing.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -435,7 +435,7 @@
  {
   "id": "8055",
   "jp": "ママ！",
-  "en": "",
+  "en": "Mama!",
   "box": "dialogue",
   "speaker": "ルル",
   "event": "8:43"
@@ -443,7 +443,7 @@
  {
   "id": "8056",
   "jp": "この子は、エルレイン。ルルっ\nて呼んであげて",
-  "en": "",
+  "en": "This is Elraine. Call her Lulu, won't you?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -451,7 +451,7 @@
  {
   "id": "8057",
   "jp": "ルルだよ！",
-  "en": "",
+  "en": "It's Lulu!",
   "box": "dialogue",
   "speaker": "ルル",
   "event": "8:43"
@@ -459,7 +459,7 @@
  {
   "id": "8058",
   "jp": "そうですか・・・・ずっとルル\nちゃんと旅を",
-  "en": "",
+  "en": "Oh, I see... So you've been traveling with Lulu-chan this whole time?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -467,7 +467,7 @@
  {
   "id": "8059",
   "jp": "この子がまだお腹にいるときか\nらだから、かれこれ８年にもな\nるわね",
-  "en": "",
+  "en": "Ever since she was still in my belly, so it must be going on eight years now, I suppose.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -475,7 +475,7 @@
  {
   "id": "8060",
   "jp": "でも、本当に助かりました。あ\nりがとうございます",
-  "en": "",
+  "en": "Anyway, you two really saved us. Thank you so much!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -483,7 +483,7 @@
  {
   "id": "8061",
   "jp": "崖からあなたたちが飛び出して\nきた時は、本当にびっくりした\nわ。",
-  "en": "",
+  "en": "My, you gave me such a fright when the two of you came flying off that cliff.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -491,7 +491,7 @@
  {
   "id": "8062",
   "jp": "もしこの子が、レビテートの魔\n法をかけてくれなかったら、",
-  "en": "",
+  "en": "If this little one hadn't cast her Levitate spell on you,",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -499,7 +499,7 @@
  {
   "id": "8063",
   "jp": "間違いなくトロッコと一緒にペ\nチャンコだったわね",
-  "en": "",
+  "en": "you'd have been squashed flat right along with that mine cart, you know.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -507,7 +507,7 @@
  {
   "id": "8064",
   "jp": "魔法使いなんですか？",
-  "en": "",
+  "en": "So she's a mage?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -515,7 +515,7 @@
  {
   "id": "8065",
   "jp": "あなたとは系統が違うみたいだ\nけどね。母親が言うのも何だけ\nど、かなりの腕よ",
-  "en": "",
+  "en": "A different school from yours, it seems. I'm her mother, so I shouldn't boast, but she's really quite good.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -523,7 +523,7 @@
  {
   "id": "8066",
   "jp": "そうですね。同時に二人に対し\nて魔法をかけられるなんて",
-  "en": "",
+  "en": "No kidding! I mean, casting a spell on two people at once? Wow!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -531,7 +531,7 @@
  {
   "id": "8067",
   "jp": "あら、違うわよ。その男の子が\nあなたをかばって、",
-  "en": "",
+  "en": "My, my, that's not how it went. That boy there was shielding you,",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -539,7 +539,7 @@
  {
   "id": "8068",
   "jp": "しっかりと抱きしめていてくれ\nたからうまくいったのよ",
-  "en": "",
+  "en": "and he held you good and tight in his arms. That's the only reason it worked.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -547,7 +547,7 @@
  {
   "id": "8069",
   "jp": "えっ・・・",
-  "en": "",
+  "en": "Huh...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -555,7 +555,7 @@
  {
   "id": "8070",
   "jp": "そうでなきゃ、どちらか一人は\n助かってなかったわね",
-  "en": "",
+  "en": "Otherwise, I'm afraid one of you wouldn't have made it.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -563,7 +563,7 @@
  {
   "id": "8071",
   "jp": "ホント・・まだ、服を握って放\nさないし",
-  "en": "",
+  "en": "You're right... He's still hanging on to my clothes. He won't let go.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -571,7 +571,7 @@
  {
   "id": "8072",
   "jp": "目を覚ましたら、お礼のキスく\nらいしてあげたら？",
-  "en": "",
+  "en": "When he wakes up, why not give him a little thank-you kiss, at least?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -579,7 +579,7 @@
  {
   "id": "8073",
   "jp": "なっ、何言うんですか！？ボ、\nボクらは別にそんな・・・",
-  "en": "",
+  "en": "W-What are you SAYING!? W-We're not, like, you know...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -587,7 +587,7 @@
  {
   "id": "8074",
   "jp": "う、うーん・・・",
-  "en": "",
+  "en": "U-Ungh...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:43"
@@ -595,7 +595,7 @@
  {
   "id": "8075",
   "jp": "アル！？",
-  "en": "",
+  "en": "Al!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -603,7 +603,7 @@
  {
   "id": "8076",
   "jp": "おはよう",
-  "en": "",
+  "en": "Good morning.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -611,7 +611,7 @@
  {
   "id": "8077",
   "jp": "あ・・・おはようございます",
-  "en": "",
+  "en": "Um... good morning.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:43"
@@ -619,7 +619,7 @@
  {
   "id": "8078",
   "jp": "そうだったんですか・・・どう\nもありがとうございました",
-  "en": "",
+  "en": "Oh, so that's what happened... Um, thank you very much.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:43"
@@ -627,7 +627,7 @@
  {
   "id": "8079",
   "jp": "お礼はこの子に",
-  "en": "",
+  "en": "Save your thanks for this little one.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -635,7 +635,7 @@
  {
   "id": "8080",
   "jp": "あ、そうでした。どうもありが\nとう",
-  "en": "",
+  "en": "Ah, that's right. Um, thank you so much.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:43"
@@ -643,7 +643,7 @@
  {
   "id": "8081",
   "jp": "ルル、お返事は？",
-  "en": "",
+  "en": "Lulu, what do we say?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -651,7 +651,7 @@
  {
   "id": "8082",
   "jp": "どぉいたしまして！",
-  "en": "",
+  "en": "You're weeelcome!",
   "box": "dialogue",
   "speaker": "ルル",
   "event": "8:43"
@@ -659,7 +659,7 @@
  {
   "id": "8083",
   "jp": "クスッ・・・",
-  "en": "",
+  "en": "Heehee...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -667,7 +667,7 @@
  {
   "id": "8084",
   "jp": "で、これからアトラクタに戻る\nの？",
-  "en": "",
+  "en": "So, are you heading back to Atracta now?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -675,7 +675,7 @@
  {
   "id": "8085",
   "jp": "ええ、トロッコに乗っている間\nにかなり遠くまで来てしまった\nんで・・・",
-  "en": "",
+  "en": "Yes. Um, I think that mine cart carried us an awfully long way...",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:43"
@@ -683,7 +683,7 @@
  {
   "id": "8086",
   "jp": "早く帰らないと、みんなきっと\n心配してるね",
-  "en": "",
+  "en": "We'd better hurry back. I bet everybody's worried sick.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -691,7 +691,7 @@
  {
   "id": "8087",
   "jp": "じゃ、ご一緒していいかしら？\n私たちも、アトラクタに向かっ\nている途中だったの",
-  "en": "",
+  "en": "Then I wonder, might we join you? We were on our way to Atracta ourselves, you know.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -699,7 +699,7 @@
  {
   "id": "8088",
   "jp": "アルうぅぅぅ〜〜〜〜！！",
-  "en": "",
+  "en": "Aaaaaaaaal!!",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "8:43"
@@ -707,7 +707,7 @@
  {
   "id": "8089",
   "jp": "うわっ！ちょっ、ちょっとサー\nラさん、落ち着いて！",
-  "en": "",
+  "en": "Waah! W-Wait, Sarah-san, please calm down!",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:43"
@@ -715,7 +715,7 @@
  {
   "id": "8090",
   "jp": "ムッ",
-  "en": "",
+  "en": "Hmph!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -723,7 +723,7 @@
  {
   "id": "8091",
   "jp": "心配してたんだぜ？今から、救\n援隊を出そうとしていたところ\nだ",
-  "en": "",
+  "en": "Ya had us worried, y'know? I was just about to send out a rescue party.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "8:43"
@@ -740,7 +740,7 @@
  {
   "id": "8093",
   "jp": "何にしても、無事で良かったよ",
-  "en": "",
+  "en": "Anyway, good thing you're all in one piece.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "8:43"
@@ -748,7 +748,7 @@
  {
   "id": "8094",
   "jp": "カリンちゃんたちが帰ってきた\nんだって！？",
-  "en": "",
+  "en": "Did I hear that Karin-chan and company are back!?",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "8:43"
@@ -756,7 +756,7 @@
  {
   "id": "8095",
   "jp": "よく無事で帰ってきてくれたね",
-  "en": "",
+  "en": "Thank goodness you've come back to us safe and sound.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "8:43"
@@ -764,7 +764,7 @@
  {
   "id": "8096",
   "jp": "エヘヘ・・・実は、この人たち\nに助けてもらったの",
-  "en": "",
+  "en": "Eheheh... Actually, these two here saved us.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -772,7 +772,7 @@
  {
   "id": "8097",
   "jp": "ソフィアさーん",
-  "en": "",
+  "en": "Sophia-saaan!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -780,7 +780,7 @@
  {
   "id": "8098",
   "jp": "ソフィア？",
-  "en": "",
+  "en": "Sophia?",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "8:43"
@@ -788,7 +788,7 @@
  {
   "id": "8099",
   "jp": "ソフィア・・・やっぱり君か！",
-  "en": "",
+  "en": "Sophia... It IS you!",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "8:43"
@@ -796,7 +796,7 @@
  {
   "id": "8100",
   "jp": "！？・・どうしてあなたが！？",
-  "en": "",
+  "en": "!? ...What are YOU doing here!?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -804,7 +804,7 @@
  {
   "id": "8101",
   "jp": "この二人、知り合いなのかな？",
-  "en": "",
+  "en": "Um, do you think these two know each other?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:43"
@@ -812,7 +812,7 @@
  {
   "id": "8102",
   "jp": "それにしては、様子が変ね？",
-  "en": "",
+  "en": "Then how come they're acting so weird?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -820,7 +820,7 @@
  {
   "id": "8103",
   "jp": "・・・帰ってきてくれたんだね",
-  "en": "",
+  "en": "...You came back to me.",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "8:43"
@@ -837,7 +837,7 @@
  {
   "id": "8105",
   "jp": "８年前に突然姿を消してしまっ\nて・・・なぜだ？",
-  "en": "",
+  "en": "Eight years ago you just vanished, out of the blue... Why?",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "8:43"
@@ -845,7 +845,7 @@
  {
   "id": "8106",
   "jp": "それはあなたの方がよくご存知\nでしょ？",
-  "en": "",
+  "en": "You'd know that better than I would, wouldn't you?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -853,7 +853,7 @@
  {
   "id": "8107",
   "jp": "ど、どういうことだ？あの時君\nは、必ず帰って来るから待って\nいてくれと・・・",
-  "en": "",
+  "en": "W-What do you mean? Back then, you said you'd come back for sure, so wait for you...",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "8:43"
@@ -861,7 +861,7 @@
  {
   "id": "8108",
   "jp": "何を言ってるの！？私は、そん\nなことを言った憶えはなくてよ",
-  "en": "",
+  "en": "What are you talking about!? I don't recall ever saying such a thing.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -878,7 +878,7 @@
  {
   "id": "8110",
   "jp": "不愉快だわ。ルル、行くわよ！",
-  "en": "",
+  "en": "This is insulting. Lulu, we're leaving!",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -886,7 +886,7 @@
  {
   "id": "8111",
   "jp": "ママ？",
-  "en": "",
+  "en": "Mama?",
   "box": "dialogue",
   "speaker": "ルル",
   "event": "8:43"
@@ -894,7 +894,7 @@
  {
   "id": "8112",
   "jp": "ま・・・ママ！？そ、その子は\n君の子なのか？",
-  "en": "",
+  "en": "Ma... Mama!? Th-That child, is she... is she yours?",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "8:43"
@@ -902,7 +902,7 @@
  {
   "id": "8113",
   "jp": "そうよ。それがどうかして？",
-  "en": "",
+  "en": "She is. What of it?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -910,7 +910,7 @@
  {
   "id": "8114",
   "jp": "ちっ、父親は誰なんだ！？",
-  "en": "",
+  "en": "Wh-Who's the father!?",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "8:43"
@@ -918,7 +918,7 @@
  {
   "id": "8115",
   "jp": "あなたには関係無いでしょ！",
-  "en": "",
+  "en": "That's none of your business!",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:43"
@@ -926,7 +926,7 @@
  {
   "id": "8116",
   "jp": "ガストンごめんね。また後で！",
-  "en": "",
+  "en": "Sorry, Gaston. We'll be back later!",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"
@@ -934,7 +934,7 @@
  {
   "id": "8117",
   "jp": "あ、ああ",
-  "en": "",
+  "en": "Y-Yeah, sure.",
   "box": "dialogue",
   "speaker": "ガストン",
   "event": "8:43"
@@ -942,7 +942,7 @@
  {
   "id": "8118",
   "jp": "ごめんなさいね。恥ずかしいと\nころ見せちゃって",
-  "en": "",
+  "en": "I'm so sorry about that. You had to see me at my worst.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:7"
@@ -950,7 +950,7 @@
  {
   "id": "8119",
   "jp": "いえ・・・",
-  "en": "",
+  "en": "No, it's fine...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:7"
@@ -958,7 +958,7 @@
  {
   "id": "8120",
   "jp": "あいつと初めて出会ったのは、\nまだこの街が暗黒街だったころ\nね",
-  "en": "",
+  "en": "When I first met him, this city was still a den of crime, you know.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:7"
@@ -966,7 +966,7 @@
  {
   "id": "8121",
   "jp": "そんなに長いこと付き合ってた\nわけじゃないんだけど、あの頃\nは私も結構本気だった。",
-  "en": "",
+  "en": "We weren't together for all that long, but back then, I was rather serious about it myself.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:7"
@@ -974,7 +974,7 @@
  {
   "id": "8122",
   "jp": "でも・・知ってるでしょ？あい\nつの女癖の悪さは",
-  "en": "",
+  "en": "But... you know how he is, don't you? He simply can't keep his hands off women.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:7"
@@ -982,7 +982,7 @@
  {
   "id": "8123",
   "jp": "ま、まあ・・・",
-  "en": "",
+  "en": "Y-Yeah, well...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:7"
@@ -990,7 +990,7 @@
  {
   "id": "8124",
   "jp": "本当に愛していたんだ・・・",
-  "en": "",
+  "en": "I truly loved her...",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "8:7"
@@ -998,7 +998,7 @@
  {
   "id": "8125",
   "jp": "俺のせいなんだろうな。フラれ\nても仕方ないよな・・・・まさ\nか、子供までいるなんて・・・",
-  "en": "",
+  "en": "I suppose it's my own fault. I can't complain that she left me... But to think she even has a child...",
   "box": "dialogue",
   "speaker": "Ｔ．Ｔ．",
   "event": "8:7"
@@ -1006,7 +1006,7 @@
  {
   "id": "8126",
   "jp": "今でも好きなんですか？",
-  "en": "",
+  "en": "Do you still love him?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:7"
@@ -1014,7 +1014,7 @@
  {
   "id": "8127",
   "jp": "冗談でしょ？今の私にはルルが\nすべてよ",
-  "en": "",
+  "en": "You must be joking. Lulu is everything to me now.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:7"
@@ -1022,7 +1022,7 @@
  {
   "id": "8128",
   "jp": "でも、ルルちゃんのお父さん\nは？",
-  "en": "",
+  "en": "But, um, what about Lulu-chan's father?",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:7"
@@ -1030,7 +1030,7 @@
  {
   "id": "8129",
   "jp": "少なくとも、あんなバカじゃな\nいわね。それ以上は聞かないで",
-  "en": "",
+  "en": "Not an idiot like that, at least. And don't ask me any more than that.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:7"
@@ -1047,7 +1047,7 @@
  {
   "id": "8131",
   "jp": "いいわよ。それより、あなたた\nち冒険者グループ組んでるんで\nすって？",
-  "en": "",
+  "en": "It's quite all right. More to the point, I hear you've formed a party of adventurers?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:7"
@@ -1064,7 +1064,7 @@
  {
   "id": "8133",
   "jp": "良かったら、私たちも入れてく\nれない？旅ばかり続いてて、ル\nルがかわいそうで。",
-  "en": "",
+  "en": "If you like, would you let us join, too? We're forever on the road, and I feel sorry for Lulu.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:7"
@@ -1072,7 +1072,7 @@
  {
   "id": "8134",
   "jp": "ちょっとここらへんで腰を落ち\n着けようかな・・・ってね",
-  "en": "",
+  "en": "I was thinking it might be nice to settle down around here for a while... you know?",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:7"
@@ -1080,7 +1080,7 @@
  {
   "id": "8135",
   "jp": "で、でも、僕らとじゃ、かえっ\nて危ないかも知れませんよ",
-  "en": "",
+  "en": "B-But, um, I think you might be in more danger with us, not less.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:7"
@@ -1088,7 +1088,7 @@
  {
   "id": "8136",
   "jp": "私がいるから大丈夫よ。",
-  "en": "",
+  "en": "Lulu has me, so she'll be fine.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:7"
@@ -1096,7 +1096,7 @@
  {
   "id": "8137",
   "jp": "それに、あの子だって今まで、\n自分の身は自分で守ってきたん\nだから",
-  "en": "",
+  "en": "Besides, that girl has been defending herself all this time, you know.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:7"
@@ -1104,7 +1104,7 @@
  {
   "id": "8138",
   "jp": "ボクは大歓迎だけど・・・みん\nなは？",
-  "en": "",
+  "en": "I'd love to have you! But... what about you guys?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:7"
@@ -1112,7 +1112,7 @@
  {
   "id": "8139",
   "jp": "あたいはＯＫだよ",
-  "en": "",
+  "en": "Fine by me.",
   "box": "dialogue",
   "speaker": "サーラ",
   "event": "8:7"
@@ -1120,7 +1120,7 @@
  {
   "id": "8140",
   "jp": "みんながいいなら",
-  "en": "",
+  "en": "If everyone else is all right with it.",
   "box": "dialogue",
   "speaker": "アル",
   "event": "8:7"
@@ -1128,7 +1128,7 @@
  {
   "id": "8141",
   "jp": "あとは・・・と",
-  "en": "",
+  "en": "So that just leaves...",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:7"
@@ -1136,7 +1136,7 @@
  {
   "id": "8142",
   "jp": "レビテート！",
-  "en": "",
+  "en": "Levitate!",
   "box": "dialogue",
   "speaker": "ルル",
   "event": "8:7"
@@ -1144,7 +1144,7 @@
  {
   "id": "8143",
   "jp": "きゃーっ！すごいですわ！",
-  "en": "",
+  "en": "Eeeee! Oh my, this is amazing!",
   "box": "dialogue",
   "speaker": "アリス",
   "event": "8:7"
@@ -1152,7 +1152,7 @@
  {
   "id": "8144",
   "jp": "ホントです！ルルちゃんがいれ\nば百人力ですぅ！",
-  "en": "",
+  "en": "It is, it really is! Having Lulu-chan is as good as a hundred men, it is!",
   "box": "dialogue",
   "speaker": "ラディッシュ",
   "event": "8:7"
@@ -1160,7 +1160,7 @@
  {
   "id": "8145",
   "jp": "・・・聞くまでもないみたい",
-  "en": "",
+  "en": "...Guess I don't even need to ask.",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:7"
@@ -1168,7 +1168,7 @@
  {
   "id": "8146",
   "jp": "それじゃ、よろしくね",
-  "en": "",
+  "en": "Well then, we're in your hands.",
   "box": "dialogue",
   "speaker": "ソフィア",
   "event": "8:7"
@@ -1176,7 +1176,7 @@
  {
   "id": "8147",
   "jp": "って、ちょっと！どこ触ってん\nのよ！？",
-  "en": "",
+  "en": "Wha... Hey! Where do you think you're TOUCHING!?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:0"
@@ -1184,7 +1184,7 @@
  {
   "id": "8148",
   "jp": "・・・って、あれ？",
-  "en": "",
+  "en": "...Wait, huh?",
   "box": "dialogue",
   "speaker": "カリン",
   "event": "8:43"

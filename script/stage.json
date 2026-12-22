@@ -2,451 +2,451 @@
  {
   "id": "stage:0",
   "jp": "仕事をください",
-  "en": "",
+  "en": "A Job, Please",
   "box": "stage"
  },
  {
   "id": "stage:1",
   "jp": "初仕事",
-  "en": "",
+  "en": "The First Job",
   "box": "stage"
  },
  {
   "id": "stage:2",
   "jp": "夜は更けて",
-  "en": "",
+  "en": "The Night Wears On",
   "box": "stage"
  },
  {
   "id": "stage:3",
   "jp": "ギルドマスター",
-  "en": "",
+  "en": "The Guildmaster",
   "box": "stage"
  },
  {
   "id": "stage:4",
   "jp": "パパは心配性",
-  "en": "",
+  "en": "Papa the Worrywart",
   "box": "stage"
  },
  {
   "id": "stage:5",
   "jp": "家出娘はいずこ",
-  "en": "",
+  "en": "Where Is the Runaway Girl?",
   "box": "stage"
  },
  {
   "id": "stage:6",
   "jp": "アリス誘拐！？",
-  "en": "",
+  "en": "Alice Kidnapped!?",
   "box": "stage"
  },
  {
   "id": "stage:7",
   "jp": "倉庫での戦闘",
-  "en": "",
+  "en": "Battle in the Warehouse",
   "box": "stage"
  },
  {
   "id": "stage:8",
   "jp": "街は眠る",
-  "en": "",
+  "en": "The Town Sleeps",
   "box": "stage"
  },
  {
   "id": "stage:9",
   "jp": "家出お嬢様参戦",
-  "en": "",
+  "en": "The Runaway Lady Joins In",
   "box": "stage"
  },
  {
   "id": "stage:10",
   "jp": "泥だらけの戦い",
-  "en": "",
+  "en": "A Muddy Battle",
   "box": "stage"
  },
  {
   "id": "stage:11",
   "jp": "乙女の怒り",
-  "en": "",
+  "en": "A Maiden's Fury",
   "box": "stage"
  },
  {
   "id": "stage:12",
   "jp": "私お嫁に行くわ",
-  "en": "",
+  "en": "I'm Getting Married",
   "box": "stage"
  },
  {
   "id": "stage:13",
   "jp": "押し掛け爆弾娘参戦",
-  "en": "",
+  "en": "Uninvited Firecracker Joins In",
   "box": "stage"
  },
  {
   "id": "stage:14",
   "jp": "ストーカーにご用心",
-  "en": "",
+  "en": "Beware of Stalkers",
   "box": "stage"
  },
  {
   "id": "stage:15",
   "jp": "ガストンの災難",
-  "en": "",
+  "en": "Gaston's Misfortune",
   "box": "stage"
  },
  {
   "id": "stage:16",
   "jp": "愛しのカトリーヌ",
-  "en": "",
+  "en": "My Beloved Catherine",
   "box": "stage"
  },
  {
   "id": "stage:17",
   "jp": "カトリーヌ安静",
-  "en": "",
+  "en": "Bed Rest for Catherine",
   "box": "stage"
  },
  {
   "id": "stage:18",
   "jp": "カリン、スカウトに行く",
-  "en": "",
+  "en": "Karin Goes Recruiting",
   "box": "stage"
  },
  {
   "id": "stage:19",
   "jp": "想いを歌に",
-  "en": "",
+  "en": "Feelings into Song",
   "box": "stage"
  },
  {
   "id": "stage:20",
   "jp": "ホールでの戦い",
-  "en": "",
+  "en": "Battle in the Hall",
   "box": "stage"
  },
  {
   "id": "stage:21",
   "jp": "屋根の上の戦い",
-  "en": "",
+  "en": "Battle on the Rooftop",
   "box": "stage"
  },
  {
   "id": "stage:22",
   "jp": "アリス奪還作戦！",
-  "en": "",
+  "en": "Operation: Rescue Alice!",
   "box": "stage"
  },
  {
   "id": "stage:23",
   "jp": "ボートハウスの死闘",
-  "en": "",
+  "en": "Death Match at the Boathouse",
   "box": "stage"
  },
  {
   "id": "stage:24",
   "jp": "アリス救出の夜",
-  "en": "",
+  "en": "The Night of Alice's Rescue",
   "box": "stage"
  },
  {
   "id": "stage:25",
   "jp": "お気楽羽娘参戦",
-  "en": "",
+  "en": "Carefree Winged Girl Joins In",
   "box": "stage"
  },
  {
   "id": "stage:26",
   "jp": "水着が欲しい",
-  "en": "",
+  "en": "I Want a Swimsuit",
   "box": "stage"
  },
  {
   "id": "stage:27",
   "jp": "カトリーヌ逆襲！",
-  "en": "",
+  "en": "Catherine Strikes Back!",
   "box": "stage"
  },
  {
   "id": "stage:28",
   "jp": "今夜見る夢は・・・？",
-  "en": "",
+  "en": "What Will I Dream Tonight...?",
   "box": "stage"
  },
  {
   "id": "stage:29",
   "jp": "心の傷",
-  "en": "",
+  "en": "Wounds of the Heart",
   "box": "stage"
  },
  {
   "id": "stage:30",
   "jp": "鉱山の魔獣",
-  "en": "",
+  "en": "The Beast of the Mine",
   "box": "stage"
  },
  {
   "id": "stage:31",
   "jp": "地底の支配者",
-  "en": "",
+  "en": "Ruler of the Underground",
   "box": "stage"
  },
  {
   "id": "stage:32",
   "jp": "光を求めて",
-  "en": "",
+  "en": "In Search of Light",
   "box": "stage"
  },
  {
   "id": "stage:33",
   "jp": "トロッコでＧＯ！",
-  "en": "",
+  "en": "Go, Go, Mine Cart!",
   "box": "stage"
  },
  {
   "id": "stage:34",
   "jp": "二日ぶりの帰還",
-  "en": "",
+  "en": "Home After Two Days",
   "box": "stage"
  },
  {
   "id": "stage:35",
   "jp": "祭の朝",
-  "en": "",
+  "en": "Morning of the Festival",
   "box": "stage"
  },
  {
   "id": "stage:36",
   "jp": "栄冠は誰の手に",
-  "en": "",
+  "en": "Who Wins the Crown?",
   "box": "stage"
  },
  {
   "id": "stage:37",
   "jp": "カニが来た",
-  "en": "",
+  "en": "The Crabs Are Here",
   "box": "stage"
  },
  {
   "id": "stage:38",
   "jp": "宴の後",
-  "en": "",
+  "en": "After the Party",
   "box": "stage"
  },
  {
   "id": "stage:39",
   "jp": "ある親方の死",
-  "en": "",
+  "en": "The Death of a Blacksmith",
   "box": "stage"
  },
  {
   "id": "stage:40",
   "jp": "サウナで汗を流そう",
-  "en": "",
+  "en": "Sweat It Out in the Sauna",
   "box": "stage"
  },
  {
   "id": "stage:41",
   "jp": "男は強く逞しく",
-  "en": "",
+  "en": "Be Strong, Be a Man",
   "box": "stage"
  },
  {
   "id": "stage:42",
   "jp": "ジャンの凱旋",
-  "en": "",
+  "en": "Jean's Triumphant Return",
   "box": "stage"
  },
  {
   "id": "stage:43",
   "jp": "朝風呂で爽やか",
-  "en": "",
+  "en": "A Refreshing Morning Bath",
   "box": "stage"
  },
  {
   "id": "stage:44",
   "jp": "あなたはだあれ？",
-  "en": "",
+  "en": "Who Are You?",
   "box": "stage"
  },
  {
   "id": "stage:45",
   "jp": "闘いすんで日が暮れて",
-  "en": "",
+  "en": "The Battle Ends, the Sun Sets",
   "box": "stage"
  },
  {
   "id": "stage:46",
   "jp": "遠い日の約束",
-  "en": "",
+  "en": "A Promise from Long Ago",
   "box": "stage"
  },
  {
   "id": "stage:47",
   "jp": "ゴーストバスターズ出動",
-  "en": "",
+  "en": "Ghost Busters, Move Out!",
   "box": "stage"
  },
  {
   "id": "stage:48",
   "jp": "堕天使ｖ．ｓ．堕天使",
-  "en": "",
+  "en": "Fallen Angel vs. Fallen Angel",
   "box": "stage"
  },
  {
   "id": "stage:49",
   "jp": "嵐の前夜",
-  "en": "",
+  "en": "The Night Before the Storm",
   "box": "stage"
  },
  {
   "id": "stage:50",
   "jp": "最後の休日",
-  "en": "",
+  "en": "The Last Day Off",
   "box": "stage"
  },
  {
   "id": "stage:51",
   "jp": "出港直前",
-  "en": "",
+  "en": "Just Before Departure",
   "box": "stage"
  },
  {
   "id": "stage:52",
   "jp": "灯台１階の戦闘",
-  "en": "",
+  "en": "Lighthouse Battle: First Floor",
   "box": "stage"
  },
  {
   "id": "stage:53",
   "jp": "灯火再び",
-  "en": "",
+  "en": "Relighting the Beacon",
   "box": "stage"
  },
  {
   "id": "stage:54",
   "jp": "灯台２階の戦闘",
-  "en": "",
+  "en": "Lighthouse Battle: Second Floor",
   "box": "stage"
  },
  {
   "id": "stage:55",
   "jp": "灯台３階の戦闘",
-  "en": "",
+  "en": "Lighthouse Battle: Third Floor",
   "box": "stage"
  },
  {
   "id": "stage:56",
   "jp": "海上の決戦",
-  "en": "",
+  "en": "Showdown at Sea",
   "box": "stage"
  },
  {
   "id": "stage:57",
   "jp": "ギルドの人さらい？",
-  "en": "",
+  "en": "Kidnappers from the Guild?",
   "box": "stage"
  },
  {
   "id": "stage:58",
   "jp": "アリス危機一髪！",
-  "en": "",
+  "en": "Alice in Mortal Peril!",
   "box": "stage"
  },
  {
   "id": "stage:59",
   "jp": "暗黒街",
-  "en": "",
+  "en": "Den of Crime",
   "box": "stage"
  },
  {
   "id": "stage:60",
   "jp": "地下牢を目指せ",
-  "en": "",
+  "en": "Make for the Dungeon",
   "box": "stage"
  },
  {
   "id": "stage:61",
   "jp": "炊事場でバトル",
-  "en": "",
+  "en": "Battle in the Kitchen",
   "box": "stage"
  },
  {
   "id": "stage:62",
   "jp": "二階突入！",
-  "en": "",
+  "en": "Storm the Second Floor!",
   "box": "stage"
  },
  {
   "id": "stage:63",
   "jp": "低血圧な人々",
-  "en": "",
+  "en": "Not Morning People",
   "box": "stage"
  },
  {
   "id": "stage:64",
   "jp": "ギルド大決戦！",
-  "en": "",
+  "en": "The Great Guild Showdown!",
   "box": "stage"
  },
  {
   "id": "stage:65",
   "jp": "ただ一つの真実",
-  "en": "",
+  "en": "The One Truth",
   "box": "stage"
  },
  {
   "id": "stage:66",
   "jp": "裁きを下す者",
-  "en": "",
+  "en": "The One Who Passes Judgment",
   "box": "stage"
  },
  {
   "id": "stage:67",
   "jp": "時を視る者",
-  "en": "",
+  "en": "Watcher of Time",
   "box": "stage"
  },
  {
   "id": "stage:68",
   "jp": "アルのいない朝",
-  "en": "",
+  "en": "A Morning Without Al",
   "box": "stage"
  },
  {
   "id": "stage:69",
   "jp": "仲間と共に",
-  "en": "",
+  "en": "Together with Friends",
   "box": "stage"
  },
  {
   "id": "stage:70",
   "jp": "天空へと駆ける",
-  "en": "",
+  "en": "Soaring to the Heavens",
   "box": "stage"
  },
  {
   "id": "stage:71",
   "jp": "長き彷徨の果てに",
-  "en": "",
+  "en": "At the End of a Long Wandering",
   "box": "stage"
  },
  {
   "id": "stage:72",
   "jp": "復讐の天使",
-  "en": "",
+  "en": "The Angel of Vengeance",
   "box": "stage"
  },
  {
   "id": "stage:73",
   "jp": "アルの戦い",
-  "en": "",
+  "en": "Al's Battle",
   "box": "stage"
  },
  {
   "id": "stage:74",
   "jp": "時と空間の狭間で",
-  "en": "",
+  "en": "Between Time and Space",
   "box": "stage"
  }
 ]
