@@ -4,6 +4,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`  -> build/farland-saga_en.cue + .bin (checks the dump against `rom.sha1` first)
+- Marker:   `python -X utf8 tools/build.py --marker` -> build/marker.cue (every text is its id at full box width); limits: `docs/boxes.tsv`, how English is drawn: `docs/re/boxes.md`
 - Check:    `python -X utf8 tools/check.py`  (every test; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/sk.py emu.py build/farland-saga_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Debug:    `bash tools/debug/try.sh 9000 "SCENE .."` boots cold into any scene; names, viewer and proof command: `docs/debug.md`. Never ask the user for saves.

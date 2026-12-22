@@ -151,6 +151,24 @@ return function(G)
   S.fight_cast = fight(CAST .. "-left-circle", mode(3))
   S.fight_cast.hold = 20
   S.fight_level_up = fight(CAST .. "-left-circle-wait8", state(5))
+  -- the same with a level that brings a new spell: 0x801EABD8 has 0x16 bytes a spell, level first, who learns it at +0x14
+  S.fight_learn = fight(CAST .. "-left-circle-wait8-circle-wait2", window(1197))
+  local ready = S.fight_learn.on_arm
+  S.fight_learn.on_arm = function()
+    ready()
+    for i = 0, 0x53 do
+      local a = 0x801EABD8 + i * 0x16
+      local level = G.r16(a)
+      if level > 1 and G.r16(a + 0x14) % 2 == 1 then
+        G.w16(G.UNITS + 4, level - 1); G.w16(G.UNITS + 0x2C, (level - 1) * 100 - 1)
+        return
+      end
+    end
+  end
+  -- the two pages about an enemy
+  S.enemy_info = fight("down2-square-wait1", window(1172))
+  S.enemy_text = fight("down2-square-wait1-left-circle-wait1", window(1171))
+  S.enemy_hover = fight("down2-wait1", state(0))
   S.fight_enemy = menu("cross-circle-left-circle", mode(2))
   S.fight_enemy.hold = 5
 
@@ -174,6 +192,9 @@ return function(G)
   S.title = title("wait1")
   S.title_menu = title("start-wait1", window(1206))
   S.title_load = title("start-circle-wait3", window(1202))
+
+  S.item_got = { words = cat(setup(8), LIT, { 0x00, 0x25, 1, 48, END }), hold = 60,
+                 want = function() return G.files[1192] end }
 
   -- goals of the battles, day cards, still pictures, animated pictures
   local function after(c, op, n) return { words = cat(setup(8), LIT, { op, n, END }), want = c } end

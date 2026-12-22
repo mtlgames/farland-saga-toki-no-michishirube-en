@@ -22,6 +22,9 @@ PLATES = ("コック ウェイトレス 船乗り ゴロツキＡ ゴロツキ�
 # Portraits of character 14 by expression, named by their lines (guess: 69 is the girl Sohn remembers in 12046-12054)
 FACES = {67: "ウェイトレス", 68: "エリザベス", 69: "ソーンの思い出の少女", 70: "ウェイトレス", 71: "ウェイトレス"}
 
+# The party's classes also stand in the narrow panel beside every menu (docs/re/strips.md)
+CLASSES = {f"unit:{n}" for n in (0, 1, 2, 3, 4, 5, 6, 37, 62)}
+
 
 def speaker(character, expression, plate):
     if character == 14:
@@ -45,8 +48,9 @@ def documents():
             continue
         entry = {"id": key, "jp": text, "en": ""}
         if ":" in key:
-            entry["box"] = key.split(":")[0]
-            out.setdefault(entry["box"], []).append(entry)
+            group = key.split(":")[0]
+            entry["box"] = "unitclass" if key in CLASSES else group
+            out.setdefault(group, []).append(entry)
             continue
         entry |= {"box": "dialogue"} | shown.get(int(key), {"speaker": "", "event": ""})
         original = first.setdefault(ink.tobytes(), key)

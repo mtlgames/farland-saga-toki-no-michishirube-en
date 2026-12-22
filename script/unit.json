@@ -3,43 +3,43 @@
   "id": "unit:0",
   "jp": "魔法使い",
   "en": "",
-  "box": "unit"
+  "box": "unitclass"
  },
  {
   "id": "unit:1",
   "jp": "剣士",
   "en": "",
-  "box": "unit"
+  "box": "unitclass"
  },
  {
   "id": "unit:2",
   "jp": "ヒーラー",
   "en": "",
-  "box": "unit"
+  "box": "unitclass"
  },
  {
   "id": "unit:3",
   "jp": "シャーマン",
   "en": "",
-  "box": "unit"
+  "box": "unitclass"
  },
  {
   "id": "unit:4",
   "jp": "セイレーン",
   "en": "",
-  "box": "unit"
+  "box": "unitclass"
  },
  {
   "id": "unit:5",
   "jp": "盗賊",
   "en": "",
-  "box": "unit"
+  "box": "unitclass"
  },
  {
   "id": "unit:6",
   "jp": "精霊使い",
   "en": "",
-  "box": "unit"
+  "box": "unitclass"
  },
  {
   "id": "unit:7",
@@ -213,7 +213,7 @@
   "id": "unit:37",
   "jp": "かじ屋見習い",
   "en": "",
-  "box": "unit"
+  "box": "unitclass"
  },
  {
   "id": "unit:38",
@@ -327,7 +327,7 @@
   "id": "unit:62",
   "jp": "ストレンジャー",
   "en": "",
-  "box": "unit"
+  "box": "unitclass"
  },
  {
   "id": "unit:64",

@@ -1,9 +1,10 @@
 """Build build/farland-saga_en.bin/.cue from the dump in rom/ (checked against rom.sha1 first).
 
-    python -X utf8 tools/build.py
+    python -X utf8 tools/build.py             -> the English of script/ in the pictures; the rest stays Japanese
+    python -X utf8 tools/build.py --marker    -> build/marker.cue: every text is its id and a line as wide as its box
 
-The disc is unpacked once into work/tree + work/layout.xml, which stay untouched. No edits are inserted yet, so the
-output equals the dump."""
+The disc is unpacked once into work/tree + work/layout.xml, which stay untouched; edits go into a copy."""
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -41,8 +42,29 @@ def repack(out_bin, out_cue, layout=LAYOUT):
     run("mkpsxiso.exe", "-y", "-q", "-o", str(out_bin), "-c", str(out_cue), str(layout))
 
 
+def patched_tree(folder, texts):
+    """A copy of the disc's files in folder with these texts drawn. Returns (its layout, the writes made)."""
+    import archive  # needs the unpacked disc
+    import insert
+    source, tree = LAYOUT.parent / "tree", Path(folder) / "tree"
+    shutil.rmtree(folder, ignore_errors=True)
+    shutil.copytree(source, tree)
+    exe = bytearray(archive.EXE.read_bytes())
+    with open(tree / archive.DAT.name, "r+b") as dat:
+        writes = insert.patch(dat, exe, texts)
+    (tree / archive.EXE.name).write_bytes(exe)
+    return Path(shutil.copy(LAYOUT, folder)), writes
+
+
 if __name__ == "__main__":
+    if sys.argv[1:] not in ([], ["--marker"]):
+        sys.exit(__doc__)
     check_rom.check()
     unpack()
-    repack(ROOT / f"build/{NAME}.bin", ROOT / f"build/{NAME}.cue")
-    print(f"built build/{NAME}.cue")
+    import insert
+    name = "marker" if sys.argv[1:] else NAME
+    entries = insert.script()
+    drawn = insert.marker(entries) if sys.argv[1:] else insert.english(entries)
+    layout, _ = patched_tree(ROOT / "work/build" / name, drawn)
+    repack(ROOT / f"build/{name}.bin", ROOT / f"build/{name}.cue", layout)
+    print(f"built build/{name}.cue with {len(drawn)} of {len(entries)} texts in English")

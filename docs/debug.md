@@ -36,4 +36,6 @@ state and every file read: the way to find a proof for a new scene).
 - Load is greyed out until the card holds a save; `menu_load` saves first.
 - The proof byte 0x8000FFF0 is written by `warp.lua` after the scene's own check of game RAM (`want`) has held.
 - Not reached: battle quotes on special pairs of units (use `ev_*` or `msg_*`) and a win by play.
-- Names of enemies and skills have no viewer yet; `docs/re/strips.md` has their pictures.
+- Names of enemies and skills have no viewer yet; `docs/re/strips.md` has their pictures. `enemy_hover`, `enemy_info`,
+  `enemy_text`, `fight_learn` and `item_got` show their boxes with one example each.
+- Button names are `triangle`, `square`, `circle`, `cross`; an unknown one (`l1`) ends the run without a shot.

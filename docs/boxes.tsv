@@ -1,0 +1,17 @@
+# Text boxes, measured on the marker disc (docs/re/boxes.md). group, wrap (px: tools/insert.py checks the width in pixels), pixels per line, shot, lines, note
+dialogue	px	194	work/qa/shots/box_dialogue.png	3	196 x 48 picture; top and bottom box alike
+stat	px	44	work/qa/shots/box_stat.png	1	a two-digit number stands 48 px in; five of the twelve are drawn
+user	px	70	work/qa/shots/box_user.png	1
+spell	px	118	work/qa/shots/box_spell.png	1	list with cost, "learned" box
+name_wa	px	86	work/qa/shots/box_name_wa.png	1	subject of "reached level N" and "learned SPELL"
+name	px	70	work/qa/shots/box_name.png	1	also the nameplate in the dialogue box, cut off after 72 px
+unit	px	110	work/qa/shots/box_unit.png	1	enemies: pop-up at the cursor, info page
+unitclass	px	78	work/qa/shots/box_unitclass.png	1	the party's classes: panel beside the menus, 80 px
+status	px	31	work/qa/shots/box_status.png	1	32 px strip with LV right behind it
+item	px	118	work/qa/shots/box_item.png	1	lists, shop, "got ITEM" box
+itemdesc	px	272	work/qa/shots/box_itemdesc.png	4	the page cursor covers line 4 from 276 px
+spelldesc	px	272	work/qa/shots/box_spelldesc.png	4
+unitdesc	px	272	work/qa/shots/box_unitdesc.png	4
+day	px	126	work/qa/shots/box_day.png	2	drawn at double size
+stage	px	150	work/qa/shots/box_stage.png	1	save and load screens
+save	px	0	work/qa/shots/box_save.png	1	29 characters of Shift-JIS, not pixels: insert.save_title
