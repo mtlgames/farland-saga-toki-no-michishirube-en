@@ -32,7 +32,8 @@ Decompile again: `tools/ghidra/DecompAll.java` (command in its header), then `to
 | 134-240, 756 | VAG samples |
 | 253, 757, 808-810 | no text seen; 253 is a set of 8bpp animation frames (**guess**), 752 and 754 are palettes |
 | 289-299, 1218-4272 | sprites |
-| 309-545 | stage data and event scripts (**guess**: 309-326 start with offsets, 327-399 with small numbers) |
+| 309-326 | event scripts, chapter 0-17 (`events.md`) |
+| 327-545 | stage data (**guess**: 327-399 start with small numbers) |
 | 546-625 | scenery pieces, 8bpp, 256 wide |
 | 725 | a tile screen cut 4 bytes short; `screens.py` skips it |
 | 829-1147, 1151-1169 | 1bpp text (`strips.md`) |
