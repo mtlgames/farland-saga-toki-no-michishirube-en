@@ -1,0 +1,62 @@
+[
+ {
+  "id": "class:0",
+  "jp": "魔法使い",
+  "en": "",
+  "box": "class"
+ },
+ {
+  "id": "class:1",
+  "jp": "剣士",
+  "en": "",
+  "box": "class"
+ },
+ {
+  "id": "class:2",
+  "jp": "ヒーラー",
+  "en": "",
+  "box": "class"
+ },
+ {
+  "id": "class:3",
+  "jp": "シャーマン",
+  "en": "",
+  "box": "class"
+ },
+ {
+  "id": "class:4",
+  "jp": "セイレーン",
+  "en": "",
+  "box": "class"
+ },
+ {
+  "id": "class:5",
+  "jp": "ハンター",
+  "en": "",
+  "box": "class"
+ },
+ {
+  "id": "class:6",
+  "jp": "精霊使い",
+  "en": "",
+  "box": "class"
+ },
+ {
+  "id": "class:7",
+  "jp": "軟弱者",
+  "en": "",
+  "box": "class"
+ },
+ {
+  "id": "class:8",
+  "jp": "かじ屋見習い",
+  "en": "",
+  "box": "class"
+ },
+ {
+  "id": "class:9",
+  "jp": "ストレンジャー",
+  "en": "",
+  "box": "class"
+ }
+]

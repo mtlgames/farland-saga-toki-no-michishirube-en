@@ -15,7 +15,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Original disc: `rom/` (gitignored; one track, SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Unpacked: `work/tree/`, `work/layout.xml`.
 - Tools, all gitignored, version and URL in each `SOURCE.txt`: `tools/pcsx/` (PCSX-Redux QA fork, qa-2), `tools/bios/scph5500.bin`, `tools/mkpsxiso/` (v2.30), `tools/armips/` (v0.11.0), `tools/xdelta3/` (v3.1.0). Refetch: `tools/sk.py fetch_emu.py pcsx|psx-bios|mkpsxiso|armips|xdelta3`.
 - Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Text: `script/`, written by `tools/extract.py` (keeps English already there; `docs/re/text.md`). Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.

@@ -1,0 +1,11 @@
+# Gotchas for the skill
+
+One line each: the reference file it belongs in, then the fact.
+
+- `references/pipeline.md` §Extract: text stored as finished pictures can be read exactly without OCR. Collect the distinct
+  grid cells, let MS Gothic's embedded 13/14 px bitmaps propose a label for each (blurred cosine match, small shifts:
+  about 99% right), check the labels on one sheet, then redraw every picture from its text as the roundtrip test.
+- `references/pipeline.md` §Extract: when a glyph table is the source of truth, store where each glyph is on the disc
+  instead of its bitmap; the repo then holds no game data.
+- `references/pipeline.md` §Extract: a redraw test can't see a label that is wrong everywhere. Have a reviewer read each
+  character in two of its lines.

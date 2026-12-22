@@ -9,7 +9,7 @@
   Message n runs from entry n to entry n+1; a table ends with the chapter's last sector.
 - Messages per chapter: 196 292 179 166 209 155 117 148 116 125 133 130 104 26 236 108 220.
 - 143 pictures repeat an earlier one, so translate by picture and allow per-id overrides.
-- **guess**: event scripts in files 309-545 name the ids. Which speaker says a line is not decoded yet.
+- Event scripts name the ids and the speakers (`events.md`).
 
 ## Message block (**verified**: `FUN_8017cc90`, `FUN_8017cd88`; decoded text equals the screen in `work/re/b`)
 | Offset | Content |
@@ -29,6 +29,4 @@
 - The build can draw proportional English into the 196 x 48 picture. No font, control code or text routine is involved,
   so no engine change is needed for dialogue unless 3 lines are too few.
 - The count and times must be rewritten to match: cells used by the English, times spread over the same voice clip.
-- **guess**: value 0 is transparent, 1 to 3 are shadow and ink shades. Read the palette in phase 5.
-- Extraction is transcription: 2,660 pictures (2,517 distinct) have to be read. The glyphs come from one bitmap font, so
-  distinct cells can be collected, labelled once and turned back into text exactly.
+- Pixel values, the shadow rule and the Japanese text: `text.md`.

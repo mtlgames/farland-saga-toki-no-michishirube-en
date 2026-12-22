@@ -1,0 +1,74 @@
+[
+ {
+  "id": "user:0",
+  "jp": "カリン",
+  "en": "",
+  "box": "user"
+ },
+ {
+  "id": "user:1",
+  "jp": "アル",
+  "en": "",
+  "box": "user"
+ },
+ {
+  "id": "user:2",
+  "jp": "アリス",
+  "en": "",
+  "box": "user"
+ },
+ {
+  "id": "user:3",
+  "jp": "サーラ",
+  "en": "",
+  "box": "user"
+ },
+ {
+  "id": "user:4",
+  "jp": "ラディッシュ",
+  "en": "",
+  "box": "user"
+ },
+ {
+  "id": "user:5",
+  "jp": "ソフィア",
+  "en": "",
+  "box": "user"
+ },
+ {
+  "id": "user:6",
+  "jp": "ルル",
+  "en": "",
+  "box": "user"
+ },
+ {
+  "id": "user:7",
+  "jp": "ソーン",
+  "en": "",
+  "box": "user"
+ },
+ {
+  "id": "user:8",
+  "jp": "ジャン",
+  "en": "",
+  "box": "user"
+ },
+ {
+  "id": "user:9",
+  "jp": "全員",
+  "en": "",
+  "box": "user"
+ },
+ {
+  "id": "user:10",
+  "jp": "女性のみ",
+  "en": "",
+  "box": "user"
+ },
+ {
+  "id": "user:11",
+  "jp": "魔術師以外",
+  "en": "",
+  "box": "user"
+ }
+]

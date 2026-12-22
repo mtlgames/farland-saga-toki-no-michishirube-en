@@ -1,0 +1,452 @@
+[
+ {
+  "id": "stage:0",
+  "jp": "仕事をください",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:1",
+  "jp": "初仕事",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:2",
+  "jp": "夜は更けて",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:3",
+  "jp": "ギルドマスター",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:4",
+  "jp": "パパは心配性",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:5",
+  "jp": "家出娘はいずこ",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:6",
+  "jp": "アリス誘拐！？",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:7",
+  "jp": "倉庫での戦闘",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:8",
+  "jp": "街は眠る",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:9",
+  "jp": "家出お嬢様参戦",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:10",
+  "jp": "泥だらけの戦い",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:11",
+  "jp": "乙女の怒り",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:12",
+  "jp": "私お嫁に行くわ",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:13",
+  "jp": "押し掛け爆弾娘参戦",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:14",
+  "jp": "ストーカーにご用心",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:15",
+  "jp": "ガストンの災難",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:16",
+  "jp": "愛しのカトリーヌ",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:17",
+  "jp": "カトリーヌ安静",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:18",
+  "jp": "カリン、スカウトに行く",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:19",
+  "jp": "想いを歌に",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:20",
+  "jp": "ホールでの戦い",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:21",
+  "jp": "屋根の上の戦い",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:22",
+  "jp": "アリス奪還作戦！",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:23",
+  "jp": "ボートハウスの死闘",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:24",
+  "jp": "アリス救出の夜",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:25",
+  "jp": "お気楽羽娘参戦",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:26",
+  "jp": "水着が欲しい",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:27",
+  "jp": "カトリーヌ逆襲！",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:28",
+  "jp": "今夜見る夢は・・・？",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:29",
+  "jp": "心の傷",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:30",
+  "jp": "鉱山の魔獣",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:31",
+  "jp": "地底の支配者",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:32",
+  "jp": "光を求めて",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:33",
+  "jp": "トロッコでＧＯ！",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:34",
+  "jp": "二日ぶりの帰還",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:35",
+  "jp": "祭の朝",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:36",
+  "jp": "栄冠は誰の手に",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:37",
+  "jp": "カニが来た",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:38",
+  "jp": "宴の後",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:39",
+  "jp": "ある親方の死",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:40",
+  "jp": "サウナで汗を流そう",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:41",
+  "jp": "男は強く逞しく",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:42",
+  "jp": "ジャンの凱旋",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:43",
+  "jp": "朝風呂で爽やか",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:44",
+  "jp": "あなたはだあれ？",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:45",
+  "jp": "闘いすんで日が暮れて",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:46",
+  "jp": "遠い日の約束",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:47",
+  "jp": "ゴーストバスターズ出動",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:48",
+  "jp": "堕天使ｖ．ｓ．堕天使",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:49",
+  "jp": "嵐の前夜",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:50",
+  "jp": "最後の休日",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:51",
+  "jp": "出港直前",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:52",
+  "jp": "灯台１階の戦闘",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:53",
+  "jp": "灯火再び",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:54",
+  "jp": "灯台２階の戦闘",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:55",
+  "jp": "灯台３階の戦闘",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:56",
+  "jp": "海上の決戦",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:57",
+  "jp": "ギルドの人さらい？",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:58",
+  "jp": "アリス危機一髪！",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:59",
+  "jp": "暗黒街",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:60",
+  "jp": "地下牢を目指せ",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:61",
+  "jp": "炊事場でバトル",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:62",
+  "jp": "二階突入！",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:63",
+  "jp": "低血圧な人々",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:64",
+  "jp": "ギルド大決戦！",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:65",
+  "jp": "ただ一つの真実",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:66",
+  "jp": "裁きを下す者",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:67",
+  "jp": "時を視る者",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:68",
+  "jp": "アルのいない朝",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:69",
+  "jp": "仲間と共に",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:70",
+  "jp": "天空へと駆ける",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:71",
+  "jp": "長き彷徨の果てに",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:72",
+  "jp": "復讐の天使",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:73",
+  "jp": "アルの戦い",
+  "en": "",
+  "box": "stage"
+ },
+ {
+  "id": "stage:74",
+  "jp": "時と空間の狭間で",
+  "en": "",
+  "box": "stage"
+ }
+]

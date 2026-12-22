@@ -16,4 +16,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `dialogue.md` | message ids, pointer tables, picture and voice block | verified |
 | `events.md` | event scripts (who speaks each line), RAM map | verified, one guess |
 | `strips.md` | names, labels, descriptions, day and stage titles; the save title | layouts verified, some uses guessed |
+| `text.md` | the font, reading the pictures into `script/`, dialogue pixel values | verified |
 | `graphics.md` | screen and sprite formats, list of all Japanese drawn as graphics | formats verified; survey from files, short tour |

@@ -1,0 +1,236 @@
+[
+ {
+  "id": "spell:0",
+  "jp": "フレイムバースト",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:1",
+  "jp": "メルト",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:2",
+  "jp": "ヒートブレード",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:3",
+  "jp": "エクスプロージョン",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:4",
+  "jp": "フラッシュ",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:8",
+  "jp": "イフリート",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:9",
+  "jp": "ピュリファイ",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:10",
+  "jp": "フリーズ",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:11",
+  "jp": "ブリザード",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:12",
+  "jp": "レストア",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:13",
+  "jp": "マカブルダンス",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:18",
+  "jp": "スノードラゴン",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:19",
+  "jp": "ライトニング",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:20",
+  "jp": "ヘイスト",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:21",
+  "jp": "エイド",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:22",
+  "jp": "ミュート",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:23",
+  "jp": "ララバイ",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:24",
+  "jp": "チアリング",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:25",
+  "jp": "サンダードラゴン",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:27",
+  "jp": "サイレンス",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:28",
+  "jp": "バニッシュ",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:29",
+  "jp": "ストーンエッジ",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:30",
+  "jp": "オーダー",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:31",
+  "jp": "アース",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:32",
+  "jp": "プロテクション",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:33",
+  "jp": "ガスクラウド",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:34",
+  "jp": "レビテート",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:38",
+  "jp": "メテオ",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:39",
+  "jp": "ヒーリング",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:40",
+  "jp": "リザレクション",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:43",
+  "jp": "マジックシールド",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:44",
+  "jp": "リカバリー",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:49",
+  "jp": "ペトロクラウド",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:50",
+  "jp": "ホールド",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:51",
+  "jp": "パペット",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:52",
+  "jp": "ダークフォース",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:53",
+  "jp": "滅神乱舞",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:54",
+  "jp": "ライフスティール",
+  "en": "",
+  "box": "spell"
+ },
+ {
+  "id": "spell:62",
+  "jp": "デス・モーメント",
+  "en": "",
+  "box": "spell"
+ }
+]

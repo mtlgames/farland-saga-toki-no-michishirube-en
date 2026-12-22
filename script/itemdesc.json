@@ -1,0 +1,1070 @@
+[
+ {
+  "id": "itemdesc:0",
+  "jp": "どこでも生えている一般的な薬草。\n体力を２０回復する。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:1",
+  "jp": "体内の毒を中和する作用がある。\n苦くてあまつさえ臭い。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:2",
+  "jp": "薬草のエキスを集めたものらしいのだが、\n妖精から手に入ることが多いので、\nこう呼ばれている。\n体力が４０、魔力が１０回復する。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:3",
+  "jp": "ポリポリとしていて、栄養がある。\n酒のつまみに最適。\n体力が６０回復する。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:4",
+  "jp": "薬草のエキスをさらに凝縮したもの。\n体力が１００回復する。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:5",
+  "jp": "これを使うと、気絶以外のすべての状態が\n回復する。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:6",
+  "jp": "主成分はアンモニア。眠っている人や、\n気絶している人を一撃でたたき起こす。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:7",
+  "jp": "北のさむ〜い土地で作られているお酒。\n力つきた人、凍った人に有効。ウオツカ\nと書いてウオッカと読む。\n体力を１００と魔力を少し回復させる。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:8",
+  "jp": "麦から造られるお酒。\n力つきた人を気がつかせる他に、\n凍った人を溶かす力もある。\n体力を完全に、魔力を少し回復させる。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:9",
+  "jp": "一般的な剣で、初心者に最適。\n威力もそれなり。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:10",
+  "jp": "幅広の剣。\nロングソードよりちょっと強い。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:11",
+  "jp": "片手でも両手でも使える剣。\n威力は高い。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:12",
+  "jp": "大型の剣で、切れ味も鋭い。\n威力はかなりのもの。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:13",
+  "jp": "波形の刃を持つ大型の剣\n幾重にも傷をつけたような裂傷を与える\nとても凶悪な剣。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:14",
+  "jp": "とっても大きな剣。\n非常に重くて敏捷度が下がってしまうが、\n威力は絶大。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:15",
+  "jp": "氷の魔法がかけられた剣。\n刀身はひんやりとして気持ちがいい。\n火の属性の魔物に対して威力を発揮する。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:16",
+  "jp": "炎の魔法がかけられた剣。\n刀身はかなり熱いので取り扱いには注意。\n水の属性の魔物に対して威力を発揮する。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:17",
+  "jp": "風の魔法がかけられた剣。\n刀身に触れるとバチッっとくるので注意。\n土の属性の魔物に対して威力を発揮する。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:18",
+  "jp": "文字どうり神を倒す為だけに作られた剣\n最強の破壊力を持つ。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:19",
+  "jp": "腕に巻くバンド。\n気休め程度の威力しかない。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:20",
+  "jp": "パンチの威力を高めるナックル。\nこれで殴られると、ちょっと痛い。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:21",
+  "jp": "虎の爪といわれる鉄製のカギ爪。\nこれでひっかかれると少し痛い。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:22",
+  "jp": "ナックルの強化版。\nこれで殴られると、けっこう痛い。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:23",
+  "jp": "銀狼の牙といわれる銀製のカギ爪。\nこれでひっかかれると非常に痛い。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:24",
+  "jp": "龍の爪といわれる金属製のカギ爪。\nこれでひっかかれると強烈に痛い。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:25",
+  "jp": "武闘家の理想、明鏡止水の心を使用者に\n与え、秘めたる力をひき出すという。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:26",
+  "jp": "大地の魔力が宿るグローブ。\nこれで殴られると、かなり痛い。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:27",
+  "jp": "風の魔力が宿るグローブ。\n殴られるとしばらくしびれて痛い。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:28",
+  "jp": "闇の魔人が造り出したといわれる手袋。\n殴られると痛さのあまり、声もでない。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:29",
+  "jp": "魔法を少し覚えた程度の者が持つ杖。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:30",
+  "jp": "ある程度の魔法が使える者が持つ杖。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:31",
+  "jp": "炎術士が好んで持つ杖。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:32",
+  "jp": "錬金術師が好んで持つ杖。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:33",
+  "jp": "熟練した炎術士が好んで持つ杖。\nまさにカリンのためだけに作られた様な杖。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:34",
+  "jp": "偉大なる賢者が持つ杖。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:35",
+  "jp": "炎の魔力が宿った杖。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:36",
+  "jp": "古の大魔法使いが作った業火の炎を\n宿した杖。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:37",
+  "jp": "鉄の鎖で出来た鞭。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:38",
+  "jp": "かじ屋が仕事で使う道具。\n戦闘にはあまり向かない。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:39",
+  "jp": "集団戦闘用のすごく長い槍。\n個人で使うのにはあまり向かない。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:40",
+  "jp": "単純な先端がついている軽い槍。\n威力はいまひとつ。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:41",
+  "jp": "古くから使われている三又槍。\n長い柄の先に槍状の刃が３本ついている。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:42",
+  "jp": "戦闘用の巨大なフォーク。\n三本の刃をもつ槍の一種。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:43",
+  "jp": "長い柄の先に切っ先がある槍。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:44",
+  "jp": "実戦用の頑丈な槍。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:45",
+  "jp": "斧と長槍を組み合わせた武器。\n周囲の敵をなぎ払う攻撃が有効。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:46",
+  "jp": "海神トリトーンの霊力が込められた槍。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:47",
+  "jp": "女神ヴァルキリアの霊力が込められた槍。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:48",
+  "jp": "神々が使ったとされる偉大な槍。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:49",
+  "jp": "よそ行き用の手袋。白くてとっても軽い。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:50",
+  "jp": "親指だけ分かれた二股の手袋。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:51",
+  "jp": "手首まである手袋。\n羽毛が詰まっているのでとても丈夫。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:52",
+  "jp": "晩餐会用の腕まである手袋。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:53",
+  "jp": "最高級のシルクでできたレースのついた\n腕まである手袋。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:54",
+  "jp": "王侯、貴族用の特注品。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:55",
+  "jp": "ミスリルを糸状にして縫い上げた手袋。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:56",
+  "jp": "鳥の羽を編み込んだコート。\n耐水性がよい。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:57",
+  "jp": "魔法に対する抵抗が増す指輪。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:58",
+  "jp": "青銅で出来た鎧。\n防御効果はそこそこ。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:59",
+  "jp": "木でできた子供用のおもちゃ。\n短い杖なので全然攻撃に向かない。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:60",
+  "jp": "とっても素敵なステッキ。\nだが、威力は期待しないほうがいい。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:61",
+  "jp": "グルグルな目が回りそうな模様が入った杖。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:62",
+  "jp": "かわいい妖精の絵の入った杖。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:63",
+  "jp": "相手を黙らせる魔法がかけられた護身用\nの杖。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:64",
+  "jp": "鉄でできた黒光りした杖。\nこれで殴られると、かなり痛い。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:65",
+  "jp": "毒々しい紫や緑の入った変な色の杖。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:66",
+  "jp": "いろんな人や物とお友達になる事が\nできる杖？",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:67",
+  "jp": "水晶でできたすごく透き通った空を飛ぶ夢を\n叶えてくれる杖。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:68",
+  "jp": "金剛石が散りばめられたすごい杖。\n奇麗さもすごいが、攻撃の威力もすごい。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:69",
+  "jp": "最も基本的な短剣。その扱いやすさから、\n護身用としてよく使われる。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:70",
+  "jp": "銀製の短剣。ほんの少しではあるが、\n闇の魔物に対する攻撃力が高い。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:71",
+  "jp": "刀身が木の葉のような形をしている、\n接近戦用の小剣。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:72",
+  "jp": "刀身に毒が塗り込められた短剣。\n強力な毒なので取り扱いに注意。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:73",
+  "jp": "眠りの魔法が込められたナイフ。\nこれで切られると高確率で眠ってしまう。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:74",
+  "jp": "柄に魔力封じ込まれたが石があるため、\n飛行する事ができる上威力も絶大。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:75",
+  "jp": "華麗な彫刻の彫り込まれた対になった２本の\nナイフ。切れ味抜群。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:76",
+  "jp": "異国で作られ、鍛え抜かれた短刀。\nその見事なまでの鍛冶の技術により、\n光の魔力を宿したという。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:77",
+  "jp": "犠牲者の魂を破壊してしまうといわれる、\n恐ろしい闇の短剣。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:78",
+  "jp": "#予備",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:79",
+  "jp": "綿を入れキルティングを施した布製の鎧。\n衝撃を和らげる程度の威力しかない。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:80",
+  "jp": "柔らかい革の鎧。\n軽量で、動きやすいのが特徴。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:81",
+  "jp": "オイルで煮込んで作られた硬い革の鎧。\n防御効果はそこそこ。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:82",
+  "jp": "レザーアーマーの表面に、金属製の輪が縫い\n付けられたもの。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:83",
+  "jp": "レザーアーマーの表面に、小さな鉄板が\n鱗状に縫い付けられたもの。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:84",
+  "jp": "鉄製の胸当て。最も単純な鎧の一つだが、\nかなりの効果を期待できる。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:85",
+  "jp": "レザーマーマーの表面に、金属の小片が\n縫い付けられたもの。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:86",
+  "jp": "金属製の輪を、鎖状につなぎ合わせた鎧。\n動きやすく防御効果も高い。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:87",
+  "jp": "全身を編み込まれた針金で覆う形の鎧。\nチェインメイルよりも多少動きづらい。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:88",
+  "jp": "チェインメイルの上から、全身を金属の板で\n覆った甲冑。防御効果も重量も最高クラス。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:89",
+  "jp": "氷の魔法が込められたチェインメイル。\n水系の攻撃には強いのだが、火には弱い。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:90",
+  "jp": "ミスリル鉱で作られたチェインメイル。\n軽くて頑丈なうえ、対魔法効果も備える。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:91",
+  "jp": "龍の鱗を用いたスケールアーマー。\n高い防御効果と対魔法効果を備える。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:92",
+  "jp": "聖なる加護を受けたプレートメイル。\n大変高価ではあるが防御力は最高。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:93",
+  "jp": "神の力が宿った最強の鎧。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:94",
+  "jp": "動きやすく体にぴったり。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:95",
+  "jp": "隠密行動に優れた服。\n行動力がかなり上がる。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:96",
+  "jp": "影にひそんで獲物を狙うのに最適。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:97",
+  "jp": "絹でできたロープ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:98",
+  "jp": "特殊な魔法繊維でできた最高級のローブ。\n対魔法効果に優れる。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:99",
+  "jp": "軍事用に作られたコートで、主に下級兵士\nが使用する。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:100",
+  "jp": "動きやすいように設計された闘技用の服。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:101",
+  "jp": "龍の刺繍が施された道着。\nほんの少し対魔法効果がある。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:102",
+  "jp": "風の魔神、ジンの力が宿った衣。\n身につけていると常に風を纏い、行動力が\n格段に跳ね上がる。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:103",
+  "jp": "一流の闘士が着用する戦闘服。\n最高クラスの防御効果を誇る。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:104",
+  "jp": "アリスお気に入りのかわいい服。\n値段は高いが冒険には最悪。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:105",
+  "jp": "貴族や比較的裕福な家の普段着。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:106",
+  "jp": "シルクの晩餐会用のドレス。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:107",
+  "jp": "スリットの入った黄色の縁に赤色の服。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:108",
+  "jp": "天使が地上に降りた時に忘れて行ったと\n言われている羽衣で、飛行する事ができる。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:109",
+  "jp": "お子様用のかわいらしい服。\n効果は衝撃をほんの少しやわらげる程度。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:110",
+  "jp": "白色の毛糸で編んだチョッキ。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:111",
+  "jp": "下級の魔法使いが着用する法衣。\n防御効果は、ほとんど期待できない。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:112",
+  "jp": "中級の魔術師が着る魔導衣。\n魔法が込められているため、普通の服より\n高い防御力が見込める。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:113",
+  "jp": "魔法に熟練した者が好んで使う服。\n風の魔力がちょっと込められている。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:114",
+  "jp": "炎の魔力が込められたローブ。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:115",
+  "jp": "高位の魔法を習得した魔導師が着る服。\n付与魔法が幾重にも重ねがけされた、\n高性能の魔導衣で、効果は最高クラス。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:116",
+  "jp": "偉大な賢者が、作り出したといわれる服。\n服の中では最高の防御力を誇る。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:117",
+  "jp": "はめると魔法に対する抵抗力が増す指輪。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:118",
+  "jp": "はめると防御力が増す魔法の指輪。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:119",
+  "jp": "火の魔法がかけられた指輪。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:120",
+  "jp": "水の魔法がかけられた指輪。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:121",
+  "jp": "これを身につけたものは、文字通り疾風の\nごとき移動力を手に入れる。ちなみに、\n『しっぷう』ではなく『はやて』と読む。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:122",
+  "jp": "土の魔法がかけられた指輪。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:123",
+  "jp": "闇の魔法がかけられた指輪。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:124",
+  "jp": "聖職者の祈りが込められた指輪。\n身に付けると相手を労わる気持ちが\n強くなるため、攻撃を手加減してしまう。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:125",
+  "jp": "風の魔神、ジンが封じられた腕輪。身に\nつけると、体が軽くなり空を飛べるよう\nになる。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:126",
+  "jp": "暗黒の魔法がかけられた指輪。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:127",
+  "jp": "炎の魔法がかけられた指輪。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:128",
+  "jp": "普通より速く動ける様になる不思議な腕輪。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:129",
+  "jp": "#敵剣Ａ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:130",
+  "jp": "#敵剣Ｂ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:131",
+  "jp": "#敵剣Ｃ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:132",
+  "jp": "#敵剣Ｄ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:133",
+  "jp": "#敵剣Ｅ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:134",
+  "jp": "#敵槍Ａ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:135",
+  "jp": "#敵槍Ｂ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:136",
+  "jp": "#敵槍Ｃ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:137",
+  "jp": "#敵槍Ｄ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:138",
+  "jp": "#敵槍Ｅ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:139",
+  "jp": "#敵大剣Ａ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:140",
+  "jp": "#敵大剣Ｂ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:141",
+  "jp": "#敵大剣Ｃ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:142",
+  "jp": "#敵大剣Ｄ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:143",
+  "jp": "#敵大剣Ｅ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:144",
+  "jp": "#毒の爪Ｃ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:145",
+  "jp": "#石化の爪",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:146",
+  "jp": "#毒の爪Ｄ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:147",
+  "jp": "#予備",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:148",
+  "jp": "#予備",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:149",
+  "jp": "#予備",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:150",
+  "jp": "#予備",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:151",
+  "jp": "#予備",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:152",
+  "jp": "#予備",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:153",
+  "jp": "#予備",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:154",
+  "jp": "食べると体力が増加する魔法のキノコ。\nとっても美味しい。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:155",
+  "jp": "読むと魔力が増加する古の魔導書。\nとっても難しい。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:156",
+  "jp": "腕力が増す貴重な実。\n奇妙な味がするらしい・・・。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:157",
+  "jp": "神々の加護により、防御力が増す\nありがたい石。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:158",
+  "jp": "読むと知識が増加する書物。\nでも、読んでると眠くなるので注意。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:159",
+  "jp": "魔力に対する抵抗力が増す秘石。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:160",
+  "jp": "魔法のエキスを詰め込んだ回復剤。\n魔力が３０回復する。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:161",
+  "jp": "食べると失われた魔力が蘇るという、\n魔界に咲く花。\n魔力が１００回復する。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:162",
+  "jp": "あらゆる状態を回復させ、体力と魔力が\n全快する聖なる薬。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:163",
+  "jp": "何かは何かである。それ以外の何物でも\nない。結局のところ、よくわからない。\nわからないから誰も使えない。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:164",
+  "jp": "火の魔力が宿る、ルビーのペンダント。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:165",
+  "jp": "水の魔力が宿る水晶のペンダント。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:166",
+  "jp": "風の魔力が宿る水晶のペンダント。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:167",
+  "jp": "大地の魔力が宿る黄金のペンダント。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:168",
+  "jp": "光の祝福を受けた真珠のペンダント。",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:169",
+  "jp": "#敵弓Ａ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:170",
+  "jp": "#敵弓Ｂ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:171",
+  "jp": "#敵弓Ｃ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:172",
+  "jp": "#敵弓Ｄ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:173",
+  "jp": "#敵弓Ｅ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:174",
+  "jp": "#爪Ａ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:175",
+  "jp": "#爪Ｂ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:176",
+  "jp": "#毒の爪Ａ",
+  "en": "",
+  "box": "itemdesc"
+ },
+ {
+  "id": "itemdesc:177",
+  "jp": "#毒の爪Ｂ",
+  "en": "",
+  "box": "itemdesc"
+ }
+]

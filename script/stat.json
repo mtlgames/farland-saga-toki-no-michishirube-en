@@ -1,0 +1,74 @@
+[
+ {
+  "id": "stat:0",
+  "jp": "攻撃力",
+  "en": "",
+  "box": "stat"
+ },
+ {
+  "id": "stat:1",
+  "jp": "防御力",
+  "en": "",
+  "box": "stat"
+ },
+ {
+  "id": "stat:2",
+  "jp": "知力",
+  "en": "",
+  "box": "stat"
+ },
+ {
+  "id": "stat:3",
+  "jp": "魔抗力",
+  "en": "",
+  "box": "stat"
+ },
+ {
+  "id": "stat:4",
+  "jp": "敏捷さ",
+  "en": "",
+  "box": "stat"
+ },
+ {
+  "id": "stat:5",
+  "jp": "火の属性",
+  "en": "",
+  "box": "stat"
+ },
+ {
+  "id": "stat:6",
+  "jp": "水の属性",
+  "en": "",
+  "box": "stat"
+ },
+ {
+  "id": "stat:7",
+  "jp": "風の属性",
+  "en": "",
+  "box": "stat"
+ },
+ {
+  "id": "stat:8",
+  "jp": "土の属性",
+  "en": "",
+  "box": "stat"
+ },
+ {
+  "id": "stat:9",
+  "jp": "光の属性",
+  "en": "",
+  "box": "stat"
+ },
+ {
+  "id": "stat:10",
+  "jp": "闇の属性",
+  "en": "",
+  "box": "stat"
+ },
+ {
+  "id": "stat:11",
+  "jp": "移動力",
+  "en": "",
+  "box": "stat"
+ }
+]
