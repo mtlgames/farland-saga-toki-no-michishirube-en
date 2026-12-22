@@ -1,0 +1,8 @@
+# cold boot, title, New Game (the cursor starts on Continue), past the "Episode II" card to the first scene
+1000 -
+6 start
+300 -
+6 down
+60 -
+6 circle
+1200 -
