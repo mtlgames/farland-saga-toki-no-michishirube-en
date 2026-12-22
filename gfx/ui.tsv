@@ -169,7 +169,7 @@
 1170	160	169	40	13	l	Agility
 1170	22	122	41	13	l	Experience
 1170	27	146	27	13	l	Element
-1171	174	66	27	13	l	Element
+1171	169	66	32	13	l	Element
 1172	160	73	26	13	l	HP
 1172	160	89	26	13	l	MP
 1172	160	105	40	13	l	Attack
@@ -195,11 +195,11 @@
 1176	18	161	34	13	c	Cancel
 1176	80	48	56	14	l	Usable By	ink=1 shadow=68
 1176	80	120	26	14	l	Effects	ink=1 shadow=68
-1177	8	25	35	13	l	Weapon
-1177	8	49	35	13	l	Armor
-1177	8	73	35	13	l	Extra 1
-1177	8	97	36	13	l	Extra 2
-1177	8	121	35	13	l	Bag
+1177	7	25	36	13	l	Weapon
+1177	7	49	36	13	l	Armor
+1177	7	73	36	13	l	Extra 1
+1177	7	97	37	13	l	Extra 2
+1177	7	121	36	13	l	Bag
 1178	33	64	27	13	l	You own
 1178	84	64	96	13	l	of these
 1178	217	78	41	13	l	Gold
@@ -290,7 +290,7 @@
 1198	55	34	25	11	c	Yes
 1198	106	34	35	11	c	No
 1199	70	17	81	13	l	Overwrite this
-1199	85	33	78	13	c	save?
+1199	70	33	93	13	l	save?
 1199	79	58	25	11	c	Yes
 1199	130	58	35	11	c	No
 1200	32	42	125	13	c	received as a reward!

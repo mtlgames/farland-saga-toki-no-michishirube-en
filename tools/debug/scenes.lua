@@ -124,6 +124,25 @@ return function(G)
   local function state(m) return function() return G.mode() == 1 and G.map_state() == m end end
   local function commands() local x, y = G.window(); return x == 28 and y == 2 end  -- the list of commands is open
 
+  -- the longest names (item id = strip + 1) and the largest numbers everywhere
+  local WIDE = { 68, 34, 164, 121, 127, 129 }
+  local function stress()
+    supply()
+    for i = 0, 19 do
+      G.w16(0x801E7F18 + i * 4, WIDE[i + 1] or i + 1); G.w16(0x801E7F1A + i * 4, 9999)
+    end
+    for a = G.UNITS, G.UNITS + 0x7C * 9, 0x7C do
+      if G.r16(a) ~= 0 then
+        G.w16(a + 4, 99); G.w16(a + 0x2C, 9999)
+        for o = 0x24, 0x2A, 2 do G.w16(a + o, 999) end
+        for i = 0, 3 do G.w16(a + 0x1C + i * 2, WIDE[i + 1]) end
+      end
+    end
+    G.w32(0x801CBEE4, 999999)
+  end
+  local STRESS = { units = 1, units_stats = 1, units_equipment_entry = 1, units_items = 1, unit = 1, skills = 1, items = 1,
+                   stats = 1, equipment = 1, equipment_entry = 1, equipment_give = 1, equipment_info = 1 }
+
   local UNITS, SAVED = "cross-down-circle", "cross-down3-circle-wait3-circle-wait6-circle-wait2"
   for name, m in pairs({
     -- the map's command list and what it opens
@@ -144,7 +163,13 @@ return function(G)
     equipment = { "circle-down4-circle", window(1177) }, equipment_entry = { "circle-down4-circle-circle", window(1176) },
     equipment_give = { "circle-down4-circle-circle-circle", window(1173) },
     equipment_info = { "circle-down4-circle-circle-down-circle", window(1174) },
-  }) do S["menu_" .. name] = menu(m[1], m[2]) end
+  }) do
+    S["menu_" .. name] = menu(m[1], m[2])
+    if STRESS[name] then
+      S["stress_" .. name] = menu(m[1], m[2])
+      S["stress_" .. name].on_arm = stress
+    end
+  end
 
   local CAST = "circle-down-circle-circle-down2-circle"
   S.fight_confirm = fight(CAST, window(1198))
@@ -184,10 +209,18 @@ return function(G)
   S.shop_goods_amount = shop(GOODS, "circle-circle", window(1178))
   S.shop_arms = shop(ARMS)
   S.shop_arms_info = shop(ARMS, "down-circle-circle", window(1174))
+  S.shop_arms_effects = shop("26_29", "down-circle-circle", window(1174))  -- the items with the most effects
+  S.shop_arms_effects_2 = shop("29_26", "down-circle-circle", window(1174))
   S.shop_arms_buyer = shop(ARMS, "circle-circle", window(1184))
   S.shop_units = shop(ARMS, "down2-circle", window(1183))
   S.shop_sell_goods = shop(ARMS, "down2-circle-right3-circle-circle", window(1181))
   S.shop_sell_arms = shop(ARMS, "down2-circle-right-circle-circle", window(1176))
+
+  for name, route in pairs({ sell_goods = "down2-circle-right3-circle-circle", sell_arms = "down2-circle-right-circle-circle",
+                             buyer = "circle-circle", info = "down-circle-circle" }) do
+    S["stress_shop_" .. name] = shop("68_34_121_127_129", route)
+    S["stress_shop_" .. name].on_arm = stress
+  end
 
   S.title = title("wait1")
   S.title_menu = title("start-wait1", window(1206))
@@ -195,6 +228,20 @@ return function(G)
 
   S.item_got = { words = cat(setup(8), LIT, { 0x00, 0x25, 1, 48, END }), hold = 60,
                  want = function() return G.files[1192] end }
+
+  -- boxes that scripts open: questions, money, money with experience to share out, an item for a full bag
+  local function box(ops, file)
+    return { words = cat(setup(8), LIT, ops, { END }), hold = 60, want = function() return G.files[file] end }
+  end
+  for n, file in pairs({ [0] = 1208, 1205, 1195, 1209, 1203, 1204, [7] = 1199 }) do S["ask_" .. n] = box({ 0x00, 0x08, n }, file) end
+  S.money = box({ 0x00, 0x2C, 500 }, 1193)
+  S.reward = box({ 0x00, 0x09, 500, 300 }, 1200)
+  S.experience = box({ 0x00, 0x09, 0, 300 }, 1190)
+  S.bag_full = box({ 0x00, 0x25, 1, 1 }, 1189)
+  S.bag_full.each = function()
+    for i = 0, 19 do G.w16(0x801E7F18 + i * 4, 1); G.w16(0x801E7F1A + i * 4, 9999) end
+  end
+  S.boot = { want = function() return G.frame > 1000 end }  -- the makers' logos before the title
 
   -- goals of the battles, day cards, still pictures, animated pictures
   local function after(c, op, n) return { words = cat(setup(8), LIT, { op, n, END }), want = c } end
@@ -214,6 +261,10 @@ return function(G)
     S["screen_" .. n].hold = 250
   end
 
+  -- the attract mode with its profile cards, up to a while after the last one
+  S.attract = after(function() return G.files[286] end, 0x34, 0)
+  S.attract.hold = 1500
+
   -- the last event from its last battle on, the poem after it, and the staff roll
   S.ending = { words = event(17, 181), auto = true, want = function() return G.message() == 17219 end, hold = 5,
                stop_at = function() return G.message() == 17219 end }
@@ -222,7 +273,133 @@ return function(G)
   S.credits = after(mode(8), 0x34, 32)
   S.credits.hold = 4000
 
+  -- Strip viewer (drawn.lua, needs --debugger): the texts a..b of a group instead of the ones the screen shows
+  local VIEWS = {
+    itemdesc = { "circle-down2-circle", { "down", "up" } }, item = { "circle-down2-circle", { "down", "up" } },
+    spelldesc = { "circle-down-circle", { "down", "up" } }, spell = { "circle-down-circle", { "down", "up" } },
+    unitdesc = { "down2-wait1", { "square", "left", "circle", "cross" } },
+    unit = { "down2-wait1", { "up", "down" } }, name = { UNITS .. "-circle", { "cross", "circle" } },
+    status = { UNITS .. "-circle", { "cross", "circle" } },
+    stage = { SAVED .. "-cross-wait1-down4-circle-wait3", { "down", "up" } },
+    user = { "circle-down4-circle-circle-down-circle", { "cross", "circle" } },
+    name_wa = { CAST .. "-left-circle-wait8", {} },
+  }
+  local function view(group, a, b)
+    local v = VIEWS[group]
+    local s = fight(v[1])
+    s.view, s.pages = { [group] = { a, b } }, #v[2] > 0 and v[2] or nil
+    s.want = function() return not s.pages and G.all_viewed() end
+    if group == "stage" then  -- one save on the card: copy it to all seven rows, with the longest numbers
+      local each = s.each
+      s.each = function(n)
+        each(n)
+        if G.on_the_way then return end
+        local slots = G.r32(0x801CBF2C)
+        for i = 0, 6 do
+          for k = 0, 7 do G.w8(slots + i * 8 + k, G.r8(slots + k)) end
+          G.w8(slots + i * 8 + 1, i + 1); G.w8(slots + i * 8 + 2, 75); G.w16(slots + i * 8 + 6, 99 * 60 + 59)
+        end
+        G.w16(G.GP + 0x434, 7)
+      end
+    end
+    return s
+  end
+
+  -- Walks: from an open screen press the keys in turn, `count` times in all, with a shot before each press
+  local function walk(s, keys_, count)
+    local at, page = 0, 0
+    local want, each = s.want, s.each
+    s.each = function(n)
+      if each then each(n) end
+      if page > count or not G.armed or not L.route_done() or n < at then return end
+      if page == 0 and not want() then return end
+      if page > 0 then L.shot(string.format("v%04d.png", page)) end
+      page, at = page + 1, n + 40
+      if page <= count then L.press(keys_[(page - 1) % #keys_ + 1], 4) end
+    end
+    s.want = function() return page > count end
+    return s
+  end
+  for name, w in pairs({
+    field = { "cross", commands, { "down" }, 7 }, unit = { "circle", commands, { "down" }, 6 },
+    units = { UNITS, window(1183), { "right" }, 5 }, condition = { "cross-down2-circle", window(813), { "circle" }, 1 },
+    options = { "cross-down4-circle", window(1187), { "right", "left", "down" }, 30 },
+    equipment = { "circle-down4-circle-circle", window(1176), { "down" }, 5 },
+    stats = { "circle-down3-circle", window(1170), { "right" }, 2 },
+    end_turn = { "cross-circle", window(1208), { "left", "right" }, 2 },
+  }) do S["walk_" .. name] = walk(menu(w[1], w[2]), w[3], w[4]) end
+  S.walk_shop = walk(shop(ARMS), { "down" }, 4)
+  S.walk_shop_buy = walk(shop(GOODS, "circle"), { "down" }, 9)
+  S.walk_shop_amount = walk(shop(GOODS, "circle-circle", window(1178)), { "right", "up", "down", "left" }, 8)
+  S.walk_shop_units = walk(shop(ARMS, "down2-circle", window(1183)), { "right" }, 5)
+  S.walk_shop_sell = walk(shop(ARMS, "down2-circle-right3-circle-circle", window(1181)), { "up", "right", "right" }, 6)
+  S.walk_shop_buyer = walk(shop(ARMS, "circle-circle", window(1184)), { "right" }, 8)
+  S.walk_town = walk(town(4), { "right" }, 15)
+  S.walk_town_menu = walk(town(4, "cross", commands), { "down" }, 5)
+  S.walk_enemy = walk(fight("down2-square-wait1", window(1172)), { "left", "right" }, 2)
+  S.walk_confirm = walk(fight(CAST, window(1198)), { "left", "right" }, 2)
+
+  -- Messages about the memory card (labels a..b of file 1201): the load screen draws the lines about a save again
+  -- whenever the cursor moves; each time the next label stands there instead, the rest goes below the screen.
+  local function card(a, b)
+    local s = view("stage", 0, 0)
+    local n, last = a - 1, 0
+    local function gpr() return PCSX.getRegisters().GPR.n end
+    L.on_exec(0x801B5458, function()
+      local r = gpr()
+      if G.on_the_way or tonumber(r.a2) % 65536 < 20 then return end
+      if L.frame - last > 10 and n < b then n, last = n + 1, L.frame; r.a0, r.a1, r.a2 = n, 5, 21 else r.a0 = 60 end
+    end)
+    L.on_exec(0x801AD230, function()
+      local r = gpr()
+      if not G.on_the_way and tonumber(r.a1) % 65536 >= 20 then r.a1 = 30 end
+    end)
+    local ready, each = false, s.each
+    s.each = function(f)
+      if not ready then ready = true; G.all_viewed = function() return n >= b end end
+      each(f)
+    end
+    return s
+  end
+
+  -- Menu labels a..b of files 827 and 828, one at a time in the corner of the screen, for those no scene here shows in
+  -- their place (greyed-out rows, the turn's number)
+  local function labels(a, b)
+    local s, n, last = menu("circle", commands), a - 1, 0
+    s.pages, s.want = { "down", "up" }, function() return not s.pages end
+    L.on_exec(0x801AC900, function()
+      local r = PCSX.getRegisters().GPR.n
+      if G.on_the_way or L.frame - last < 10 or n >= b then return end
+      n, last = n + 1, L.frame
+      r.a0, r.a1, r.a2 = n, 1, 1
+    end)
+    local ready, each = false, s.each
+    s.each = function(f)
+      if not ready then ready = true; G.all_viewed = function() return n >= b end end
+      each(f)
+    end
+    return s
+  end
+  S.shop_sell_ask = walk(shop(ARMS, "down2-circle-right-circle-circle-down-circle", window(1175)), { "up", "down" }, 2)
+  -- a ring anyone can wear: its commands, then the slots after it was put on
+  S.menu_equip = walk(menu("circle-down4-circle-circle", window(1176)), { "down" }, 5)
+  S.menu_equipped = walk(menu("circle-down4-circle-circle-circle-wait1-circle-down4-circle", window(1177)), { "up" }, 4)
+  S.menu_remove = walk(menu("circle-down4-circle-circle-circle-wait1-circle-down4-circle-up4-circle", window(1176)), { "down" }, 5)
+  for _, s in ipairs({ S.menu_equip, S.menu_equipped, S.menu_remove }) do
+    s.on_arm = function()
+      supply()
+      for a = G.UNITS, G.UNITS + 0x7C * 9, 0x7C do if G.r16(a) ~= 0 then G.w16(a + 0x1C, 121) end end
+    end
+  end
+  S.next_turn = menu("cross-circle-left-circle-wait3", player_turn)
+
   return { scenes = S, pattern = function(name)
+    local l1, l2 = name:match("^labels_(%d+)_(%d+)$")
+    if l1 then return labels(tonumber(l1), tonumber(l2)) end
+    local c1, c2 = name:match("^card_(%d+)_(%d+)$")
+    if c1 then return card(tonumber(c1), tonumber(c2)) end
+    local group, v1, v2 = name:match("^view_([%a_]+)_(%d+)_(%d+)$")
+    if group then return view(group, tonumber(v1), tonumber(v2)) end
     local tk = name:match("^title_([%w-]+)$")
     if tk then return title(tk) end
     local c, e = name:match("^ev_(%d+)_(%d+)$")

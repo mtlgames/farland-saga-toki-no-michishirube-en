@@ -1,0 +1,25 @@
+stat:5	FUN_801ade54 draws only the first five of the twelve strips; the elements are icons
+stat:6	as stat:5
+stat:7	as stat:5
+stat:8	as stat:5
+stat:9	as stat:5
+stat:10	as stat:5
+stat:11	as stat:5
+file:4279	nameplate 2: no event script has op 3D with this number (tools/events.py messages)
+file:4292	nameplate 15: no event script has op 3D with this number
+file:1186	no code names this file: no 0x4A2 as a constant in the EXE and not in its tables of windows (0x801CB07C, 0x801CB15C)
+file:1191	as file:1186, 0x4A7
+file:1194	as file:1186, 0x4AA
+file:1207	as file:1186, 0x4B7; the title menu is 1206
+file:1210	as file:1186, 0x4BA
+file:1211	as file:1186, 0x4BB
+file:1212	as file:1186, 0x4BC
+file:1213	as file:1186, 0x4BD
+card:20	OK button of the options: FUN_801b5574 draws labels 0-19, FUN_801b54d4 22-25, others 26-30
+card:21	as card:20, Cancel button
+card:31	as card:20
+card:32	as card:20
+card:33	as card:20
+file:268	attract mode loads 306, which holds this card and 269's; no code or table in the EXE has 268
+file:269	as file:268
+file:11	company line: no code loads file 11 and no table of files in the EXE holds it

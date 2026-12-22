@@ -16,6 +16,7 @@ import messages
 
 SHOTS = archive.ROOT / "work/qa/warp"
 ORIGINS = (28, 168), (100, 24), (100, 168)  # of the picture on the screen: bottom box, top box, bottom with a nameplate
+SHAPE = (48, 14 * messages.COLS)
 WHITE = 240
 NO_EVENT = {"3138", "3139", "15097"}  # no event shows them, so the viewer has no speaker for them
 
@@ -30,10 +31,28 @@ def blocks():
     return out
 
 
-def shown(shot, ink):
+def shown(shot, ink, origins=ORIGINS):
     """Is all of the ink on the screen, in the ink's colour, in one of the boxes?"""
     rows, cols = np.nonzero(ink)
-    return any((shot[rows + y, cols + x] >= WHITE).all() for x, y in ORIGINS)
+    return any((shot[rows + y, cols + x] >= WHITE).all() for x, y in origins)
+
+
+def compare(shots, texts):
+    """(messages compared, problems) of the viewer's shots in the folder shots."""
+    bad, seen = [], 0
+    for block in blocks():
+        first, last = map(int, block.split("_")[1:])
+        for i in map(str, range(first, last + 1)):
+            if i not in texts or i in NO_EVENT:
+                continue
+            path = shots / block / f"m{int(i):05d}.png"
+            if not path.is_file():
+                bad.append(f"{i}: no shot {path.relative_to(archive.ROOT)}")
+                continue
+            seen += 1
+            if not shown(np.asarray(Image.open(path).convert("RGB")).min(2), insert.picture("dialogue", texts[i], SHAPE)):
+                bad.append(f"{i}: the screen lacks part of {texts[i]!r}")
+    return seen, bad
 
 
 if __name__ == "__main__":
@@ -44,19 +63,6 @@ if __name__ == "__main__":
         sys.exit(__doc__)
     entries = insert.script()
     texts = insert.marker(entries) if sys.argv[1:] else insert.english(entries)
-    bad, seen = [], 0
-    for block in blocks():
-        first, last = map(int, block.split("_")[1:])
-        for i in map(str, range(first, last + 1)):
-            if i not in texts or i in NO_EVENT:
-                continue
-            path = SHOTS / block / f"m{int(i):05d}.png"
-            if not path.is_file():
-                bad.append(f"{i}: no shot {path.relative_to(archive.ROOT)}")
-                continue
-            seen += 1
-            ink = insert.picture("dialogue", texts[i], (48, 14 * messages.COLS))
-            if not shown(np.asarray(Image.open(path).convert("RGB")).min(2), ink):
-                bad.append(f"{i}: the screen lacks part of {texts[i]!r}")
-    print(*bad[:40], f"seen: {seen} messages compared, {len(bad)} problems", sep="\n")
+    count, bad = compare(SHOTS, texts)
+    print(*bad[:40], f"seen: {count} messages compared, {len(bad)} problems", sep="\n")
     sys.exit(bool(bad))

@@ -27,9 +27,31 @@ Names that need no entry in the list:
   `wait` in seconds. Also `town_<3-6>_<route>`, `shopkeys_<ids>_<route>`, `fight_<route>`, `title_<route>`.
 - `shop_<id>_<id>..`: a shop with any items; moving down the list shows each description.
 - `raw_<op>_<arg>..`: any script ops, decimal (`docs/re/events.md`).
+- `view_<group>_<first>_<last>`: **strip viewer**, needs `--debugger`. The game's own list or page shows the strips or
+  descriptions first..last of a group (`docs/re/strips.md`) instead of its own, one more at each button press.
 
 Options, each `--var NAME=1`: `GOD` (party stays at full HP and MP), `AUTO`, `VOICE` (voices stay on), `TRACE` (logs mode,
 state and every file read: the way to find a proof for a new scene).
+
+## Tour
+
+The QA of a build: every scene of the list, every message and every strip, on the English disc and the scenes on the
+original. Cold boots only.
+
+```
+python -X utf8 tools/tour.py run          # English disc -> work/qa/cover/en/<scene>/; what already ran on this disc is skipped
+python -X utf8 tools/tour.py run --jp     # the original, for the reviewers' pairs; once is enough
+python -X utf8 tools/tour.py run NAME ..  # some scenes again, after a change in scenes.lua
+python -X utf8 tools/tour.py check        # all ran on this disc; every message, name and description whole on the screen
+python -X utf8 tools/tour.py sheets       # work/qa/tour/*.png for the reviewers, work/qa/tour_jp/ beside it
+```
+
+- With `--debugger`, `tools/debug/drawn.lua` logs each strip and menu label where the game draws it (three functions draw
+  them all) and `tools/cover.py` looks for exactly those pixels in the shots. It found a label under an icon.
+- Coverage: `tools/cover.py strings build/strings.tsv`, then `textcover.py` (`docs/status.json`, phase 8). Names,
+  descriptions, menu labels (`menu:n` in files 827 and 828, `card:n` in 1201) and redrawn files (`file:n`) count.
+- The machine's emulator slots are shared with other projects: a full run takes 10 to 30 minutes. Start it detached.
+- `stress_*` scenes: the longest names and the largest numbers in every menu.
 
 ## Know this
 

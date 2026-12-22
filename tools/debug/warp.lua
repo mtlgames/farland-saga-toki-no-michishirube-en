@@ -28,7 +28,9 @@ local function r32(a) return r16(a) + r16(a + 2) * 65536 end
 local function w8(a, v) mem[a % 0x200000] = v end
 local function w16(a, v) v = v % 65536; w8(a, v % 256); w8(a + 1, math.floor(v / 256)) end
 
-local G = { r8 = r8, r16 = r16, r32 = r32, w8 = w8, w16 = w16, GP = GP, VARS = VARS, UNITS = UNITS }
+local function w32(a, v) w16(a, v); w16(a + 2, math.floor(v / 65536)) end
+
+local G = { r8 = r8, r16 = r16, r32 = r32, w8 = w8, w16 = w16, w32 = w32, GP = GP, VARS = VARS, UNITS = UNITS }
 function G.mode() return r16(MODE) end
 function G.chapter() return r16(CHAPTER) end
 function G.map_state() return r16(MAP_STATE) end
@@ -59,6 +61,7 @@ local function track_files(n)
     if f then
       G.files[f] = n
       if TRACE then L.log(n .. " FILE " .. f) end
+      if DEBUGGER then L.log(string.format("TEXT %x", 0x200000 + f)) end
     end
     seen[slot] = entry
   end
@@ -69,11 +72,16 @@ local viewer
 if SCENE and SCENE ~= "" then
   local defs = dofile(ROOT .. "tools/debug/scenes.lua")(G)
   scene = defs.scenes[SCENE] or defs.pattern(SCENE) or error("warp.lua: no scene " .. tostring(SCENE), 0)
-  viewer = scene.viewer
+  viewer, G.on_the_way = scene.viewer, scene.pages ~= nil
+end
+if DEBUGGER then  -- log what is drawn, and when each shot was taken
+  G.all_viewed = dofile(ROOT .. "tools/debug/drawn.lua")(G, scene and scene.view)
+  local shoot = L.shot
+  function L.shot(name) L.log("SHOT " .. L.frame .. " " .. name); return shoot(name) end
 end
 
 local started, armed, reached, last, done = false, nil, nil, nil, false
-local textFrames, pressAt = 0, 0
+local textFrames, pressAt, page, pageAt = 0, 0, 0, 0
 w8(PROOF, 0)
 
 local function boot(n)  -- title: Start opens the menu, Start again takes New Game
@@ -104,7 +112,7 @@ L.on_frame(function(n)
                             r16(PC), r16(MAP_STATE), r16(TEXT), r16(CARD), G.window())
     if s ~= G.trace then L.log(n .. " " .. s); G.trace = s end
   end
-  if scene and r16(AFTER) ~= 1 then w16(AFTER, 1) end
+  if scene and scene.words and r16(AFTER) ~= 1 then w16(AFTER, 1) end
   if not VOICE then w16(NO_VOICE, 1) end
   if GOD then god() end
   local id = G.message()
@@ -126,6 +134,16 @@ L.on_frame(function(n)
     for _, s in ipairs(scene.route or {}) do L.press(s[2], s[1]) end
   end
   if scene.arm and not L.route_done() then return end
+  if scene.pages and n >= pageAt then  -- strip viewer: a shot, then the next buttons, which make the game draw again
+    if page > 0 then L.shot(string.format("v%04d.png", page)) end
+    page, G.on_the_way = page + 1, false
+    if not G.all_viewed() then
+      L.press(scene.pages[(page - 1) % #scene.pages + 1], 4)
+      pageAt = n + (scene.period or 40)
+    else
+      scene.pages = nil
+    end
+  end
   if scene.want() then reached = reached or n else reached = nil end
   local ok = reached ~= nil and n - reached >= (scene.hold or 30)
   if ok ~= last then
