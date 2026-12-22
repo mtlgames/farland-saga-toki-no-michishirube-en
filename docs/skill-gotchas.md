@@ -16,3 +16,5 @@ One line each: the reference file it belongs in, then the fact.
   sector and the checksum bytes allowed by hand.
 - `references/pipeline.md` §Extract: a redraw test can't see a label that is wrong everywhere. Have a reviewer read each
   character in two of its lines.
+- `references/graphics.md` §Edit and re-import: comparing the build with its own redraw passes a clear box that is 1 px too
+  small. The build should fail on old ink that still touches a box; `rectcover.py` by hand was skipped, and 11 labels kept strokes.

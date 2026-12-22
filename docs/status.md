@@ -7,8 +7,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   3,424 texts translated, reviewed by batch and by chapter, fixes re-reviewed; 98 pictures redrawn
   (`docs/re/graphics.md`, Redraws). `tools/build.py` puts all of it on the disc.
 - **Known so far:**
-  - **All text is pictures**; the build draws English into them. No engine change was needed, only three offsets in the
-    EXE for the digits of the save title.
+  - **All text is pictures**; the build draws English into them. No engine change was needed, only five bytes in the
+    EXE: the digits of the save title and the day on the load screen.
   - Limits: `docs/boxes.tsv` (pixels per line, lines). `python -X utf8 tools/insert.py check` tests all English; the
     pre-commit check runs it too. A dialogue message holds about 120 letters in 3 lines; lines break by themselves.
   - Change English with `python -X utf8 tools/batches.py fix FILE --since none` (id, tab, English). After any change to a
@@ -30,9 +30,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `romdiff.py`, on the finished image: no byte changes that the build did not log, every text picture holds its English
     (the 35 without English hold only `#`), every redrawn picture is there. It caught a stray byte, a skipped text and
     skipped pictures when they were planted.
+  - `tools/gfx.py check` (also run by the tests) fails when a stroke of the Japanese is left touching a row's box. It
+    covers `gfx/*.tsv` only: the 13 pictures of `art.py` and `gfx_over.py` were compared by eye. The phase 7 review found
+    10 such rows, the check one more ("Leave"); all are fixed, `menu_load` and `menu_saved` reshot.
+  - The load screen says "Day 13", not "13 days": `DAY` in `tools/gfx.py` moves two columns in the EXE.
   - `tools/check.py` runs the lint and each test file side by side (about 25 s) and prints the output of what failed.
 - **Next:** phase 8, the QA tour: contact sheets, `tools/seen.py` on the English build, verdicts by the review agent, and
-  its check in `status.json` (still the template's).
+  its check in `status.json` (still the template's). Left from the phase 7 review, all minor:
+  - "Weapon" (`gfx/ui.tsv:198`, scene `menu_equipment`) touches the frame of its slot.
+  - The glossary's Avoid spellings are not checked in `gfx/*.tsv`; `batches.py lint` reads only `script/`.
+  - `test_events_decode` skips without `work/files/` (`tools/archive.py unpack`).
+  - Not seen in game yet: files 11, 1171 and 1190 (experience split, no scene in `scenes.tsv`).
 - **Open bugs:** none.
 - **Waiting on the user:**
   - Keyboard input in the emulator's window is not verified (unattended run); scripted input is.

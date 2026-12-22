@@ -53,7 +53,7 @@ def patched_tree(folder, texts, pictures=True):
     shutil.copytree(source, tree)
     exe = bytearray(archive.EXE.read_bytes())
     with open(tree / archive.DAT.name, "r+b") as dat:
-        writes = insert.patch(dat, exe, texts) + (gfx.patch(dat) if pictures else [])
+        writes = insert.patch(dat, exe, texts) + (gfx.patch(dat, exe) if pictures else [])
     (tree / archive.EXE.name).write_bytes(exe)
     return Path(shutil.copy(LAYOUT, folder)), writes
 

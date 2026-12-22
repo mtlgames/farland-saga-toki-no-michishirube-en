@@ -1,6 +1,6 @@
 # Speaker nameplates in the dialogue box, 72 px wide, up to 3 lines. Columns: tools/gfx.py
 4278	2	0	66	45	l	Cook	ink=77 clear=all top=0
-4279	2	0	66	45	l	Waitress	ink=77 clear=all top=0
+4279	1	0	67	45	l	Waitress	ink=77 clear=all top=0
 4280	1	0	67	45	l	Sailor	ink=77 clear=all top=0
 4281	2	0	66	45	l	Thug A	ink=77 clear=all top=0
 4282	2	0	66	45	l	Thug B	ink=77 clear=all top=0

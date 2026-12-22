@@ -27,11 +27,11 @@
 827	129	49	24	13	c	Buy
 827	183	51	25	11	c	Yes
 827	234	51	35	11	c	No
-827	8	65	55	13	c	Balanced
+827	8	64	55	14	c	Balanced	top=64
 827	80	65	55	13	c	Even
 827	152	65	55	13	c	Manual
 827	226	65	53	13	c	Done
-827	8	81	55	13	c	Balanced
+827	8	80	55	14	c	Balanced	top=80
 827	80	81	55	13	c	Even
 827	152	81	55	13	c	Manual
 827	226	81	53	13	c	Done
@@ -118,7 +118,7 @@
 827	298	281	26	13	c	Leave
 827	203	297	24	13	c	Buy
 827	250	297	26	13	c	Units
-827	298	297	26	13	c	Leave
+827	298	297	26	14	c	Leave
 827	195	312	48	14	c	{Save}	top=312
 827	201	329	38	12	c	{Load}
 827	190	345	62	13	c	{Magic/Skills}
@@ -238,7 +238,7 @@
 1187	40	49	66	13	l	Effect Animations
 1187	40	65	94	13	l	Ally Attack Animations
 1187	40	81	94	13	l	Enemy Attack Animations
-1187	40	97	94	13	l	Auto-Advance Messages
+1187	40	96	94	14	l	Auto-Advance Messages	top=96
 1187	41	114	53	13	l	Sound
 1187	41	129	39	13	l	Voices
 1187	41	145	81	13	l	Voice Volume
@@ -247,7 +247,7 @@
 1188	8	17	66	13	l	Effect Animations
 1188	8	33	94	13	l	Ally Attack Animations
 1188	8	49	94	13	l	Enemy Attack Animations
-1188	8	65	94	13	l	Auto-Advance Messages
+1188	8	64	94	14	l	Auto-Advance Messages	top=64
 1188	9	82	53	13	l	Sound
 1188	9	97	39	13	l	Voices
 1188	9	113	81	13	l	Voice Volume
@@ -255,7 +255,7 @@
 1188	152	17	66	13	l	Effect Animations
 1188	152	33	94	13	l	Ally Attack Animations
 1188	152	49	94	13	l	Enemy Attack Animations
-1188	152	65	94	13	l	Auto-Advance Messages
+1188	152	64	94	14	l	Auto-Advance Messages	top=64
 1188	153	82	53	13	l	Sound
 1188	153	97	39	13	l	Voices
 1188	153	113	81	13	l	Voice Volume
@@ -323,17 +323,17 @@
 # 1201: save and load
 1201	72	1	98	13	c	New Save
 1201	72	17	98	13	c	New Save
-1201	61	33	126	13	c	No Data
+1201	61	33	126	14	c	No Data
 1201	256	2	66	12	l	Save Data
 1201	256	18	66	12	l	Save Data
 1201	426	2	27	13	l	hours
 1201	473	2	13	13	l	min
 1201	426	18	27	13	l	hours
 1201	473	18	13	13	l	min
-1201	250	34	83	13	c	Load Game	ink=93 clear=all
-1201	338	34	83	13	c	Save Game	ink=96 clear=all
+1201	250	33	83	14	c	Load Game	ink=93 clear=all
+1201	338	33	83	14	c	Save Game	ink=96 clear=all
 1201	338	49	66	13	l	Atracta
-1201	488	49	22	13	l	days
+1201	488	49	23	13	l	Day
 1201	4	49	199	14	l	This Memory Card cannot be used.
 1201	3	66	172	13	l	Saving your game...
 1201	259	66	157	13	l	Checking the Memory Card...

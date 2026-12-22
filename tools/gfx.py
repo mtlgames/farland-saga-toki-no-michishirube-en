@@ -24,6 +24,9 @@ import screens
 
 TABLES = archive.ROOT / "gfx"
 INK, SHADOW = 2, 1
+# FUN_801b5bc0 draws a save's day as number, 日目. The English label goes first, both lined up with the TURN row below:
+# (address of the addiu, old column, new column).
+DAY = [(0x801B5E9C, 0x1A, 0x1E), (0x801B5EBC, 0x1D, 0x1A)]
 
 
 def rows():
@@ -152,9 +155,39 @@ def draw(px, box, align, text, opt):
     sheet[:len(on), :wide][on] = ink
 
 
+def leftovers(old, new, box, opt, cleared):
+    """[(x, y)] of old lettering that still touches a row's box from outside: the box missed a stroke of it.
+    What is larger than a letter (the box's height) or runs on for more than 8 px is a frame or a line of the picture.
+    cleared: the pixels inside any row's box."""
+    x, y, w, h = box
+    top, left, bottom, right = y - 8, x - 8, y + h + 9, x + w + 9
+    ink = np.zeros(old.shape, bool)
+    for r in range(max(top, 0), min(bottom, old.shape[0])):
+        part = slice(max(left, 0), right)
+        if opt.get("clear") == "all":  # lettering in many colours: whatever is not the paper of its row
+            ink[r, part] = old[r, part] != np.bincount(new[r, part]).argmax()
+        else:
+            ink[r, part] = np.isin(old[r, part], [int(opt.get("ink", INK)), *(
+                [] if opt.get("shadow") == "none" else [int(opt.get("shadow", SHADOW))]),
+                *map(int, filter(None, opt.get("also", "").split(",")))])
+    todo = {(int(c), int(r)) for r, c in np.argwhere(ink & ~cleared & (old == new))}
+    out = []
+    while todo:
+        stroke = [todo.pop()]
+        for c, r in stroke:
+            near = {(c + i, r + j) for i in (-1, 0, 1) for j in (-1, 0, 1)} & todo
+            todo -= near
+            stroke += near
+        across, down = ({p[k] for p in stroke} for k in (0, 1))
+        art = max(len(across), len(down)) > h + 1 or across & {left, right - 1} or down & {top, bottom - 1}
+        if not art and any(x - 1 <= c <= x + w + 1 and y - 1 <= r <= y + h + 1 for c, r in stroke):
+            out += stroke
+    return sorted(out)
+
+
 def redraw(fs):
     """{file: (old pixels, new pixels, palette)}; collects every problem before raising."""
-    out, bad = {}, []
+    out, bad, cleared = {}, [], {}
     for i, picture in {**art.PICTURES, 308: gfx_over.game_over}.items():
         old, pal = pixels(i, fs[i])
         out[i] = (old, picture(old, pal), pal)
@@ -166,14 +199,24 @@ def redraw(fs):
             draw(out[i][1], box, align, text, opt)
         except ValueError as e:
             bad.append(f"{where}: file {i} {text!r}: {e}")
+        x, y, w, h = box
+        cleared.setdefault(i, np.zeros(out[i][0].shape, bool))[y:y + h + 1, x:x + w + 1] = True
+    for where, i, box, _, text, opt in rows():
+        left = leftovers(*out[i][:2], box, opt, cleared[i])
+        if left:
+            bad.append(f"{where}: file {i} {text!r}: Japanese left outside the box at {left[:6]}")
     if bad:
         raise ValueError("\n".join(bad))
     return out
 
 
-def patch(dat):
-    """Write the redrawn files into the open copy dat. Returns [("dat", offset, length)]."""
+def patch(dat, exe):
+    """Write the redrawn files into the open copy dat, DAY into the bytearray exe. Returns [(file, offset, length)]."""
     fs, done = screens.files(), []
+    for at, old, new in DAY:
+        assert exe[at - archive.LOAD] == old, hex(at)
+        exe[at - archive.LOAD] = new
+        done.append(("exe", at - archive.LOAD, 1))
     for i, (_, new, _) in redraw(fs).items():
         data = encode(i, fs[i], new)
         assert len(data) == len(fs[i])

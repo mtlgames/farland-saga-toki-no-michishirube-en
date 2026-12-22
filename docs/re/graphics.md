@@ -45,6 +45,8 @@ and the first scenes; battle, shop and ending screens are known from their files
 - `gfx/*.tsv` (one row per label) and `tools/art.py` (cards, ending lines), `tools/gfx_over.py` (game over 2) hold the English; `tools/gfx.py check`
   tests them, `tools/gfx.py preview OUT [N..]` shows original above English. `tools/build.py` draws them; the marker disc
   does not.
+- 1201: `FUN_801b5bc0` draws the day of a save as number (column 0x1a), then 日目 (column 0x1d, tile rect 0x2a). The build
+  puts the label first, "Day 13" (`DAY` in `tools/gfx.py`). **Verified** in `menu_load`.
 - 288 and 251 (title) keep 時の道標: D9. 1179, 1180 and 1202 are in the range above but hold no Japanese.
 - Staff roll: the voice actors use their known romanised names. These staff readings are **guesses** from the kanji:
   伊槻 康弘 Yasuhiro Itsuki, 花折 聡佳 Satoka Hanaori, 岳本 英誠 Eisei Takemoto, 上妻 英明 Hideaki Kozuma, 濱本 円人 Enjin
