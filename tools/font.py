@@ -37,6 +37,7 @@ def normal(text):
     return text.translate(SAME)
 
 
+@lru_cache(None)
 def width(line):
     """Pixels from the first column to the last inked one; every glyph is followed by one empty column."""
     line = normal(line)

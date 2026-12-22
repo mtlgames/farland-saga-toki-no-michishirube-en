@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check, not started. Phases 0-6 done 2026-12-22.
+- **Phase:** 8. QA in the emulator, not started. Phases 0-7 done 2026-12-22.
 - **Done:** recon in `docs/re/` with a decoder in `tools/` for each format; debug tool (`docs/debug.md`), 176 scenes; all
   3,424 texts translated, reviewed by batch and by chapter, fixes re-reviewed; 98 pictures redrawn
   (`docs/re/graphics.md`, Redraws). `tools/build.py` puts all of it on the disc.
@@ -26,8 +26,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - 16 scenes of the English build looked right in the emulator (title menu, options, status, equipment, shop, town, level
     up, spell learned, item, goal, day card, staff roll, save, load). No scene for the second game-over screen (308) yet:
     seen as a preview only.
-- **Next:** phase 7: write its one-command check (lint, boxes, graphics, tests, and that the build writes only where it
-  should: `romdiff.py`). Then phase 8, the QA tour.
+  - `tests/test_build.py` builds the English disc and compares it with the dump sector by sector. It does the job of
+    `romdiff.py`, on the finished image: no byte changes that the build did not log, every text picture holds its English
+    (the 35 without English hold only `#`), every redrawn picture is there. It caught a stray byte, a skipped text and
+    skipped pictures when they were planted.
+  - `tools/check.py` runs the lint and each test file side by side (about 25 s) and prints the output of what failed.
+- **Next:** phase 8, the QA tour: contact sheets, `tools/seen.py` on the English build, verdicts by the review agent, and
+  its check in `status.json` (still the template's).
 - **Open bugs:** none.
 - **Waiting on the user:**
   - Keyboard input in the emulator's window is not verified (unattended run); scripted input is.
