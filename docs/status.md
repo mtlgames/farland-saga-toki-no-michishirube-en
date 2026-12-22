@@ -2,14 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build, not started. Setup, recon and the debug tool (phases 0-2) done 2026-12-22.
+- **Phase:** 4. Extract, not started. Setup, recon, the debug tool and the identity build (phases 0-3) done 2026-12-22.
 - **Done:** recon in `docs/re/` (archive, dialogue, event scripts, 1bpp text, graphics survey) with a decoder in `tools/`
   for each format; repo wired (hooks, `rom.sha1`, `tools/sk.py`), tools fetched; debug tool (`docs/debug.md`): 171
   scenes, each proven by game RAM and a shot in `work/states/`: every chapter opening, all 32 battles, menus, towns,
   shops, ending, staff roll, game over.
 - **Known so far:**
-  - `tools/build.py` unpacks and repacks with no edits; the result has the dump's SHA-1. Phase 3 only has to turn that
-    comparison into a test.
+  - Identity: `tests/test_rom.py` repacks `work/tree/` and compares it with the dump byte for byte (2 s, in the
+    pre-commit check). So the build must insert into a copy and never edit `work/tree/`. The test covers the disc
+    image only: no tool rewrites the archive's directory, because every text picture fits its old place.
   - The disc holds three files in `work/tree/`: `SYSTEM.CNF`, `SLPS_019.03` (the EXE, 407,552 bytes) and `FS2_FILE.DAT`
     (244,678,656 bytes, all game data; its directory is in the EXE).
   - **All text is pictures**, dialogue included; the only encoded string is the memory card title. 2,660 messages
@@ -24,7 +25,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - 38 MB at the end of the archive is probably free (`docs/re/archive.md`); not proven.
   - Title screen (graphics): FARLAND SAGA is already English, 時の道標 (furigana みちしるべ) is not. Its menu:
     はじめから, つづきから. The poem before the staff roll and the staff roll itself are Japanese pictures too.
-- **Next:** phase 3.
+- **Next:** phase 4: label the distinct glyph cells, transcribe the messages and strips to `script/`, roundtrip test.
 - **Open bugs:** none.
 - **Waiting on the user:**
   - Keyboard input in the emulator's window is not verified (unattended run); scripted input is.
