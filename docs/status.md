@@ -2,8 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release, done 2026-12-23. All phases passed. `release/FarlandSaga-TokiNoMichishirube_EN_v1.0.zip` is built
-  and verified, not published.
+- **Phase:** 9. Release, done 2026-12-23. All phases passed. v1.0 published 2026-12-25 (D10), then `tools/clean.py --yes`
+  (D11): `build/`, the emulator, armips, xdelta3 and most of `work/` are gone. To work again: refetch the tools
+  (AGENTS.md, Paths), then run `tools/build.py`, which unpacks the disc. Phase checks that read deleted `work/` files
+  (tour, cover, playtest) need those runs again.
 - **Done:** recon in `docs/re/` with a decoder in `tools/` for each format; debug tool (`docs/debug.md`), 319 scenes; all
   3,424 texts translated, reviewed by batch and by chapter, fixes re-reviewed; 98 pictures redrawn
   (`docs/re/graphics.md`, Redraws). `tools/build.py` puts all of it on the disc. Phase 8: every scene toured in the
@@ -43,7 +45,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - `tools/release.py --version 1.0 --force` runs every gate, then patch, re-apply, audit, zip (2 to 4 minutes). The zip's
     README is `docs/zip/README.md`. A new version: change the number in `docs/status.json` only if the harness should check it.
   - A savestate from an older build shows Japanese that is long gone (はい/いいえ, ターン). Make new ones before judging a shot.
-- **Next:** nothing is left to build. Publishing is the user's call: never `gh release create`. Minor, left over:
+- **Next:** player bug reports (GitHub issues). A new release is the user's call. Minor, left over:
   - The glossary's Avoid spellings are not checked in `gfx/*.tsv`; `batches.py lint` reads only `script/`.
   - `test_events_decode` skips without `work/files/` (`tools/archive.py unpack`).
   - The story reviewer's minor wording ideas are in `work/qa/story/reports/` (not in git); none is an error.
